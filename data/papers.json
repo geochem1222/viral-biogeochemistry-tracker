@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T02:46:02.248821+00:00",
+  "updated_at": "2026-12-01T10:00:03.558575+00:00",
   "sources": [
     "Semantic Scholar"
   ],
@@ -17104,7 +17104,7 @@
       "abstract": "The paper summarizes the literature on the critical impact of beneficial microorganisms on soil vitality. Common soil microorganisms, including bacteria, fungi, algae, protozoa, and viruses contribute significantly to enhancing soil fertility through processes such as nitrogen fixation, phosphorus solubilization and mobilization, sulfur cycle, composting, and heavy metal remediation. Their abundance and biomass vary significantly across taxa within the uppermost 15 cm of soil, with bacteria dominating numerically and fungi contributing substantially to biomass. These microorganisms mediate essential biogeochemical cycles in soil, including carbon, nitrogen, and phosphorus cycles, by facilitating the decomposition of organic matter and recycling soil nutrients. Nitrogen-fixing bacteria like Rhizobium are prevalent symbionts capable of biologically fixing nitrogen. Additionally, bacteria such as Micrococcus spp., Enterobacter aerogens, Pseudomonas capacia, fungi including Aspergillus niger, A. flavus, A. japonicas, Penicillum spp., and actinomycetes like Streptomyces play crucial roles in phosphorus solubilization, making phosphorus available for plant uptake. This synthesis underscores the critical role of beneficial microorganisms in maintaining soil vitality. These organisms interact with plants through beneficial relationships, influencing soil fertility dynamics by enhancing nutrient availability, promoting plant growth, and controlling pathogens. The use of biofertilizers has emerged as a sustainable strategy to improve crop yields and restore soil fertility, reducing environmental impacts linked to chemical fertilizers. Understanding the intricate dynamics of soil-beneficial microorganism and their interactions with Plants are pivotal for optimizing agricultural practices, ensuring long-term soil health, and enhancing productivity in sustainable farming systems.",
       "url": "https://www.semanticscholar.org/paper/13dc0df228709e1ddf13b78a50b1e4a4f53ae36c",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/13dc0df228709e1ddf13b78a50b1e4a4f53ae36c",
-      "pdf_url": "http://article.sciencepg.com/pdf/j.fem.20241002.12",
+      "pdf_url": "https://article.sciencepg.com/pdf/j.fem.20241002.12",
       "citation_count": 11,
       "influential_citation_count": 0,
       "reference_count": 45,
@@ -22947,6 +22947,118 @@
       "edges_enriched_at": "2026-11-02T00:49:12.402251+00:00"
     },
     {
+      "id": "6a48edd3a428d70634666d18ad2f8e575a22be60",
+      "semantic_scholar_id": "6a48edd3a428d70634666d18ad2f8e575a22be60",
+      "source": "Semantic Scholar",
+      "pmid": "37966591",
+      "doi": "10.1007/978-1-0716-3549-0_3",
+      "title": "Breaking the Ice: A Review of Phages in Polar Ecosystems.",
+      "authors": [
+        "M. Heinrichs",
+        "G. J. Piedade",
+        "O. Popa",
+        "P. Sommers",
+        "G. Trubl",
+        "J. Weissenbach",
+        "J. Rahlff"
+      ],
+      "journal": "Methods in molecular biology",
+      "publication_date": "2024-01-01",
+      "abstract": "Bacteriophages, or phages, are viruses that infect and replicate within bacterial hosts, playing a significant role in regulating microbial populations and ecosystem dynamics. However, phages from extreme environments such as polar regions remain relatively understudied due to challenges such as restricted ecosystem access and low biomass. Understanding the diversity, structure, and functions of polar phages is crucial for advancing our knowledge of the microbial ecology and biogeochemistry of these environments. In this review, we will explore the current state of knowledge on phages from the Arctic and Antarctic, focusing on insights gained from -omic studies, phage isolation, and virus-like particle abundance data. Metagenomic studies of polar environments have revealed a high diversity of phages with unique genetic characteristics, providing insights into their evolutionary and ecological roles. Phage isolation studies have identified novel phage-host interactions and contributed to the discovery of new phage species. Virus-like particle abundance and lysis rate data, on the other hand, have highlighted the importance of phages in regulating bacterial populations and nutrient cycling in polar environments. Overall, this review aims to provide a comprehensive overview of the current state of knowledge about polar phages, and by synthesizing these different sources of information, we can better understand the diversity, dynamics, and functions of polar phages in the context of ongoing climate change, which will help to predict how polar ecosystems and residing phages may respond to future environmental perturbations.",
+      "url": "https://www.semanticscholar.org/paper/6a48edd3a428d70634666d18ad2f8e575a22be60",
+      "semantic_scholar_url": "https://www.semanticscholar.org/paper/6a48edd3a428d70634666d18ad2f8e575a22be60",
+      "pdf_url": "https://ecoevorxiv.org/repository/object/5436/download/12203/",
+      "citation_count": 17,
+      "influential_citation_count": 1,
+      "reference_count": 0,
+      "references": [],
+      "similar_papers": [
+        {
+          "id": "4d6b69f2f268974e61c8addb086aa15c9e18bfe7",
+          "title": "Analysis of bacteriophage diversity in Ganga river ecosystem: insights from metagenome-based sequencing.",
+          "year": 2026,
+          "journal": "International Microbiology",
+          "authors": [
+            "Annapurna Katara",
+            "Sumit Chand",
+            "Vijeta Chaudhry"
+          ],
+          "doi": "10.1007/s10123-026-00901-5",
+          "url": "https://www.semanticscholar.org/paper/4d6b69f2f268974e61c8addb086aa15c9e18bfe7",
+          "citation_count": 0
+        },
+        {
+          "id": "7db612558efff92fb064239138c82542d081f74d",
+          "title": "Enterobacteriaceae and Bacteriophages: Implications Against Antimicrobial Resistance.",
+          "year": 2026,
+          "journal": "Letters in Applied Microbiology",
+          "authors": [
+            "Ramya Ramadoss",
+            "Balasubramanian Moovarkumudalvan",
+            "Pradeep Jothimani"
+          ],
+          "doi": "10.1093/lambio/ovag095",
+          "url": "https://www.semanticscholar.org/paper/7db612558efff92fb064239138c82542d081f74d",
+          "citation_count": 0
+        },
+        {
+          "id": "c49ad064feafd3d5a6443d05a566a21e6646544c",
+          "title": "Engineered bacteriophages for bacterial control and detection: From genome design to translation.",
+          "year": 2026,
+          "journal": "Microbiology Research",
+          "authors": [
+            "Jinwoo Kim"
+          ],
+          "doi": "10.1016/j.micres.2026.128754",
+          "url": "https://www.semanticscholar.org/paper/c49ad064feafd3d5a6443d05a566a21e6646544c",
+          "citation_count": 0
+        },
+        {
+          "id": "21558d486098cf614dafcf603bfb807731e2f819",
+          "title": "Interactions between antimicrobials impact jumbo phage control of Burkholderia glumae.",
+          "year": 2026,
+          "journal": "Microbiology Research",
+          "authors": [
+            "Brittany S. I. Supina",
+            "J. J. Dennis"
+          ],
+          "doi": "10.1016/j.micres.2026.128796",
+          "url": "https://www.semanticscholar.org/paper/21558d486098cf614dafcf603bfb807731e2f819",
+          "citation_count": 0
+        },
+        {
+          "id": "e2a9589f939d6d9df155c09b716d7e25449d2704",
+          "title": "Viral biodiversity and human health - the potential role of environmental bacteriophages in training the human immune system.",
+          "year": 2026,
+          "journal": "FEMS Microbiology Ecology",
+          "authors": [
+            "Martin Romantschuk",
+            "R. Malmgren",
+            "Nina S. Atanasova"
+          ],
+          "doi": "10.1093/femsec/fiag122",
+          "url": "https://www.semanticscholar.org/paper/e2a9589f939d6d9df155c09b716d7e25449d2704",
+          "citation_count": 0
+        }
+      ],
+      "fields_of_study": [
+        "Medicine"
+      ],
+      "publication_types": [
+        "JournalArticle",
+        "Review"
+      ],
+      "tldr": "This review will explore the current state of knowledge on phages from the Arctic and Antarctic, focusing on insights gained from -omic studies, phage isolation, and virus-like particle abundance data to better understand the diversity, dynamics, and functions of polar phages in the context of ongoing climate change.",
+      "metrics_source": "Semantic Scholar",
+      "tags": [
+        "biogeochemistry",
+        "virus",
+        "water"
+      ],
+      "detail_enriched_at": "2026-11-14T01:28:59.021511+00:00",
+      "edges_enriched_at": "2026-11-14T01:29:19.730091+00:00"
+    },
+    {
       "id": "f884b7bad9504859b0e859a37890c0f66ab0e712",
       "semantic_scholar_id": "f884b7bad9504859b0e859a37890c0f66ab0e712",
       "source": "Semantic Scholar",
@@ -23604,118 +23716,6 @@
       ],
       "detail_enriched_at": "2026-11-02T00:48:46.581271+00:00",
       "edges_enriched_at": "2026-11-02T00:49:12.402251+00:00"
-    },
-    {
-      "id": "6a48edd3a428d70634666d18ad2f8e575a22be60",
-      "semantic_scholar_id": "6a48edd3a428d70634666d18ad2f8e575a22be60",
-      "source": "Semantic Scholar",
-      "pmid": "37966591",
-      "doi": "10.1007/978-1-0716-3549-0_3",
-      "title": "Breaking the Ice: A Review of Phages in Polar Ecosystems.",
-      "authors": [
-        "M. Heinrichs",
-        "G. J. Piedade",
-        "O. Popa",
-        "P. Sommers",
-        "G. Trubl",
-        "J. Weissenbach",
-        "J. Rahlff"
-      ],
-      "journal": "Methods in molecular biology",
-      "publication_date": "2024-01-01",
-      "abstract": "Bacteriophages, or phages, are viruses that infect and replicate within bacterial hosts, playing a significant role in regulating microbial populations and ecosystem dynamics. However, phages from extreme environments such as polar regions remain relatively understudied due to challenges such as restricted ecosystem access and low biomass. Understanding the diversity, structure, and functions of polar phages is crucial for advancing our knowledge of the microbial ecology and biogeochemistry of these environments. In this review, we will explore the current state of knowledge on phages from the Arctic and Antarctic, focusing on insights gained from -omic studies, phage isolation, and virus-like particle abundance data. Metagenomic studies of polar environments have revealed a high diversity of phages with unique genetic characteristics, providing insights into their evolutionary and ecological roles. Phage isolation studies have identified novel phage-host interactions and contributed to the discovery of new phage species. Virus-like particle abundance and lysis rate data, on the other hand, have highlighted the importance of phages in regulating bacterial populations and nutrient cycling in polar environments. Overall, this review aims to provide a comprehensive overview of the current state of knowledge about polar phages, and by synthesizing these different sources of information, we can better understand the diversity, dynamics, and functions of polar phages in the context of ongoing climate change, which will help to predict how polar ecosystems and residing phages may respond to future environmental perturbations.",
-      "url": "https://www.semanticscholar.org/paper/6a48edd3a428d70634666d18ad2f8e575a22be60",
-      "semantic_scholar_url": "https://www.semanticscholar.org/paper/6a48edd3a428d70634666d18ad2f8e575a22be60",
-      "pdf_url": "https://ecoevorxiv.org/repository/object/5436/download/12203/",
-      "citation_count": 17,
-      "influential_citation_count": 1,
-      "reference_count": 0,
-      "references": [],
-      "similar_papers": [
-        {
-          "id": "4d6b69f2f268974e61c8addb086aa15c9e18bfe7",
-          "title": "Analysis of bacteriophage diversity in Ganga river ecosystem: insights from metagenome-based sequencing.",
-          "year": 2026,
-          "journal": "International Microbiology",
-          "authors": [
-            "Annapurna Katara",
-            "Sumit Chand",
-            "Vijeta Chaudhry"
-          ],
-          "doi": "10.1007/s10123-026-00901-5",
-          "url": "https://www.semanticscholar.org/paper/4d6b69f2f268974e61c8addb086aa15c9e18bfe7",
-          "citation_count": 0
-        },
-        {
-          "id": "7db612558efff92fb064239138c82542d081f74d",
-          "title": "Enterobacteriaceae and Bacteriophages: Implications Against Antimicrobial Resistance.",
-          "year": 2026,
-          "journal": "Letters in Applied Microbiology",
-          "authors": [
-            "Ramya Ramadoss",
-            "Balasubramanian Moovarkumudalvan",
-            "Pradeep Jothimani"
-          ],
-          "doi": "10.1093/lambio/ovag095",
-          "url": "https://www.semanticscholar.org/paper/7db612558efff92fb064239138c82542d081f74d",
-          "citation_count": 0
-        },
-        {
-          "id": "c49ad064feafd3d5a6443d05a566a21e6646544c",
-          "title": "Engineered bacteriophages for bacterial control and detection: From genome design to translation.",
-          "year": 2026,
-          "journal": "Microbiology Research",
-          "authors": [
-            "Jinwoo Kim"
-          ],
-          "doi": "10.1016/j.micres.2026.128754",
-          "url": "https://www.semanticscholar.org/paper/c49ad064feafd3d5a6443d05a566a21e6646544c",
-          "citation_count": 0
-        },
-        {
-          "id": "21558d486098cf614dafcf603bfb807731e2f819",
-          "title": "Interactions between antimicrobials impact jumbo phage control of Burkholderia glumae.",
-          "year": 2026,
-          "journal": "Microbiology Research",
-          "authors": [
-            "Brittany S. I. Supina",
-            "J. J. Dennis"
-          ],
-          "doi": "10.1016/j.micres.2026.128796",
-          "url": "https://www.semanticscholar.org/paper/21558d486098cf614dafcf603bfb807731e2f819",
-          "citation_count": 0
-        },
-        {
-          "id": "e2a9589f939d6d9df155c09b716d7e25449d2704",
-          "title": "Viral biodiversity and human health - the potential role of environmental bacteriophages in training the human immune system.",
-          "year": 2026,
-          "journal": "FEMS Microbiology Ecology",
-          "authors": [
-            "Martin Romantschuk",
-            "R. Malmgren",
-            "Nina S. Atanasova"
-          ],
-          "doi": "10.1093/femsec/fiag122",
-          "url": "https://www.semanticscholar.org/paper/e2a9589f939d6d9df155c09b716d7e25449d2704",
-          "citation_count": 0
-        }
-      ],
-      "fields_of_study": [
-        "Medicine"
-      ],
-      "publication_types": [
-        "JournalArticle",
-        "Review"
-      ],
-      "tldr": "This review will explore the current state of knowledge on phages from the Arctic and Antarctic, focusing on insights gained from -omic studies, phage isolation, and virus-like particle abundance data to better understand the diversity, dynamics, and functions of polar phages in the context of ongoing climate change.",
-      "metrics_source": "Semantic Scholar",
-      "tags": [
-        "biogeochemistry",
-        "virus",
-        "water"
-      ],
-      "detail_enriched_at": "2026-11-14T01:28:59.021511+00:00",
-      "edges_enriched_at": "2026-11-14T01:29:19.730091+00:00"
     },
     {
       "id": "0955c58f16df455103cb943222fe32476d42f2c9",
@@ -26762,7 +26762,7 @@
         "virus",
         "water"
       ],
-      "detail_enriched_at": "2026-11-01T00:11:29.883441+00:00",
+      "detail_enriched_at": "2026-12-01T09:59:31.749212+00:00",
       "edges_enriched_at": "2026-11-03T02:58:03.932192+00:00"
     },
     {
@@ -33951,6 +33951,169 @@
       "edges_enriched_at": "2026-11-27T03:42:51.102334+00:00"
     },
     {
+      "id": "2643fedc0d67003afdea7ec635f73f698d919668",
+      "semantic_scholar_id": "2643fedc0d67003afdea7ec635f73f698d919668",
+      "source": "Semantic Scholar",
+      "pmid": "",
+      "doi": "10.3390/d14030230",
+      "title": "Contrasting Impact of Viral Activity on Prokaryotic Populations in the Coastal and Offshore Regions of the Eastern Arabian Sea",
+      "authors": [
+        "P. K. Shruthi",
+        "A. Parvathi",
+        "Angia Sriram Pradeep Ram",
+        "Hafza Shyla",
+        "K. Albin",
+        "E. R. Vignesh",
+        "K. Abdul Jaleel",
+        "T. Sime-Ngando"
+      ],
+      "journal": "Diversity",
+      "publication_date": "2022-01-01",
+      "abstract": "Viral processes in the coastal and offshore regions of the Eastern Arabian Sea (west coast of India) and their contribution of viral lysis to the organic carbon and nitrogen pool was examined. Water samples were collected during the southwest monsoon season at different depths (up to 1000 m) from four transects, with each transect consisting of two sampling points (S1–S8). Abundances of viruses and prokaryotes together with viral mediated prokaryotic mortality (up to 49.7%) were significantly (p < 0.001) higher in eutrophic coastal stations, whereas high percent lysogeny (up to 93%) was observed in the offshore regions. High viral-mediated carbon (Mean ± SD = 67.47 ± 2.0 μM C L−1 d−1) and nitrogen (Mean ± SD = 13.49 ± 14.0 μM N L−1 d−1) release was evident in the surface coastal waters compared to offshore regions. The percentage contributions of carbon and nitrogen released by viral lysis to the total dissolved organic carbon and nitrogen pool were estimated to be 7.4% and 3.9%, respectively, in the coastal surface waters. Our findings suggest that the contribution of viral lysis to DOM production through viral shunt could be crucial for the cycling of major biogeochemical elements and functioning of the studied tropical ecosystem.",
+      "url": "https://www.semanticscholar.org/paper/2643fedc0d67003afdea7ec635f73f698d919668",
+      "semantic_scholar_url": "https://www.semanticscholar.org/paper/2643fedc0d67003afdea7ec635f73f698d919668",
+      "pdf_url": "https://www.mdpi.com/1424-2818/14/3/230/pdf?version=1647866678",
+      "citation_count": 6,
+      "influential_citation_count": 0,
+      "reference_count": 55,
+      "references": [
+        {
+          "title": "Seasonal variations in viral distribution, dynamics, and viral-mediated host mortality in the Arabian Sea",
+          "year": 2021,
+          "url": "https://www.semanticscholar.org/paper/1e762f07a57385082e65ba7438af6d0878cf24e9",
+          "doi": "10.1007/s00227-020-03816-5"
+        },
+        {
+          "title": "A global viral oceanography database (gVOD)",
+          "year": 2020,
+          "url": "https://www.semanticscholar.org/paper/ccf44e5c2b2eb018abfe016bba6887f6c7185364",
+          "doi": "10.5194/essd-2020-120"
+        },
+        {
+          "title": "Weekly variations of viruses and heterotrophic nanoflagellates and their potential impact on bacterioplankton in shallow waters of the central Red Sea",
+          "year": 2020,
+          "url": "https://www.semanticscholar.org/paper/2b4b41c8f7c6e8f532aadc2eb9c06e925a26ad75",
+          "doi": "10.1093/femsec/fiaa033"
+        },
+        {
+          "title": "Response of microplankton size structure to summer stratification, freshwater influx and coastal upwelling in the Southeastern Arabian Sea",
+          "year": 2020,
+          "url": "https://www.semanticscholar.org/paper/d2e075080accf4585636b7218faeb7cff056ad80",
+          "doi": "10.1016/j.csr.2019.104038"
+        },
+        {
+          "title": "Metagenomic Analysis of the Diversity of DNA Viruses in the Surface and Deep Sea of the South China Sea",
+          "year": 2019,
+          "url": "https://www.semanticscholar.org/paper/4b09f60e2597ba96757327cde46554316464a8c4",
+          "doi": "10.3389/fmicb.2019.01951"
+        },
+        {
+          "title": "Factors determining variations in viral abundance and viral production in a tropical estuary influenced by monsoonal cycles",
+          "year": 2019,
+          "url": "https://www.semanticscholar.org/paper/cf933dffe72285f81644f6c7e2c811360e16c414",
+          "doi": "10.1016/J.RSMA.2019.100589"
+        },
+        {
+          "title": "High Incidence of Lysogeny in the Oxygen Minimum Zones of the Arabian Sea (Southwest Coast of India)",
+          "year": 2018,
+          "url": "https://www.semanticscholar.org/paper/7eba0fd97b77019aa0e7d10f684aebf39732475c",
+          "doi": "10.3390/v10110588"
+        },
+        {
+          "title": "Viral dynamics in two trophically different areas in the Central Adriatic Sea",
+          "year": 2017,
+          "url": "https://www.semanticscholar.org/paper/09ea8f1c4182baa2cdc8eba7e9e0deef67e837c6",
+          "doi": "10.1186/s10152-017-0502-2"
+        }
+      ],
+      "similar_papers": [
+        {
+          "id": "60207ce291f30214b9333a669013753b0e62699c",
+          "title": "Viral abundance, virus-induced mortality of bacterioplankton and lysogeny in the waters around the Severnaya Zemlya archipelago and in the open waters of the Kara Sea in late summer",
+          "year": 2026,
+          "journal": "Polar Biology",
+          "authors": [
+            "A. Kopylov",
+            "E. Zabotkina",
+            "A. Sazhin"
+          ],
+          "doi": "10.1007/s00300-026-03558-y",
+          "url": "https://www.semanticscholar.org/paper/60207ce291f30214b9333a669013753b0e62699c",
+          "citation_count": 0
+        },
+        {
+          "id": "97746900b2acd7e3904aafa8357a5fb6d388c601",
+          "title": "Significant differences in virioplankton structure and viral infection of bacteria in coastal and open waters of the western Laptev Sea (Arctic): influence of river discharge",
+          "year": 2024,
+          "journal": "Research Square",
+          "authors": [
+            "A. Kopylov",
+            "E. Zabotkina",
+            "А. В. Романенко"
+          ],
+          "doi": "10.21203/rs.3.rs-4093396/v1",
+          "url": "https://www.semanticscholar.org/paper/97746900b2acd7e3904aafa8357a5fb6d388c601",
+          "citation_count": 0
+        },
+        {
+          "id": "1d34b24cfa5c642bab700a8e1e66c35b81602b66",
+          "title": "Spatial and seasonal variations in marine bacterial communities of coastal and offshore waters of Visakhapatnam using 16S rRNA gene amplicon-based profiling",
+          "year": 2026,
+          "journal": "Aquatic Ecology",
+          "authors": [
+            "Sudharani Pydi",
+            "Sampath Kumar Ganta",
+            "Yedukondala Rao Poturaju"
+          ],
+          "doi": "10.1007/s10452-026-10373-4",
+          "url": "https://www.semanticscholar.org/paper/1d34b24cfa5c642bab700a8e1e66c35b81602b66",
+          "citation_count": 0
+        },
+        {
+          "id": "2ac4d563a80d641e2ccf30350a24e58e3c5bc61d",
+          "title": "Particle association and monsoon seasonality influence microbial communities in marine coastal waters of Singapore",
+          "year": 2026,
+          "journal": "bioRxiv",
+          "authors": [
+            "J. S. T. Poo",
+            "Li-Jing Jiao",
+            "P. Martin"
+          ],
+          "doi": "10.64898/2026.10.01.755934",
+          "url": "https://www.semanticscholar.org/paper/2ac4d563a80d641e2ccf30350a24e58e3c5bc61d",
+          "citation_count": 1
+        },
+        {
+          "id": "1ee5575d3c3890825c5e3361a9e2832ea62119eb",
+          "title": "Microbial Ecology of the Southern Adriatic Sea: Convection and Water-Mass Dynamics",
+          "year": 2026,
+          "journal": "Microorganisms",
+          "authors": [
+            "S. Šestanović",
+            "N. Dunić"
+          ],
+          "doi": "10.3390/microorganisms14112528",
+          "url": "https://www.semanticscholar.org/paper/1ee5575d3c3890825c5e3361a9e2832ea62119eb",
+          "citation_count": 0
+        }
+      ],
+      "fields_of_study": [],
+      "publication_types": [
+        "JournalArticle"
+      ],
+      "tldr": "",
+      "metrics_source": "Semantic Scholar",
+      "tags": [
+        "biogeochemistry",
+        "carbon",
+        "nitrogen",
+        "virus",
+        "water"
+      ],
+      "detail_enriched_at": "2026-12-01T09:59:31.749212+00:00",
+      "edges_enriched_at": "2026-12-01T09:59:53.065459+00:00"
+    },
+    {
       "id": "5bf7809dabed5f05bd8ed4e211bea9919e3f81e1",
       "semantic_scholar_id": "5bf7809dabed5f05bd8ed4e211bea9919e3f81e1",
       "source": "Semantic Scholar",
@@ -34795,7 +34958,7 @@
       "abstract": "Summary The highest plateau on Earth, Qinghai-Tibet Plateau, contains thousands of lakes with broad salinity and diverse and unique microbial communities. However, little is known about their co-occurring viruses. Herein, we identify 4,560 viral Operational Taxonomic Units (vOTUs) from six viromes of three saline lakes on Qinghai-Tibet Plateau, with less than 1% that could be classified. Most of the predicted vOTUs were associated with the dominant bacterial and archaeal phyla. Virus-encoded auxiliary metabolic genes suggest that viruses influence microbial metabolisms of carbon, nitrogen, sulfur, and lipid; the antibiotic resistance mediation; and their salinity adaption. The six viromes clustered together with the ice core viromes and bathypelagic ocean viromes and might represent a new viral habitat. This study has revealed the unique characteristics and potential ecological roles of DNA viromes in the lakes of the highest plateau and established a foundation for the recognition of the viral roles in plateau lake ecosystems.",
       "url": "https://www.semanticscholar.org/paper/c85e21aa926975557cd0c64e71383c3369e6c91d",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/c85e21aa926975557cd0c64e71383c3369e6c91d",
-      "pdf_url": "http://www.cell.com/article/S2589004221014103/pdf",
+      "pdf_url": "https://www.cell.com/article/S2589004221014103/pdf",
       "citation_count": 25,
       "influential_citation_count": 1,
       "reference_count": 133,
@@ -37498,6 +37661,116 @@
       "edges_enriched_at": "2026-11-03T02:58:03.932192+00:00"
     },
     {
+      "id": "49b0189a9f13efbd45c6ddc85bbe0de31500c6dd",
+      "semantic_scholar_id": "49b0189a9f13efbd45c6ddc85bbe0de31500c6dd",
+      "source": "Semantic Scholar",
+      "pmid": "",
+      "doi": "10.1101/2021.06.01.446436",
+      "title": "Bacterial predation on T4 phages",
+      "authors": [
+        "J. Godon",
+        "Ariane Bize",
+        "Hoang Ngo",
+        "L. Cauquil",
+        "Mathieu Almeida",
+        "M. Petit",
+        "O. Zemb"
+      ],
+      "journal": "bioRxiv",
+      "publication_date": "2021-06-01",
+      "abstract": "Background Bacterial consumption of viruses has never yet been reported, even though bacteria feed on almost anything. Viruses are omnipresent predators for all organisms, but have no acknowledged active biocontrol. The viral biomass undoubtedly reintegrates the trophic cycles, however the mechanisms of this phase still remain unknown. Methods Here, we used stable isotope probing with 13C labelled T4 phages to monitor the increase of density of the bacterial DNA concomitant with the decrease of plaque forming units. We used 12C T4 phages as control. Results T4 phage disappearance in wastewater sludge was found to occur mainly through predation by Aeromonadacea. Phage consumption also favours significant in situ bacterial growth. Furthermore, an isolated strain of Aeromonas was observed to grow on T4 phages as sole source of carbon, nitrogen and phosphorus. Conclusions bacterial species are capable of consuming bacteriophages in situ, which is likely a widespread and underestimated type of biocontrol.This assay is anticipated as a starting point for harnessing the bacterial potential in limiting the diffusion of harmful viruses within environments such as gut or water.",
+      "url": "https://www.semanticscholar.org/paper/49b0189a9f13efbd45c6ddc85bbe0de31500c6dd",
+      "semantic_scholar_url": "https://www.semanticscholar.org/paper/49b0189a9f13efbd45c6ddc85bbe0de31500c6dd",
+      "pdf_url": "https://www.mdpi.com/2076-2607/9/9/1852/pdf?version=1631238921",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "reference_count": 29,
+      "references": [],
+      "similar_papers": [
+        {
+          "id": "3ba3dfe19e4d9449dc6c3c50441ff5313cf6ff52",
+          "title": "Phage preferential infection of antibiotic-susceptible bacteria enriches antibiotic-resistant bacteria in activated sludge microbiomes.",
+          "year": 2026,
+          "journal": "Water Research",
+          "authors": [
+            "Bing Li",
+            "H. Pang",
+            "Dan Huang"
+          ],
+          "doi": "10.1016/j.watres.2026.127160",
+          "url": "https://www.semanticscholar.org/paper/3ba3dfe19e4d9449dc6c3c50441ff5313cf6ff52",
+          "citation_count": 0
+        },
+        {
+          "id": "d42dabd276e6655ebe05f51ccec201cfc7dbd2ba",
+          "title": "Dormant bacteria eliminate RNA phages through cumulative ROS-mediated RNA damage.",
+          "year": 2026,
+          "journal": "Cell Reports",
+          "authors": [
+            "Qiu Zhong",
+            "Qian-Yu Hu",
+            "Lei-Lei Wei"
+          ],
+          "doi": "10.1016/j.celrep.2026.117984",
+          "url": "https://www.semanticscholar.org/paper/d42dabd276e6655ebe05f51ccec201cfc7dbd2ba",
+          "citation_count": 0
+        },
+        {
+          "id": "c49ad064feafd3d5a6443d05a566a21e6646544c",
+          "title": "Engineered bacteriophages for bacterial control and detection: From genome design to translation.",
+          "year": 2026,
+          "journal": "Microbiology Research",
+          "authors": [
+            "Jinwoo Kim"
+          ],
+          "doi": "10.1016/j.micres.2026.128754",
+          "url": "https://www.semanticscholar.org/paper/c49ad064feafd3d5a6443d05a566a21e6646544c",
+          "citation_count": 0
+        },
+        {
+          "id": "0138c09d8bb319de54160d5f3d680c6500244478",
+          "title": "Interactions of Bacterial Extracellular Vesicles with Bacteriophages: Minireview",
+          "year": 2026,
+          "journal": "Trillium Extracellular Vesicles",
+          "authors": [
+            "S. Barbirz"
+          ],
+          "doi": "10.47184/tev.2026.01.02",
+          "url": "https://www.semanticscholar.org/paper/0138c09d8bb319de54160d5f3d680c6500244478",
+          "citation_count": 0
+        },
+        {
+          "id": "f402a6fcc25105ec945a3a5aae777f21e02b5c93",
+          "title": "Phage Lysis Associated with Biodegradable Microplastics Mediates Microbial Physiological Adaptation to Transform Organic Matter in Soil.",
+          "year": 2026,
+          "journal": "Environmental Science and Technology",
+          "authors": [
+            "Lin Liu",
+            "Long Hu",
+            "He Sun"
+          ],
+          "doi": "10.1021/acs.est.6c06022",
+          "url": "https://www.semanticscholar.org/paper/f402a6fcc25105ec945a3a5aae777f21e02b5c93",
+          "citation_count": 0
+        }
+      ],
+      "fields_of_study": [
+        "Biology"
+      ],
+      "publication_types": [],
+      "tldr": "Bacterial species are capable of consuming bacteriophages in situ, which is likely a widespread and underestimated type of biocontrol.",
+      "metrics_source": "Semantic Scholar",
+      "tags": [
+        "carbon",
+        "nitrogen",
+        "phosphorus",
+        "virus",
+        "water"
+      ],
+      "detail_enriched_at": "2026-11-02T00:48:46.581271+00:00",
+      "edges_enriched_at": "2026-11-03T02:58:03.932192+00:00"
+    },
+    {
       "id": "5c407c2dde1de147e943825d0424e08acd22d230",
       "semantic_scholar_id": "5c407c2dde1de147e943825d0424e08acd22d230",
       "source": "Semantic Scholar",
@@ -37655,116 +37928,6 @@
         "amg",
         "biogeochemistry",
         "sulfur",
-        "virus",
-        "water"
-      ],
-      "detail_enriched_at": "2026-11-02T00:48:46.581271+00:00",
-      "edges_enriched_at": "2026-11-03T02:58:03.932192+00:00"
-    },
-    {
-      "id": "49b0189a9f13efbd45c6ddc85bbe0de31500c6dd",
-      "semantic_scholar_id": "49b0189a9f13efbd45c6ddc85bbe0de31500c6dd",
-      "source": "Semantic Scholar",
-      "pmid": "",
-      "doi": "10.1101/2021.06.01.446436",
-      "title": "Bacterial predation on T4 phages",
-      "authors": [
-        "J. Godon",
-        "Ariane Bize",
-        "Hoang Ngo",
-        "L. Cauquil",
-        "Mathieu Almeida",
-        "M. Petit",
-        "O. Zemb"
-      ],
-      "journal": "bioRxiv",
-      "publication_date": "2021-06-01",
-      "abstract": "Background Bacterial consumption of viruses has never yet been reported, even though bacteria feed on almost anything. Viruses are omnipresent predators for all organisms, but have no acknowledged active biocontrol. The viral biomass undoubtedly reintegrates the trophic cycles, however the mechanisms of this phase still remain unknown. Methods Here, we used stable isotope probing with 13C labelled T4 phages to monitor the increase of density of the bacterial DNA concomitant with the decrease of plaque forming units. We used 12C T4 phages as control. Results T4 phage disappearance in wastewater sludge was found to occur mainly through predation by Aeromonadacea. Phage consumption also favours significant in situ bacterial growth. Furthermore, an isolated strain of Aeromonas was observed to grow on T4 phages as sole source of carbon, nitrogen and phosphorus. Conclusions bacterial species are capable of consuming bacteriophages in situ, which is likely a widespread and underestimated type of biocontrol.This assay is anticipated as a starting point for harnessing the bacterial potential in limiting the diffusion of harmful viruses within environments such as gut or water.",
-      "url": "https://www.semanticscholar.org/paper/49b0189a9f13efbd45c6ddc85bbe0de31500c6dd",
-      "semantic_scholar_url": "https://www.semanticscholar.org/paper/49b0189a9f13efbd45c6ddc85bbe0de31500c6dd",
-      "pdf_url": "https://www.mdpi.com/2076-2607/9/9/1852/pdf?version=1631238921",
-      "citation_count": 0,
-      "influential_citation_count": 0,
-      "reference_count": 29,
-      "references": [],
-      "similar_papers": [
-        {
-          "id": "3ba3dfe19e4d9449dc6c3c50441ff5313cf6ff52",
-          "title": "Phage preferential infection of antibiotic-susceptible bacteria enriches antibiotic-resistant bacteria in activated sludge microbiomes.",
-          "year": 2026,
-          "journal": "Water Research",
-          "authors": [
-            "Bing Li",
-            "H. Pang",
-            "Dan Huang"
-          ],
-          "doi": "10.1016/j.watres.2026.127160",
-          "url": "https://www.semanticscholar.org/paper/3ba3dfe19e4d9449dc6c3c50441ff5313cf6ff52",
-          "citation_count": 0
-        },
-        {
-          "id": "d42dabd276e6655ebe05f51ccec201cfc7dbd2ba",
-          "title": "Dormant bacteria eliminate RNA phages through cumulative ROS-mediated RNA damage.",
-          "year": 2026,
-          "journal": "Cell Reports",
-          "authors": [
-            "Qiu Zhong",
-            "Qian-Yu Hu",
-            "Lei-Lei Wei"
-          ],
-          "doi": "10.1016/j.celrep.2026.117984",
-          "url": "https://www.semanticscholar.org/paper/d42dabd276e6655ebe05f51ccec201cfc7dbd2ba",
-          "citation_count": 0
-        },
-        {
-          "id": "c49ad064feafd3d5a6443d05a566a21e6646544c",
-          "title": "Engineered bacteriophages for bacterial control and detection: From genome design to translation.",
-          "year": 2026,
-          "journal": "Microbiology Research",
-          "authors": [
-            "Jinwoo Kim"
-          ],
-          "doi": "10.1016/j.micres.2026.128754",
-          "url": "https://www.semanticscholar.org/paper/c49ad064feafd3d5a6443d05a566a21e6646544c",
-          "citation_count": 0
-        },
-        {
-          "id": "0138c09d8bb319de54160d5f3d680c6500244478",
-          "title": "Interactions of Bacterial Extracellular Vesicles with Bacteriophages: Minireview",
-          "year": 2026,
-          "journal": "Trillium Extracellular Vesicles",
-          "authors": [
-            "S. Barbirz"
-          ],
-          "doi": "10.47184/tev.2026.01.02",
-          "url": "https://www.semanticscholar.org/paper/0138c09d8bb319de54160d5f3d680c6500244478",
-          "citation_count": 0
-        },
-        {
-          "id": "f402a6fcc25105ec945a3a5aae777f21e02b5c93",
-          "title": "Phage Lysis Associated with Biodegradable Microplastics Mediates Microbial Physiological Adaptation to Transform Organic Matter in Soil.",
-          "year": 2026,
-          "journal": "Environmental Science and Technology",
-          "authors": [
-            "Lin Liu",
-            "Long Hu",
-            "He Sun"
-          ],
-          "doi": "10.1021/acs.est.6c06022",
-          "url": "https://www.semanticscholar.org/paper/f402a6fcc25105ec945a3a5aae777f21e02b5c93",
-          "citation_count": 0
-        }
-      ],
-      "fields_of_study": [
-        "Biology"
-      ],
-      "publication_types": [],
-      "tldr": "Bacterial species are capable of consuming bacteriophages in situ, which is likely a widespread and underestimated type of biocontrol.",
-      "metrics_source": "Semantic Scholar",
-      "tags": [
-        "carbon",
-        "nitrogen",
-        "phosphorus",
         "virus",
         "water"
       ],
@@ -40475,7 +40638,7 @@
       "url": "https://www.semanticscholar.org/paper/ecb950030336b56eb7205392d8c6c4e3c5859b31",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/ecb950030336b56eb7205392d8c6c4e3c5859b31",
       "pdf_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2020.01494/pdf",
-      "citation_count": 70,
+      "citation_count": 71,
       "influential_citation_count": 3,
       "reference_count": 66,
       "references": [
@@ -43345,7 +43508,7 @@
       "url": "https://www.semanticscholar.org/paper/87a2183f8da820586041071e60415ab0b3b7a9b7",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/87a2183f8da820586041071e60415ab0b3b7a9b7",
       "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7616804/",
-      "citation_count": 789,
+      "citation_count": 790,
       "influential_citation_count": 24,
       "reference_count": 123,
       "references": [
@@ -44087,7 +44250,7 @@
       "abstract": "Microorganisms are involved and responsible for most of the biogeochemical cycles in both terrestrial and marine environments, such as carbon, nitrogen, phosphorus, sulfur and iron [1,2]. Their diversity and abundance is extremely high, in the air, in the soil and in the water. Microbes are ubiquitous, from extreme environments (called extremophiles) to more hospitable conditions, acidic or basic, wet or dry, saline, pollutedwith heavy metals or hydrocarbons, microorganisms are always there. Highlights from the Census of Marine Life (2010). Has revealed the unbelievable fact that the number of bacteria in the open oceanexceeds 1029, representing more than 90% ofthe total marine biomass, and more thanonemillion living bacteriain each millilitre of sea water [3]. Marine environment scomprise over 70% of theearth’ssurface, rangingfrom habitats in the freezing Arctic and Antarctic to the warm water soft hetropics [4]. Microorganisms live normally in association with countless number of other organisms, including bactéria, archaea, fungi, protists and viruses. [5] analyzed a marine water column by sequencing thousands of short rRNA gene sequences and they showed that even when these reads were grouped with identities that varied by as much as 10%, the number of unique sequences in each sample remained in the thousands, exemplifying the astounding genetic and phenotypic diversity. Moreover, Venter et al., 2004 applied a whole genome sequence approach to samples obtained from the Sargasso Sea where they identified over 1.2 million unkonwn genes. This huge diversity has resulted in an acceleration of studies focusing on marine microbes not only with the purpose of understanding their importance on marine food webs and biogeochemical cycling, but also in exploiting their potential novel enzymes and metabolites/ compounds with potential biotechnological applications (Kennedy et al. 2008). A particular importante approach to start getting a glimpse of environmental taxonomic and metabolic diversity is metagenomics.",
       "url": "https://www.semanticscholar.org/paper/b8a01793999848c501ac92359761df9a4ea65d27",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/b8a01793999848c501ac92359761df9a4ea65d27",
-      "pdf_url": "http://crimsonpublishers.com/eimbo/pdf/EIMBO.000520.pdf",
+      "pdf_url": "https://crimsonpublishers.com/eimbo/pdf/EIMBO.000520.pdf",
       "citation_count": 0,
       "influential_citation_count": 0,
       "reference_count": 22,
@@ -47157,7 +47320,7 @@
       "url": "https://www.semanticscholar.org/paper/239cd97f65fef3766bce363358427e449b4f3c99",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/239cd97f65fef3766bce363358427e449b4f3c99",
       "pdf_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0057355&type=printable",
-      "citation_count": 338,
+      "citation_count": 339,
       "influential_citation_count": 24,
       "reference_count": 74,
       "references": [
