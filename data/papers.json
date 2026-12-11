@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T09:46:41.901109+00:00",
+  "updated_at": "2026-12-11T10:59:00.534758+00:00",
   "sources": [
     "Semantic Scholar"
   ],
@@ -2778,73 +2778,73 @@
       ],
       "similar_papers": [
         {
-          "id": "769fb934ebf5bc8c4f05dc24bbba9fd4fa2e7bc6",
-          "title": "Viral diversity and ecological functions in the world’s largest deep-sea mineral exploration region",
+          "id": "5380cb67e4b8a4f95d4ef4719eef267b68e2d2ae",
+          "title": "Genome-reduced Aridivitia evolved predation to thrive in Earth’s oligotrophic depths",
           "year": 2026,
           "journal": "Nature Communications",
           "authors": [
-            "Bo-Wen Hou",
-            "Li-Lan Zhang",
-            "Dong Sun"
+            "Xiao-Nan Wan",
+            "Wen-Lu Feng",
+            "Yang Zhang"
           ],
-          "doi": "10.1038/s41467-026-78161-0",
-          "url": "https://www.semanticscholar.org/paper/769fb934ebf5bc8c4f05dc24bbba9fd4fa2e7bc6",
+          "doi": "10.1038/s41467-026-78342-x",
+          "url": "https://www.semanticscholar.org/paper/5380cb67e4b8a4f95d4ef4719eef267b68e2d2ae",
+          "citation_count": 1
+        },
+        {
+          "id": "6552ceaf2fdab8c47ee40c318db4da76d3dc9404",
+          "title": "Mapping the Tibetan Plateau microbiome across ecosystems provides a resource for biodiscovery",
+          "year": 2026,
+          "journal": "Nature Microbiology",
+          "authors": [
+            "Yong-Qin Liu",
+            "Tao Yu",
+            "Mu-Kan Ji"
+          ],
+          "doi": "10.1038/s41564-026-02536-8",
+          "url": "https://www.semanticscholar.org/paper/6552ceaf2fdab8c47ee40c318db4da76d3dc9404",
           "citation_count": 0
         },
         {
-          "id": "65d1f0176caeae20bc9d1f417abf5212e0346fdf",
-          "title": "Extensive horizontal gene transfer drives microbial adaptation and diversification in Kermadec Trench hadal microbiomes",
+          "id": "753f2aae69a276be93e728983eef7a7741afe26b",
+          "title": "Cave ecosystems as drivers of viral diversity, endemism, and ecological function at a global scale",
           "year": 2026,
-          "journal": "Nature Communications",
+          "journal": "bioRxiv",
           "authors": [
-            "Pei-Yu Liu",
-            "Yong-Xin Lv",
-            "Yu Zhang"
+            "B. Barosa",
+            "A. Firrincieli",
+            "L. Gabrielli"
           ],
-          "doi": "10.1038/s41467-026-77994-z",
-          "url": "https://www.semanticscholar.org/paper/65d1f0176caeae20bc9d1f417abf5212e0346fdf",
+          "doi": "10.64898/2026.11.13.766150",
+          "url": "https://www.semanticscholar.org/paper/753f2aae69a276be93e728983eef7a7741afe26b",
           "citation_count": 0
         },
         {
-          "id": "177f02f12a793574ce12cb7c7bd2e7acc2ed4f96",
-          "title": "Shifts in vegetation impact estuary microbiomes",
+          "id": "5762f66334e8db002416d2b850a5403ec1a4a870",
+          "title": "Long-read metagenomics reveals unexplored viral diversity and genomic novelty in the mesopelagic Andaman Sea",
           "year": 2026,
-          "journal": "mSystems",
+          "journal": "bioRxiv",
           "authors": [
-            "G. Aitolo",
-            "I. Rambo",
-            "R. Weisend"
+            "Manisha Ray",
+            "M. S. Ram",
+            "Himanshu Kothari"
           ],
-          "doi": "10.1128/msystems.01071-26",
-          "url": "https://www.semanticscholar.org/paper/177f02f12a793574ce12cb7c7bd2e7acc2ed4f96",
+          "doi": "10.64898/2026.11.18.764573",
+          "url": "https://www.semanticscholar.org/paper/5762f66334e8db002416d2b850a5403ec1a4a870",
           "citation_count": 0
         },
         {
-          "id": "263288bc6f7e3add93dbcf76296c451de6e61639",
-          "title": "Resilience of blue carbon microbiomes in response to ecological and anthropogenic filtering",
+          "id": "85991c827bff1baf87fe6a434befb7f05f76f2bc",
+          "title": "Ecological and metabolic signatures of biofilm viromes across a national river surveillance network",
           "year": 2026,
-          "journal": "Nature Communications",
+          "journal": "bioRxiv",
           "authors": [
-            "Lei-Lei Xiao",
-            "Jian Liu",
-            "A. J. Tanentzap"
+            "S. Busi",
+            "A. Thorpe",
+            "Jonathan Warren"
           ],
-          "doi": "10.1038/s41467-026-77867-5",
-          "url": "https://www.semanticscholar.org/paper/263288bc6f7e3add93dbcf76296c451de6e61639",
-          "citation_count": 0
-        },
-        {
-          "id": "6920ec983ca6218aabcca294ca89ec4f714bd52a",
-          "title": "A metagenomic snapshot of metabolic potentials in wintertime eutrophic sediments of Lake Taihu inferred from metagenome-assembled genomes",
-          "year": 2026,
-          "journal": "Frontiers in Microbiology",
-          "authors": [
-            "Qi Wei",
-            "Ya-Jie Li",
-            "Ai-Dong Ruan"
-          ],
-          "doi": "10.3389/fmicb.2026.1929411",
-          "url": "https://www.semanticscholar.org/paper/6920ec983ca6218aabcca294ca89ec4f714bd52a",
+          "doi": "10.64898/2026.10.26.761785",
+          "url": "https://www.semanticscholar.org/paper/85991c827bff1baf87fe6a434befb7f05f76f2bc",
           "citation_count": 0
         }
       ],
@@ -2864,8 +2864,8 @@
         "virus",
         "water"
       ],
-      "detail_enriched_at": "2026-11-11T01:16:36.656455+00:00",
-      "edges_enriched_at": "2026-11-11T01:16:37.273541+00:00"
+      "detail_enriched_at": "2026-12-11T10:57:58.872470+00:00",
+      "edges_enriched_at": "2026-12-11T10:58:19.721583+00:00"
     },
     {
       "id": "4446691e6a396af15a537e303adf33c494f25c88",
@@ -4822,48 +4822,6 @@
       "references": [],
       "similar_papers": [
         {
-          "id": "4e87d31c27da867c1e14e2b3d2f4e8aa34a71573",
-          "title": "Enriched multifunctional microbes coupling antibiotic resistance risk and nitrogen metabolic potential in eutrophic lakes.",
-          "year": 2026,
-          "journal": "Environmental Research",
-          "authors": [
-            "Hao Li",
-            "Jia-Wen Wang",
-            "Ying-Hao Li"
-          ],
-          "doi": "10.1016/j.envres.2026.125764",
-          "url": "https://www.semanticscholar.org/paper/4e87d31c27da867c1e14e2b3d2f4e8aa34a71573",
-          "citation_count": 0
-        },
-        {
-          "id": "6137cd6a75c30e76d9c9ae6b1eded52dc1cfc147",
-          "title": "Plastiome in seagrass meadows: higher health risk of plastisphere beneath leaf canopy than that in root sediment.",
-          "year": 2026,
-          "journal": "Water Research",
-          "authors": [
-            "Yu Xia",
-            "Pei-Min Li",
-            "Yi-Wei Tao"
-          ],
-          "doi": "10.1016/j.watres.2026.127068",
-          "url": "https://www.semanticscholar.org/paper/6137cd6a75c30e76d9c9ae6b1eded52dc1cfc147",
-          "citation_count": 0
-        },
-        {
-          "id": "18f0a96beeae24bb12b4e5f3ef63e33f12e846b3",
-          "title": "Effects of biogas slurry-borne antibiotics and polypropylene microplastics on the rhizosphere microbiome and metabolome of Hybrid Pennisetum.",
-          "year": 2026,
-          "journal": "Ecotoxicology and Environmental Safety",
-          "authors": [
-            "Xi-Liang Song",
-            "Lin-Hong Teng",
-            "Hong Jiang"
-          ],
-          "doi": "10.1016/j.ecoenv.2026.120843",
-          "url": "https://www.semanticscholar.org/paper/18f0a96beeae24bb12b4e5f3ef63e33f12e846b3",
-          "citation_count": 0
-        },
-        {
           "id": "05952574180ac61a0390b1c551ecc2afad09d539",
           "title": "From environmental gradients to putative intrinsic resistance: Deciphering the soil resistome across Mongolian Plateau grasslands.",
           "year": 2026,
@@ -4888,6 +4846,48 @@
           "doi": "10.69667/ajs.261007",
           "url": "https://www.semanticscholar.org/paper/968bb17ab83232b2a12833a6c884dd12a6f00764",
           "citation_count": 0
+        },
+        {
+          "id": "52f7f25a2d86577648ff2654b46d2a28ba226331",
+          "title": "Micro- and nanoplastics in agricultural soils: impacts on soil functions, microbial dynamics, and plant health.",
+          "year": 2026,
+          "journal": "Functional Plant Biology",
+          "authors": [
+            "A. Imran",
+            "Zeeshan Khan",
+            "H. Iftikhar"
+          ],
+          "doi": "10.1071/FP26043",
+          "url": "https://www.semanticscholar.org/paper/52f7f25a2d86577648ff2654b46d2a28ba226331",
+          "citation_count": 0
+        },
+        {
+          "id": "bb0a5d8a95c03f7e4078caf9ffa77ca1978f36de",
+          "title": "Biochar facilitates the recovery of seagrass meadows under antibiotic stress by alleviating microbial community disruption.",
+          "year": 2026,
+          "journal": "Marine Pollution Bulletin",
+          "authors": [
+            "Lu-Xiang Chen",
+            "Jian Zhang",
+            "Jun-De Dong"
+          ],
+          "doi": "10.1016/j.marpolbul.2026.120558",
+          "url": "https://www.semanticscholar.org/paper/bb0a5d8a95c03f7e4078caf9ffa77ca1978f36de",
+          "citation_count": 0
+        },
+        {
+          "id": "69f751e0861f9a00c4bf3874d9b5854292e61507",
+          "title": "How agricultural legacy shapes the drought response of the wheat rhizobiome",
+          "year": 2026,
+          "journal": "Environmental Microbiome",
+          "authors": [
+            "Elena Kost",
+            "D. Kundel",
+            "Ralf C. Mueller"
+          ],
+          "doi": "10.1186/s40793-026-00976-7",
+          "url": "https://www.semanticscholar.org/paper/69f751e0861f9a00c4bf3874d9b5854292e61507",
+          "citation_count": 0
         }
       ],
       "fields_of_study": [
@@ -4907,7 +4907,7 @@
         "virus"
       ],
       "detail_enriched_at": "2026-12-10T09:45:34.815061+00:00",
-      "edges_enriched_at": "2026-11-11T01:16:37.273541+00:00"
+      "edges_enriched_at": "2026-12-11T10:58:19.721583+00:00"
     },
     {
       "id": "7ac0a7090f56bc0cdd91cd6d0434f81c88694773",
@@ -7227,7 +7227,7 @@
       "url": "https://www.semanticscholar.org/paper/bbc947f427a96e1de4e115c01088fd8c0a8ff334",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/bbc947f427a96e1de4e115c01088fd8c0a8ff334",
       "pdf_url": "",
-      "citation_count": 6,
+      "citation_count": 7,
       "influential_citation_count": 0,
       "reference_count": 101,
       "references": [],
@@ -10327,7 +10327,7 @@
       "url": "https://www.semanticscholar.org/paper/a66853c8eecdbe4a8bee9e7732cf9838f3882ab6",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/a66853c8eecdbe4a8bee9e7732cf9838f3882ab6",
       "pdf_url": "https://doi.org/10.1002/advs.202511707",
-      "citation_count": 4,
+      "citation_count": 5,
       "influential_citation_count": 0,
       "reference_count": 59,
       "references": [
@@ -10512,7 +10512,7 @@
       "url": "https://www.semanticscholar.org/paper/d4eac4dd19f28e9075ad1959ce668e1b399eed59",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/d4eac4dd19f28e9075ad1959ce668e1b399eed59",
       "pdf_url": "https://www.nature.com/articles/s41467-025-64938-2.pdf",
-      "citation_count": 20,
+      "citation_count": 21,
       "influential_citation_count": 1,
       "reference_count": 108,
       "references": [
@@ -13063,7 +13063,7 @@
       "url": "https://www.semanticscholar.org/paper/55afb59b78315b27c466005799cd80ecebdc3e9e",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/55afb59b78315b27c466005799cd80ecebdc3e9e",
       "pdf_url": "https://www.nature.com/articles/s41467-025-61568-6.pdf",
-      "citation_count": 8,
+      "citation_count": 9,
       "influential_citation_count": 0,
       "reference_count": 161,
       "references": [
@@ -14228,7 +14228,7 @@
       "url": "https://www.semanticscholar.org/paper/65d85aa951163dfc8342d5694d09ba0c4a9afee5",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/65d85aa951163dfc8342d5694d09ba0c4a9afee5",
       "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/advs.202506449",
-      "citation_count": 26,
+      "citation_count": 27,
       "influential_citation_count": 1,
       "reference_count": 75,
       "references": [
@@ -15166,7 +15166,7 @@
       "url": "https://www.semanticscholar.org/paper/a9ba81765244068cf52fcc88b674e732a46a21d4",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/a9ba81765244068cf52fcc88b674e732a46a21d4",
       "pdf_url": "https://link.springer.com/content/pdf/10.1007/s44370-025-00015-y.pdf",
-      "citation_count": 12,
+      "citation_count": 13,
       "influential_citation_count": 1,
       "reference_count": 310,
       "references": [
@@ -16790,7 +16790,7 @@
       "url": "https://www.semanticscholar.org/paper/2921503b80581d3c4df29c2f2ee3462156eca712",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/2921503b80581d3c4df29c2f2ee3462156eca712",
       "pdf_url": "https://www.researchsquare.com/article/rs-3962026/latest.pdf",
-      "citation_count": 43,
+      "citation_count": 44,
       "influential_citation_count": 2,
       "reference_count": 81,
       "references": [
@@ -19259,7 +19259,7 @@
       "url": "https://www.semanticscholar.org/paper/29f497c4f25336b2792d27c9d7e2f42ebb5798b5",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/29f497c4f25336b2792d27c9d7e2f42ebb5798b5",
       "pdf_url": "https://microbiomejournal.biomedcentral.com/counter/pdf/10.1186/s40168-024-01853-6",
-      "citation_count": 25,
+      "citation_count": 26,
       "influential_citation_count": 1,
       "reference_count": 74,
       "references": [
@@ -19588,7 +19588,7 @@
       "url": "https://www.semanticscholar.org/paper/5d7784107f6f3dbe0f3b03a8712735d67483382b",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/5d7784107f6f3dbe0f3b03a8712735d67483382b",
       "pdf_url": "https://www.nature.com/articles/s41467-025-59154-x.pdf",
-      "citation_count": 14,
+      "citation_count": 15,
       "influential_citation_count": 4,
       "reference_count": 105,
       "references": [
@@ -21611,7 +21611,7 @@
       "url": "https://www.semanticscholar.org/paper/cccb626058776ce9a5d4c049eb7d1dfa559e8c03",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/cccb626058776ce9a5d4c049eb7d1dfa559e8c03",
       "pdf_url": "https://www.nature.com/articles/s41467-024-47600-1.pdf",
-      "citation_count": 71,
+      "citation_count": 72,
       "influential_citation_count": 13,
       "reference_count": 134,
       "references": [
@@ -23316,7 +23316,7 @@
       "url": "https://www.semanticscholar.org/paper/dc213dc5c7358640e39b1687863e4ed6def15faf",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/dc213dc5c7358640e39b1687863e4ed6def15faf",
       "pdf_url": "https://doi.org/10.1093/ismeco/ycae084",
-      "citation_count": 3,
+      "citation_count": 4,
       "influential_citation_count": 0,
       "reference_count": 127,
       "references": [
@@ -23589,7 +23589,7 @@
       "url": "https://www.semanticscholar.org/paper/13fd1521fd3269aa0b4627f07f8a741fced7900d",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/13fd1521fd3269aa0b4627f07f8a741fced7900d",
       "pdf_url": "https://academic.oup.com/ismej/advance-article-pdf/doi/10.1093/ismejo/wrae035/56901770/wrae035.pdf",
-      "citation_count": 27,
+      "citation_count": 28,
       "influential_citation_count": 5,
       "reference_count": 113,
       "references": [
@@ -23731,118 +23731,6 @@
       ],
       "detail_enriched_at": "2026-12-02T16:53:28.882292+00:00",
       "edges_enriched_at": "2026-12-02T16:53:55.716460+00:00"
-    },
-    {
-      "id": "6a48edd3a428d70634666d18ad2f8e575a22be60",
-      "semantic_scholar_id": "6a48edd3a428d70634666d18ad2f8e575a22be60",
-      "source": "Semantic Scholar",
-      "pmid": "37966591",
-      "doi": "10.1007/978-1-0716-3549-0_3",
-      "title": "Breaking the Ice: A Review of Phages in Polar Ecosystems.",
-      "authors": [
-        "M. Heinrichs",
-        "G. J. Piedade",
-        "O. Popa",
-        "P. Sommers",
-        "G. Trubl",
-        "J. Weissenbach",
-        "J. Rahlff"
-      ],
-      "journal": "Methods in molecular biology",
-      "publication_date": "2024-01-01",
-      "abstract": "Bacteriophages, or phages, are viruses that infect and replicate within bacterial hosts, playing a significant role in regulating microbial populations and ecosystem dynamics. However, phages from extreme environments such as polar regions remain relatively understudied due to challenges such as restricted ecosystem access and low biomass. Understanding the diversity, structure, and functions of polar phages is crucial for advancing our knowledge of the microbial ecology and biogeochemistry of these environments. In this review, we will explore the current state of knowledge on phages from the Arctic and Antarctic, focusing on insights gained from -omic studies, phage isolation, and virus-like particle abundance data. Metagenomic studies of polar environments have revealed a high diversity of phages with unique genetic characteristics, providing insights into their evolutionary and ecological roles. Phage isolation studies have identified novel phage-host interactions and contributed to the discovery of new phage species. Virus-like particle abundance and lysis rate data, on the other hand, have highlighted the importance of phages in regulating bacterial populations and nutrient cycling in polar environments. Overall, this review aims to provide a comprehensive overview of the current state of knowledge about polar phages, and by synthesizing these different sources of information, we can better understand the diversity, dynamics, and functions of polar phages in the context of ongoing climate change, which will help to predict how polar ecosystems and residing phages may respond to future environmental perturbations.",
-      "url": "https://www.semanticscholar.org/paper/6a48edd3a428d70634666d18ad2f8e575a22be60",
-      "semantic_scholar_url": "https://www.semanticscholar.org/paper/6a48edd3a428d70634666d18ad2f8e575a22be60",
-      "pdf_url": "https://ecoevorxiv.org/repository/object/5436/download/12203/",
-      "citation_count": 17,
-      "influential_citation_count": 1,
-      "reference_count": 0,
-      "references": [],
-      "similar_papers": [
-        {
-          "id": "4d6b69f2f268974e61c8addb086aa15c9e18bfe7",
-          "title": "Analysis of bacteriophage diversity in Ganga river ecosystem: insights from metagenome-based sequencing.",
-          "year": 2026,
-          "journal": "International Microbiology",
-          "authors": [
-            "Annapurna Katara",
-            "Sumit Chand",
-            "Vijeta Chaudhry"
-          ],
-          "doi": "10.1007/s10123-026-00901-5",
-          "url": "https://www.semanticscholar.org/paper/4d6b69f2f268974e61c8addb086aa15c9e18bfe7",
-          "citation_count": 0
-        },
-        {
-          "id": "7db612558efff92fb064239138c82542d081f74d",
-          "title": "Enterobacteriaceae and Bacteriophages: Implications Against Antimicrobial Resistance.",
-          "year": 2026,
-          "journal": "Letters in Applied Microbiology",
-          "authors": [
-            "Ramya Ramadoss",
-            "Balasubramanian Moovarkumudalvan",
-            "Pradeep Jothimani"
-          ],
-          "doi": "10.1093/lambio/ovag095",
-          "url": "https://www.semanticscholar.org/paper/7db612558efff92fb064239138c82542d081f74d",
-          "citation_count": 0
-        },
-        {
-          "id": "c49ad064feafd3d5a6443d05a566a21e6646544c",
-          "title": "Engineered bacteriophages for bacterial control and detection: From genome design to translation.",
-          "year": 2026,
-          "journal": "Microbiology Research",
-          "authors": [
-            "Jinwoo Kim"
-          ],
-          "doi": "10.1016/j.micres.2026.128754",
-          "url": "https://www.semanticscholar.org/paper/c49ad064feafd3d5a6443d05a566a21e6646544c",
-          "citation_count": 0
-        },
-        {
-          "id": "21558d486098cf614dafcf603bfb807731e2f819",
-          "title": "Interactions between antimicrobials impact jumbo phage control of Burkholderia glumae.",
-          "year": 2026,
-          "journal": "Microbiology Research",
-          "authors": [
-            "Brittany S. I. Supina",
-            "J. J. Dennis"
-          ],
-          "doi": "10.1016/j.micres.2026.128796",
-          "url": "https://www.semanticscholar.org/paper/21558d486098cf614dafcf603bfb807731e2f819",
-          "citation_count": 0
-        },
-        {
-          "id": "e2a9589f939d6d9df155c09b716d7e25449d2704",
-          "title": "Viral biodiversity and human health - the potential role of environmental bacteriophages in training the human immune system.",
-          "year": 2026,
-          "journal": "FEMS Microbiology Ecology",
-          "authors": [
-            "Martin Romantschuk",
-            "R. Malmgren",
-            "Nina S. Atanasova"
-          ],
-          "doi": "10.1093/femsec/fiag122",
-          "url": "https://www.semanticscholar.org/paper/e2a9589f939d6d9df155c09b716d7e25449d2704",
-          "citation_count": 0
-        }
-      ],
-      "fields_of_study": [
-        "Medicine"
-      ],
-      "publication_types": [
-        "JournalArticle",
-        "Review"
-      ],
-      "tldr": "This review will explore the current state of knowledge on phages from the Arctic and Antarctic, focusing on insights gained from -omic studies, phage isolation, and virus-like particle abundance data to better understand the diversity, dynamics, and functions of polar phages in the context of ongoing climate change.",
-      "metrics_source": "Semantic Scholar",
-      "tags": [
-        "biogeochemistry",
-        "virus",
-        "water"
-      ],
-      "detail_enriched_at": "2026-11-14T01:28:59.021511+00:00",
-      "edges_enriched_at": "2026-11-14T01:29:19.730091+00:00"
     },
     {
       "id": "f884b7bad9504859b0e859a37890c0f66ab0e712",
@@ -24505,6 +24393,118 @@
       ],
       "detail_enriched_at": "2026-12-02T16:53:28.882292+00:00",
       "edges_enriched_at": "2026-12-03T21:03:48.211587+00:00"
+    },
+    {
+      "id": "6a48edd3a428d70634666d18ad2f8e575a22be60",
+      "semantic_scholar_id": "6a48edd3a428d70634666d18ad2f8e575a22be60",
+      "source": "Semantic Scholar",
+      "pmid": "37966591",
+      "doi": "10.1007/978-1-0716-3549-0_3",
+      "title": "Breaking the Ice: A Review of Phages in Polar Ecosystems.",
+      "authors": [
+        "M. Heinrichs",
+        "G. J. Piedade",
+        "O. Popa",
+        "P. Sommers",
+        "G. Trubl",
+        "J. Weissenbach",
+        "J. Rahlff"
+      ],
+      "journal": "Methods in molecular biology",
+      "publication_date": "2024-01-01",
+      "abstract": "Bacteriophages, or phages, are viruses that infect and replicate within bacterial hosts, playing a significant role in regulating microbial populations and ecosystem dynamics. However, phages from extreme environments such as polar regions remain relatively understudied due to challenges such as restricted ecosystem access and low biomass. Understanding the diversity, structure, and functions of polar phages is crucial for advancing our knowledge of the microbial ecology and biogeochemistry of these environments. In this review, we will explore the current state of knowledge on phages from the Arctic and Antarctic, focusing on insights gained from -omic studies, phage isolation, and virus-like particle abundance data. Metagenomic studies of polar environments have revealed a high diversity of phages with unique genetic characteristics, providing insights into their evolutionary and ecological roles. Phage isolation studies have identified novel phage-host interactions and contributed to the discovery of new phage species. Virus-like particle abundance and lysis rate data, on the other hand, have highlighted the importance of phages in regulating bacterial populations and nutrient cycling in polar environments. Overall, this review aims to provide a comprehensive overview of the current state of knowledge about polar phages, and by synthesizing these different sources of information, we can better understand the diversity, dynamics, and functions of polar phages in the context of ongoing climate change, which will help to predict how polar ecosystems and residing phages may respond to future environmental perturbations.",
+      "url": "https://www.semanticscholar.org/paper/6a48edd3a428d70634666d18ad2f8e575a22be60",
+      "semantic_scholar_url": "https://www.semanticscholar.org/paper/6a48edd3a428d70634666d18ad2f8e575a22be60",
+      "pdf_url": "https://ecoevorxiv.org/repository/object/5436/download/12203/",
+      "citation_count": 17,
+      "influential_citation_count": 1,
+      "reference_count": 0,
+      "references": [],
+      "similar_papers": [
+        {
+          "id": "4d6b69f2f268974e61c8addb086aa15c9e18bfe7",
+          "title": "Analysis of bacteriophage diversity in Ganga river ecosystem: insights from metagenome-based sequencing.",
+          "year": 2026,
+          "journal": "International Microbiology",
+          "authors": [
+            "Annapurna Katara",
+            "Sumit Chand",
+            "Vijeta Chaudhry"
+          ],
+          "doi": "10.1007/s10123-026-00901-5",
+          "url": "https://www.semanticscholar.org/paper/4d6b69f2f268974e61c8addb086aa15c9e18bfe7",
+          "citation_count": 0
+        },
+        {
+          "id": "7db612558efff92fb064239138c82542d081f74d",
+          "title": "Enterobacteriaceae and Bacteriophages: Implications Against Antimicrobial Resistance.",
+          "year": 2026,
+          "journal": "Letters in Applied Microbiology",
+          "authors": [
+            "Ramya Ramadoss",
+            "Balasubramanian Moovarkumudalvan",
+            "Pradeep Jothimani"
+          ],
+          "doi": "10.1093/lambio/ovag095",
+          "url": "https://www.semanticscholar.org/paper/7db612558efff92fb064239138c82542d081f74d",
+          "citation_count": 0
+        },
+        {
+          "id": "c49ad064feafd3d5a6443d05a566a21e6646544c",
+          "title": "Engineered bacteriophages for bacterial control and detection: From genome design to translation.",
+          "year": 2026,
+          "journal": "Microbiology Research",
+          "authors": [
+            "Jinwoo Kim"
+          ],
+          "doi": "10.1016/j.micres.2026.128754",
+          "url": "https://www.semanticscholar.org/paper/c49ad064feafd3d5a6443d05a566a21e6646544c",
+          "citation_count": 0
+        },
+        {
+          "id": "21558d486098cf614dafcf603bfb807731e2f819",
+          "title": "Interactions between antimicrobials impact jumbo phage control of Burkholderia glumae.",
+          "year": 2026,
+          "journal": "Microbiology Research",
+          "authors": [
+            "Brittany S. I. Supina",
+            "J. J. Dennis"
+          ],
+          "doi": "10.1016/j.micres.2026.128796",
+          "url": "https://www.semanticscholar.org/paper/21558d486098cf614dafcf603bfb807731e2f819",
+          "citation_count": 0
+        },
+        {
+          "id": "e2a9589f939d6d9df155c09b716d7e25449d2704",
+          "title": "Viral biodiversity and human health - the potential role of environmental bacteriophages in training the human immune system.",
+          "year": 2026,
+          "journal": "FEMS Microbiology Ecology",
+          "authors": [
+            "Martin Romantschuk",
+            "R. Malmgren",
+            "Nina S. Atanasova"
+          ],
+          "doi": "10.1093/femsec/fiag122",
+          "url": "https://www.semanticscholar.org/paper/e2a9589f939d6d9df155c09b716d7e25449d2704",
+          "citation_count": 0
+        }
+      ],
+      "fields_of_study": [
+        "Medicine"
+      ],
+      "publication_types": [
+        "JournalArticle",
+        "Review"
+      ],
+      "tldr": "This review will explore the current state of knowledge on phages from the Arctic and Antarctic, focusing on insights gained from -omic studies, phage isolation, and virus-like particle abundance data to better understand the diversity, dynamics, and functions of polar phages in the context of ongoing climate change.",
+      "metrics_source": "Semantic Scholar",
+      "tags": [
+        "biogeochemistry",
+        "virus",
+        "water"
+      ],
+      "detail_enriched_at": "2026-11-14T01:28:59.021511+00:00",
+      "edges_enriched_at": "2026-11-14T01:29:19.730091+00:00"
     },
     {
       "id": "0955c58f16df455103cb943222fe32476d42f2c9",
@@ -25353,7 +25353,7 @@
       "url": "https://www.semanticscholar.org/paper/5518a7a6bc1c0d330325dc3a873353ed79978eac",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/5518a7a6bc1c0d330325dc3a873353ed79978eac",
       "pdf_url": "",
-      "citation_count": 32,
+      "citation_count": 33,
       "influential_citation_count": 3,
       "reference_count": 75,
       "references": [],
@@ -25622,7 +25622,7 @@
       "url": "https://www.semanticscholar.org/paper/44a815ec6f202b1676f630d05a3e15c3f8864842",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/44a815ec6f202b1676f630d05a3e15c3f8864842",
       "pdf_url": "https://www.mdpi.com/2223-7747/12/17/3066/pdf?version=1693192440",
-      "citation_count": 45,
+      "citation_count": 46,
       "influential_citation_count": 0,
       "reference_count": 185,
       "references": [
@@ -26847,7 +26847,7 @@
       "url": "https://www.semanticscholar.org/paper/733d09023ff28fb32d628436806a552c3fe2d400",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/733d09023ff28fb32d628436806a552c3fe2d400",
       "pdf_url": "https://www.mdpi.com/2813-3145/2/2/19/pdf?version=1686715910",
-      "citation_count": 263,
+      "citation_count": 264,
       "influential_citation_count": 9,
       "reference_count": 248,
       "references": [
@@ -31138,7 +31138,7 @@
       "url": "https://www.semanticscholar.org/paper/dc9a570ba64f4de7fa1914d08f61b04d4254b7f6",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/dc9a570ba64f4de7fa1914d08f61b04d4254b7f6",
       "pdf_url": "https://www.nature.com/articles/s42003-022-04027-y.pdf",
-      "citation_count": 26,
+      "citation_count": 27,
       "influential_citation_count": 2,
       "reference_count": 127,
       "references": [
@@ -34375,7 +34375,7 @@
       "url": "https://www.semanticscholar.org/paper/9c4349738ee1816bea240e8e886f4a5394d7f196",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/9c4349738ee1816bea240e8e886f4a5394d7f196",
       "pdf_url": "https://www.annualreviews.org/doi/pdf/10.1146/annurev-arplant-061722-090342",
-      "citation_count": 402,
+      "citation_count": 403,
       "influential_citation_count": 12,
       "reference_count": 0,
       "references": [],
@@ -41461,6 +41461,116 @@
       "edges_enriched_at": "2026-12-04T10:43:51.038095+00:00"
     },
     {
+      "id": "86dd778bf622faa10b54386015d01e452e7d3f34",
+      "semantic_scholar_id": "86dd778bf622faa10b54386015d01e452e7d3f34",
+      "source": "Semantic Scholar",
+      "pmid": "",
+      "doi": "10.1017/s1431927620023971",
+      "title": "Advances in Soft X-ray Tomography",
+      "authors": [
+        "V. Weinhardt",
+        "Jian-Hua Chen",
+        "A. Ekman",
+        "M. Le Gros",
+        "G. Mcdermott",
+        "C. Larabell"
+      ],
+      "journal": "Microscopy and Microanalysis",
+      "publication_date": "2020-08-01",
+      "abstract": "Soft x-ray tomography (SXT) has emerged as a unique method for three-dimensional (3D) imaging of single cells [1,2]. Soft x-rays from 284 to 543 eV (2.34 to 4.4 nm) generate contrast for cells in their native, wet state without the use of chemical fixation or staining. In this so-called “water window” energy range, absorption of photons by molecular building blocks, in particular carbon and nitrogen, prevails while water is nearly transparent. Over the last decade, several groups around the world including ours designed, built and applied x-ray microscopes for 3D imaging of bacteria, yeast, algae, plankton, protozoa, viruses, and immortalized and primary cells [3,4]. This presentation will focus on describing recent advances in instrumentation, acquisition strategies, and novel application directions of SXT.",
+      "url": "https://www.semanticscholar.org/paper/86dd778bf622faa10b54386015d01e452e7d3f34",
+      "semantic_scholar_url": "https://www.semanticscholar.org/paper/86dd778bf622faa10b54386015d01e452e7d3f34",
+      "pdf_url": "https://doi.org/10.1017/s1431927620023971",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "reference_count": 15,
+      "references": [],
+      "similar_papers": [
+        {
+          "id": "ed89e7f47e1735de562aba40c07b9c22a8ad95ac",
+          "title": "Design and Development\nof the Soft X-ray Ptychographic\nNanoscopy Beamline at the Hefei Advanced Light Facility",
+          "year": 2026,
+          "journal": "Photon Science",
+          "authors": [
+            "Yong-Qi Dong",
+            "Ke-Ran Zhu",
+            "Liang Chen"
+          ],
+          "doi": "10.1021/photonsci.6c00047",
+          "url": "https://www.semanticscholar.org/paper/ed89e7f47e1735de562aba40c07b9c22a8ad95ac",
+          "citation_count": 0
+        },
+        {
+          "id": "427caf13b97c281c00758b4a6a00fda1ed400025",
+          "title": "Visualising Physcomitrium patens protoplasts with full-rotation soft X-ray tomography.",
+          "year": 2026,
+          "journal": "Journal of Microscopy",
+          "authors": [
+            "Fariha Mahzabin Annesha",
+            "Sadia S. Tamanna",
+            "Katharina Grasser"
+          ],
+          "doi": "10.1111/jmi.70164",
+          "url": "https://www.semanticscholar.org/paper/427caf13b97c281c00758b4a6a00fda1ed400025",
+          "citation_count": 0
+        },
+        {
+          "id": "6a50c4e0345ca42a181ec7fc233d349b144e1d19",
+          "title": "Development of an adaptive x-ray imaging optical system for high-resolution full-field microscopy",
+          "year": 2026,
+          "journal": "Advances in X-Ray/EUV Sources, Optics, and Components XXI",
+          "authors": [
+            "S. Matsuyama",
+            "T. Inoue",
+            "R. Minamisawa"
+          ],
+          "doi": "10.1117/12.3114220",
+          "url": "https://www.semanticscholar.org/paper/6a50c4e0345ca42a181ec7fc233d349b144e1d19",
+          "citation_count": 0
+        },
+        {
+          "id": "634f9b1987541c3f1b18b565fc52af567ae0d832",
+          "title": "Light-Sheet Microscopy\nbeyond 3D Imaging: Scalable\nand Quantitative Measurement across Biomedical and Analytical Sciences",
+          "year": 2026,
+          "journal": "Chemical &amp; Biomedical\nImaging",
+          "authors": [
+            "Sooyeon Kim",
+            "Takuya Hidaka",
+            "Latiefa Kamarulzaman"
+          ],
+          "doi": "10.1021/cbmi.6c00167",
+          "url": "https://www.semanticscholar.org/paper/634f9b1987541c3f1b18b565fc52af567ae0d832",
+          "citation_count": 0
+        },
+        {
+          "id": "c2965b74d948b9b5d5c1b78cf9cce420e61cd812",
+          "title": "eLife Assessment: An open-source, high resolution, automated fluorescence microscope",
+          "year": 2023,
+          "journal": "",
+          "authors": [
+            "F. Campelo"
+          ],
+          "doi": "10.7554/elife.89826.1.sa2",
+          "url": "https://www.semanticscholar.org/paper/c2965b74d948b9b5d5c1b78cf9cce420e61cd812",
+          "citation_count": 10
+        }
+      ],
+      "fields_of_study": [
+        "Materials Science"
+      ],
+      "publication_types": [],
+      "tldr": "",
+      "metrics_source": "Semantic Scholar",
+      "tags": [
+        "carbon",
+        "nitrogen",
+        "virus",
+        "water"
+      ],
+      "detail_enriched_at": "2026-12-02T16:53:28.882292+00:00",
+      "edges_enriched_at": "2026-12-06T02:25:31.230096+00:00"
+    },
+    {
       "id": "f094760e8c9d05ee4f445f7c1a3e8e7e43c335cb",
       "semantic_scholar_id": "f094760e8c9d05ee4f445f7c1a3e8e7e43c335cb",
       "source": "Semantic Scholar",
@@ -41621,116 +41731,6 @@
       ],
       "detail_enriched_at": "2026-12-02T16:53:28.882292+00:00",
       "edges_enriched_at": "2026-12-05T02:56:44.821014+00:00"
-    },
-    {
-      "id": "86dd778bf622faa10b54386015d01e452e7d3f34",
-      "semantic_scholar_id": "86dd778bf622faa10b54386015d01e452e7d3f34",
-      "source": "Semantic Scholar",
-      "pmid": "",
-      "doi": "10.1017/s1431927620023971",
-      "title": "Advances in Soft X-ray Tomography",
-      "authors": [
-        "V. Weinhardt",
-        "Jian-Hua Chen",
-        "A. Ekman",
-        "M. Le Gros",
-        "G. Mcdermott",
-        "C. Larabell"
-      ],
-      "journal": "Microscopy and Microanalysis",
-      "publication_date": "2020-08-01",
-      "abstract": "Soft x-ray tomography (SXT) has emerged as a unique method for three-dimensional (3D) imaging of single cells [1,2]. Soft x-rays from 284 to 543 eV (2.34 to 4.4 nm) generate contrast for cells in their native, wet state without the use of chemical fixation or staining. In this so-called “water window” energy range, absorption of photons by molecular building blocks, in particular carbon and nitrogen, prevails while water is nearly transparent. Over the last decade, several groups around the world including ours designed, built and applied x-ray microscopes for 3D imaging of bacteria, yeast, algae, plankton, protozoa, viruses, and immortalized and primary cells [3,4]. This presentation will focus on describing recent advances in instrumentation, acquisition strategies, and novel application directions of SXT.",
-      "url": "https://www.semanticscholar.org/paper/86dd778bf622faa10b54386015d01e452e7d3f34",
-      "semantic_scholar_url": "https://www.semanticscholar.org/paper/86dd778bf622faa10b54386015d01e452e7d3f34",
-      "pdf_url": "https://doi.org/10.1017/s1431927620023971",
-      "citation_count": 0,
-      "influential_citation_count": 0,
-      "reference_count": 15,
-      "references": [],
-      "similar_papers": [
-        {
-          "id": "ed89e7f47e1735de562aba40c07b9c22a8ad95ac",
-          "title": "Design and Development\nof the Soft X-ray Ptychographic\nNanoscopy Beamline at the Hefei Advanced Light Facility",
-          "year": 2026,
-          "journal": "Photon Science",
-          "authors": [
-            "Yong-Qi Dong",
-            "Ke-Ran Zhu",
-            "Liang Chen"
-          ],
-          "doi": "10.1021/photonsci.6c00047",
-          "url": "https://www.semanticscholar.org/paper/ed89e7f47e1735de562aba40c07b9c22a8ad95ac",
-          "citation_count": 0
-        },
-        {
-          "id": "427caf13b97c281c00758b4a6a00fda1ed400025",
-          "title": "Visualising Physcomitrium patens protoplasts with full-rotation soft X-ray tomography.",
-          "year": 2026,
-          "journal": "Journal of Microscopy",
-          "authors": [
-            "Fariha Mahzabin Annesha",
-            "Sadia S. Tamanna",
-            "Katharina Grasser"
-          ],
-          "doi": "10.1111/jmi.70164",
-          "url": "https://www.semanticscholar.org/paper/427caf13b97c281c00758b4a6a00fda1ed400025",
-          "citation_count": 0
-        },
-        {
-          "id": "6a50c4e0345ca42a181ec7fc233d349b144e1d19",
-          "title": "Development of an adaptive x-ray imaging optical system for high-resolution full-field microscopy",
-          "year": 2026,
-          "journal": "Advances in X-Ray/EUV Sources, Optics, and Components XXI",
-          "authors": [
-            "S. Matsuyama",
-            "T. Inoue",
-            "R. Minamisawa"
-          ],
-          "doi": "10.1117/12.3114220",
-          "url": "https://www.semanticscholar.org/paper/6a50c4e0345ca42a181ec7fc233d349b144e1d19",
-          "citation_count": 0
-        },
-        {
-          "id": "634f9b1987541c3f1b18b565fc52af567ae0d832",
-          "title": "Light-Sheet Microscopy\nbeyond 3D Imaging: Scalable\nand Quantitative Measurement across Biomedical and Analytical Sciences",
-          "year": 2026,
-          "journal": "Chemical &amp; Biomedical\nImaging",
-          "authors": [
-            "Sooyeon Kim",
-            "Takuya Hidaka",
-            "Latiefa Kamarulzaman"
-          ],
-          "doi": "10.1021/cbmi.6c00167",
-          "url": "https://www.semanticscholar.org/paper/634f9b1987541c3f1b18b565fc52af567ae0d832",
-          "citation_count": 0
-        },
-        {
-          "id": "c2965b74d948b9b5d5c1b78cf9cce420e61cd812",
-          "title": "eLife Assessment: An open-source, high resolution, automated fluorescence microscope",
-          "year": 2023,
-          "journal": "",
-          "authors": [
-            "F. Campelo"
-          ],
-          "doi": "10.7554/elife.89826.1.sa2",
-          "url": "https://www.semanticscholar.org/paper/c2965b74d948b9b5d5c1b78cf9cce420e61cd812",
-          "citation_count": 10
-        }
-      ],
-      "fields_of_study": [
-        "Materials Science"
-      ],
-      "publication_types": [],
-      "tldr": "",
-      "metrics_source": "Semantic Scholar",
-      "tags": [
-        "carbon",
-        "nitrogen",
-        "virus",
-        "water"
-      ],
-      "detail_enriched_at": "2026-12-02T16:53:28.882292+00:00",
-      "edges_enriched_at": "2026-12-06T02:25:31.230096+00:00"
     },
     {
       "id": "d083e898c73f01cd46b87ec582b70f1cf8a4540c",
@@ -45189,7 +45189,7 @@
       "url": "https://www.semanticscholar.org/paper/7d6540022527d2bdc60d4c521fbe41f3e58b8dc0",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/7d6540022527d2bdc60d4c521fbe41f3e58b8dc0",
       "pdf_url": "https://www.nature.com/articles/s41564-018-0190-y.pdf",
-      "citation_count": 573,
+      "citation_count": 574,
       "influential_citation_count": 30,
       "reference_count": 70,
       "references": [
@@ -48486,7 +48486,7 @@
       "url": "https://www.semanticscholar.org/paper/239cd97f65fef3766bce363358427e449b4f3c99",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/239cd97f65fef3766bce363358427e449b4f3c99",
       "pdf_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0057355&type=printable",
-      "citation_count": 341,
+      "citation_count": 342,
       "influential_citation_count": 24,
       "reference_count": 74,
       "references": [
