@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T11:15:39.434096+00:00",
+  "updated_at": "2026-12-13T09:10:24.764347+00:00",
   "sources": [
     "Semantic Scholar"
   ],
@@ -3803,31 +3803,59 @@
       "references": [],
       "similar_papers": [
         {
-          "id": "752d79aec0b0a57d885731f24c9b8c04016e4aa3",
-          "title": "Microbial Carbon Use Efficiency in Soils Exhibits a Unimodal Relationship With Temperature Across the Agroecosystem",
+          "id": "5623eb9223dedb2a39738dff81a988d795984cfe",
+          "title": "Soil viruses as key regulators of the microbial carbon pump in deep soils",
           "year": 2026,
-          "journal": "Global Biogeochemical Cycles",
+          "journal": "Nature Ecology & Evolution",
           "authors": [
-            "Zi-Yi Li",
-            "Di Lin",
-            "Waseem Hassan"
+            "Xing-Jie Wu",
+            "Wan-Xue Han",
+            "Chao Liang"
           ],
-          "doi": "10.1029/2026GB009352",
-          "url": "https://www.semanticscholar.org/paper/752d79aec0b0a57d885731f24c9b8c04016e4aa3",
+          "doi": "10.1038/s41559-026-03207-x",
+          "url": "https://www.semanticscholar.org/paper/5623eb9223dedb2a39738dff81a988d795984cfe",
+          "citation_count": 1
+        },
+        {
+          "id": "9a579907048ce2146437f6398df7c38877e5c321",
+          "title": "Rhizosphere Resource–Niche Coupling Mediates A Respiratory Trade‐Off in Microbial Carbon Use Under Contrasting Agricultural Management",
+          "year": 2026,
+          "journal": "Advancement of science",
+          "authors": [
+            "Rong Jia",
+            "Xin-Jie Chen",
+            "Meng-Su Peng"
+          ],
+          "doi": "10.1002/advs.78900",
+          "url": "https://www.semanticscholar.org/paper/9a579907048ce2146437f6398df7c38877e5c321",
           "citation_count": 0
         },
         {
-          "id": "0b5dce217de8784d9837068de80d2f0ec932d865",
-          "title": "Biochar application alters soil properties and microbial gene profiles in a continuous cassava cropping system",
+          "id": "72e4a09b8e6c9ee58b544f515b8c341bba9a7a67",
+          "title": "Dual Constraints of Microbial Carbon Use Efficiency and Mineral Protection Govern Necromass Accrual",
           "year": 2026,
-          "journal": "PeerJ",
+          "journal": "Global Change Biology",
           "authors": [
-            "Yan-Mei Zhu",
-            "Jian-Bing Zhang",
-            "Yun-Dong Wei"
+            "Qiong Xiao",
+            "Bing-Fu Yao",
+            "Tian-Yi Qiu"
           ],
-          "doi": "10.7717/peerj.21731",
-          "url": "https://www.semanticscholar.org/paper/0b5dce217de8784d9837068de80d2f0ec932d865",
+          "doi": "10.1111/gcb.71162",
+          "url": "https://www.semanticscholar.org/paper/72e4a09b8e6c9ee58b544f515b8c341bba9a7a67",
+          "citation_count": 0
+        },
+        {
+          "id": "bddbd8d4786ca2d319efdc198d9ee98cbab627c7",
+          "title": "Soil-Dependent Microbial Metabolic Strategies Shape Microplastic-Induced Molecular Transformation of Dissolved Organic Matter",
+          "year": 2026,
+          "journal": "ACS Environmental Au",
+          "authors": [
+            "Li-Jia Lu",
+            "Zhuo-Ran Duan",
+            "Jia Shi"
+          ],
+          "doi": "10.1021/acsenvironau.6c00275",
+          "url": "https://www.semanticscholar.org/paper/bddbd8d4786ca2d319efdc198d9ee98cbab627c7",
           "citation_count": 0
         },
         {
@@ -3842,34 +3870,6 @@
           ],
           "doi": "10.1186/s44342-026-00078-3",
           "url": "https://www.semanticscholar.org/paper/6d29f36818d5741a23116c92121edc9d24c7befb",
-          "citation_count": 0
-        },
-        {
-          "id": "cbc0a234ab7846a1daae6242afb25da9af19e1f5",
-          "title": "Long-Term Fertilization Differentially Reshapes Bacterial CNPS Cycling Potential in Bulk and Rhizosphere Soils",
-          "year": 2026,
-          "journal": "Agronomy",
-          "authors": [
-            "Hao Chen",
-            "Lu-Yao Li",
-            "Wan-Ning Zheng"
-          ],
-          "doi": "10.3390/agronomy16191902",
-          "url": "https://www.semanticscholar.org/paper/cbc0a234ab7846a1daae6242afb25da9af19e1f5",
-          "citation_count": 0
-        },
-        {
-          "id": "eb0e7d46d10d265a24eefc08026f4771dfcaad50",
-          "title": "Warming and Nitrogen Addition Induce Asynchronous Taxonomic and Functional Responses and Reorganize Microbial C, N, P Cycling Potential in an Alpine Wetland on the Qinghai–Tibet Plateau",
-          "year": 2026,
-          "journal": "Microorganisms",
-          "authors": [
-            "Wen-Hua Chang",
-            "Wei-Wei Ma",
-            "Jia-Nan Du"
-          ],
-          "doi": "10.3390/microorganisms14102151",
-          "url": "https://www.semanticscholar.org/paper/eb0e7d46d10d265a24eefc08026f4771dfcaad50",
           "citation_count": 0
         }
       ],
@@ -3889,7 +3889,7 @@
         "virus"
       ],
       "detail_enriched_at": "2026-12-09T05:53:30.755485+00:00",
-      "edges_enriched_at": "2026-11-11T01:16:37.273541+00:00"
+      "edges_enriched_at": "2026-12-13T09:09:35.584913+00:00"
     },
     {
       "id": "4fd7e64a5f2cc7255830d3eeebd96995967aaf0b",
@@ -3972,31 +3972,59 @@
       ],
       "similar_papers": [
         {
-          "id": "769fb934ebf5bc8c4f05dc24bbba9fd4fa2e7bc6",
-          "title": "Viral diversity and ecological functions in the world’s largest deep-sea mineral exploration region",
+          "id": "753f2aae69a276be93e728983eef7a7741afe26b",
+          "title": "Cave ecosystems as drivers of viral diversity, endemism, and ecological function at a global scale",
           "year": 2026,
-          "journal": "Nature Communications",
+          "journal": "bioRxiv",
           "authors": [
-            "Bo-Wen Hou",
-            "Li-Lan Zhang",
-            "Dong Sun"
+            "B. Barosa",
+            "A. Firrincieli",
+            "L. Gabrielli"
           ],
-          "doi": "10.1038/s41467-026-78161-0",
-          "url": "https://www.semanticscholar.org/paper/769fb934ebf5bc8c4f05dc24bbba9fd4fa2e7bc6",
+          "doi": "10.64898/2026.11.13.766150",
+          "url": "https://www.semanticscholar.org/paper/753f2aae69a276be93e728983eef7a7741afe26b",
           "citation_count": 0
         },
         {
-          "id": "177f02f12a793574ce12cb7c7bd2e7acc2ed4f96",
-          "title": "Shifts in vegetation impact estuary microbiomes",
+          "id": "f1caebb46daa398018a079ad1ab0b02689f33968",
+          "title": "Comparative metagenomics reveals diversity and metabolic heterogeneity of sediment microbes from the Great Barrier Reef",
           "year": 2026,
-          "journal": "mSystems",
+          "journal": "bioRxiv",
           "authors": [
-            "G. Aitolo",
-            "I. Rambo",
-            "R. Weisend"
+            "Hisatake Ishida",
+            "S. Robbins",
+            "Sara C. Bell"
           ],
-          "doi": "10.1128/msystems.01071-26",
-          "url": "https://www.semanticscholar.org/paper/177f02f12a793574ce12cb7c7bd2e7acc2ed4f96",
+          "doi": "10.64898/2026.11.17.767448",
+          "url": "https://www.semanticscholar.org/paper/f1caebb46daa398018a079ad1ab0b02689f33968",
+          "citation_count": 0
+        },
+        {
+          "id": "5623eb9223dedb2a39738dff81a988d795984cfe",
+          "title": "Soil viruses as key regulators of the microbial carbon pump in deep soils",
+          "year": 2026,
+          "journal": "Nature Ecology & Evolution",
+          "authors": [
+            "Xing-Jie Wu",
+            "Wan-Xue Han",
+            "Chao Liang"
+          ],
+          "doi": "10.1038/s41559-026-03207-x",
+          "url": "https://www.semanticscholar.org/paper/5623eb9223dedb2a39738dff81a988d795984cfe",
+          "citation_count": 1
+        },
+        {
+          "id": "5762f66334e8db002416d2b850a5403ec1a4a870",
+          "title": "Long-read metagenomics reveals unexplored viral diversity and genomic novelty in the mesopelagic Andaman Sea",
+          "year": 2026,
+          "journal": "bioRxiv",
+          "authors": [
+            "Manisha Ray",
+            "M. S. Ram",
+            "Himanshu Kothari"
+          ],
+          "doi": "10.64898/2026.11.18.764573",
+          "url": "https://www.semanticscholar.org/paper/5762f66334e8db002416d2b850a5403ec1a4a870",
           "citation_count": 0
         },
         {
@@ -4005,40 +4033,12 @@
           "year": 2026,
           "journal": "bioRxiv",
           "authors": [
-            "S. B. Busi",
+            "S. Busi",
             "A. Thorpe",
             "Jonathan Warren"
           ],
           "doi": "10.64898/2026.10.26.761785",
           "url": "https://www.semanticscholar.org/paper/85991c827bff1baf87fe6a434befb7f05f76f2bc",
-          "citation_count": 0
-        },
-        {
-          "id": "296466d02b13f30189511d14477ef125b3c0b77e",
-          "title": "Aerobic anoxygenic phototrophs are widespread and active members of Greenland Ice Sheet microbiomes",
-          "year": 2026,
-          "journal": "FEMS Microbiology Ecology",
-          "authors": [
-            "Christoph Keuschnig",
-            "Helen K. Feord",
-            "Emily L. M. Broadwell"
-          ],
-          "doi": "10.1093/femsec/fiag116",
-          "url": "https://www.semanticscholar.org/paper/296466d02b13f30189511d14477ef125b3c0b77e",
-          "citation_count": 0
-        },
-        {
-          "id": "d92481ca5ab78b71052378d6fbb7b2ea1c3f931d",
-          "title": "Genome-resolved metagenomics reveals seasonally defined life strategies in hypersaline sediments",
-          "year": 2026,
-          "journal": "bioRxiv",
-          "authors": [
-            "Habib Ullah",
-            "Ramganesh Selvarjan",
-            "Maggie C. Y. Lau Vetter"
-          ],
-          "doi": "10.64898/2026.10.19.760023",
-          "url": "https://www.semanticscholar.org/paper/d92481ca5ab78b71052378d6fbb7b2ea1c3f931d",
           "citation_count": 0
         }
       ],
@@ -4061,7 +4061,7 @@
         "water"
       ],
       "detail_enriched_at": "2026-11-13T01:53:44.104546+00:00",
-      "edges_enriched_at": "2026-11-13T01:53:52.950081+00:00"
+      "edges_enriched_at": "2026-12-13T09:09:35.584913+00:00"
     },
     {
       "id": "6e51a3ca3adc065f382a92cb37f3d0c9307bdde8",
@@ -7688,73 +7688,71 @@
       ],
       "similar_papers": [
         {
-          "id": "769fb934ebf5bc8c4f05dc24bbba9fd4fa2e7bc6",
-          "title": "Viral diversity and ecological functions in the world’s largest deep-sea mineral exploration region",
+          "id": "28620fd1e51f8e34ac216f7b2fe3d88b67e3360f",
+          "title": "Diversity and biogeochemical roles of DNA viruses in Antarctic sea ice",
+          "year": 2022,
+          "journal": "Research Square",
+          "authors": [
+            "Gang Liu",
+            "Meiaoxue Han",
+            "Yan-Tao Liang"
+          ],
+          "doi": "10.21203/rs.3.rs-2170382/v1",
+          "url": "https://www.semanticscholar.org/paper/28620fd1e51f8e34ac216f7b2fe3d88b67e3360f",
+          "citation_count": 0
+        },
+        {
+          "id": "a26b81bda97c818ae99656e4c0ab4659a6a102fa",
+          "title": "Spatial heterogeneity of viral communities across the gastrointestinal tracts of ruminants",
+          "year": 2024,
+          "journal": "Research Square",
+          "authors": [
+            "Min Wang"
+          ],
+          "doi": "10.21203/rs.3.rs-4244627/v1",
+          "url": "https://www.semanticscholar.org/paper/a26b81bda97c818ae99656e4c0ab4659a6a102fa",
+          "citation_count": 0
+        },
+        {
+          "id": "753f2aae69a276be93e728983eef7a7741afe26b",
+          "title": "Cave ecosystems as drivers of viral diversity, endemism, and ecological function at a global scale",
+          "year": 2026,
+          "journal": "bioRxiv",
+          "authors": [
+            "B. Barosa",
+            "A. Firrincieli",
+            "L. Gabrielli"
+          ],
+          "doi": "10.64898/2026.11.13.766150",
+          "url": "https://www.semanticscholar.org/paper/753f2aae69a276be93e728983eef7a7741afe26b",
+          "citation_count": 0
+        },
+        {
+          "id": "5380cb67e4b8a4f95d4ef4719eef267b68e2d2ae",
+          "title": "Genome-reduced Aridivitia evolved predation to thrive in Earth’s oligotrophic depths",
           "year": 2026,
           "journal": "Nature Communications",
           "authors": [
-            "Bo-Wen Hou",
-            "Li-Lan Zhang",
-            "Dong Sun"
+            "Xiao-Nan Wan",
+            "Wen-Lu Feng",
+            "Yang Zhang"
           ],
-          "doi": "10.1038/s41467-026-78161-0",
-          "url": "https://www.semanticscholar.org/paper/769fb934ebf5bc8c4f05dc24bbba9fd4fa2e7bc6",
-          "citation_count": 0
+          "doi": "10.1038/s41467-026-78342-x",
+          "url": "https://www.semanticscholar.org/paper/5380cb67e4b8a4f95d4ef4719eef267b68e2d2ae",
+          "citation_count": 1
         },
         {
-          "id": "263288bc6f7e3add93dbcf76296c451de6e61639",
-          "title": "Resilience of blue carbon microbiomes in response to ecological and anthropogenic filtering",
+          "id": "af7f961a95cda269b36dde935184b7af55be09ce",
+          "title": "Spatial Structuring of Phage Communities Across a Tropical Lagoon",
           "year": 2026,
-          "journal": "Nature Communications",
+          "journal": "Biology",
           "authors": [
-            "Lei-Lei Xiao",
-            "Jian Liu",
-            "A. J. Tanentzap"
+            "Yu-Jin Kim",
+            "Min-Jeong Kim",
+            "Hyun Ju Ha"
           ],
-          "doi": "10.1038/s41467-026-77867-5",
-          "url": "https://www.semanticscholar.org/paper/263288bc6f7e3add93dbcf76296c451de6e61639",
-          "citation_count": 0
-        },
-        {
-          "id": "177f02f12a793574ce12cb7c7bd2e7acc2ed4f96",
-          "title": "Shifts in vegetation impact estuary microbiomes",
-          "year": 2026,
-          "journal": "mSystems",
-          "authors": [
-            "G. Aitolo",
-            "I. Rambo",
-            "R. Weisend"
-          ],
-          "doi": "10.1128/msystems.01071-26",
-          "url": "https://www.semanticscholar.org/paper/177f02f12a793574ce12cb7c7bd2e7acc2ed4f96",
-          "citation_count": 0
-        },
-        {
-          "id": "83dc95b06ccbfd78093a3257fc7bd4a56e9120ab",
-          "title": "The biogeography of giant viruses and interactions with Eukaryotes across European lakes",
-          "year": 2026,
-          "journal": "Nature Communications",
-          "authors": [
-            "O. Kolmakova",
-            "F. Schulz",
-            "Yumary M. Vasquez"
-          ],
-          "doi": "10.1038/s41467-026-77765-w",
-          "url": "https://www.semanticscholar.org/paper/83dc95b06ccbfd78093a3257fc7bd4a56e9120ab",
-          "citation_count": 0
-        },
-        {
-          "id": "6920ec983ca6218aabcca294ca89ec4f714bd52a",
-          "title": "A metagenomic snapshot of metabolic potentials in wintertime eutrophic sediments of Lake Taihu inferred from metagenome-assembled genomes",
-          "year": 2026,
-          "journal": "Frontiers in Microbiology",
-          "authors": [
-            "Qi Wei",
-            "Ya-Jie Li",
-            "Ai-Dong Ruan"
-          ],
-          "doi": "10.3389/fmicb.2026.1929411",
-          "url": "https://www.semanticscholar.org/paper/6920ec983ca6218aabcca294ca89ec4f714bd52a",
+          "doi": "10.3390/biology15222146",
+          "url": "https://www.semanticscholar.org/paper/af7f961a95cda269b36dde935184b7af55be09ce",
           "citation_count": 0
         }
       ],
@@ -7776,7 +7774,7 @@
         "water"
       ],
       "detail_enriched_at": "2026-11-13T01:53:44.104546+00:00",
-      "edges_enriched_at": "2026-11-13T01:53:52.950081+00:00"
+      "edges_enriched_at": "2026-12-13T09:09:35.584913+00:00"
     },
     {
       "id": "2c372b9c4ed597360cfc15360554c6b6fd150880",
@@ -9166,6 +9164,118 @@
       "edges_enriched_at": "2026-12-02T16:53:55.716460+00:00"
     },
     {
+      "id": "4ef2648a40944d1d55c63173ab889229941e52e9",
+      "semantic_scholar_id": "4ef2648a40944d1d55c63173ab889229941e52e9",
+      "source": "Semantic Scholar",
+      "pmid": "",
+      "doi": "10.21203/rs.3.rs-9143901/v1",
+      "title": "Biochar aging destabilizes viral-host mutualism and compromises the paddy methane sink",
+      "authors": [
+        "Wei-Xiang Wu",
+        "Qiong Nan",
+        "De-Chen Lu",
+        "Xiao-Lin Wang",
+        "Qi-Lin Wang",
+        "Ping-Feng Yu"
+      ],
+      "journal": "Research Square",
+      "publication_date": "2026-01-01",
+      "abstract": "Biochar amendment is a promising strategy to mitigate methane emissions from rice paddies. However, the persistence of its beneﬁt is often compromised by ﬁeld aging, and the underlying microbial, particularly viral, mechanisms remain unclear. Using a decadal ﬁeld experiment integrated with multi-omics, we show that biochar aging triggers a decisive shift in viral-host interactions within the methane-consuming microbiome. In fresh biochar-amended soil, temperate phages engage in a mutualism with keystone methanotrophs ( Methylomonas ), expressing auxiliary metabolic genes ( isc A, erp A) for iron-sulfur cluster assembly that potentiate methane oxidation—a classic Piggyback-the-Winner dynamic. In aged biochar, however, abiotic stressors drive a switch in viral life strategy from lysogeny to lytic replication, instigating a Kill-the-Stressed-Winner predation that dismantles the methanotroph population. Our study reveals that viral ecology governs the functional longevity of biochar, introducing a biological determinant to its climate eﬃcacy. This underscores the critical need to incorporate viral dynamics into the design and assessment of agricultural carbon management strategies.",
+      "url": "https://www.semanticscholar.org/paper/4ef2648a40944d1d55c63173ab889229941e52e9",
+      "semantic_scholar_url": "https://www.semanticscholar.org/paper/4ef2648a40944d1d55c63173ab889229941e52e9",
+      "pdf_url": "https://www.researchsquare.com/article/rs-9143901/latest.pdf",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "reference_count": 0,
+      "references": [],
+      "similar_papers": [
+        {
+          "id": "3dba7f7211bb20a5618c896156ae1188d30678a0",
+          "title": "Microplastic-driven carbon availability differentiates phage-host interactions in shaping soil resistome",
+          "year": 2026,
+          "journal": "The ISME Journal",
+          "authors": [
+            "Li-Hong Xie",
+            "Lu Wang",
+            "Li-Juan Ma"
+          ],
+          "doi": "10.1093/ismejo/wrag258",
+          "url": "https://www.semanticscholar.org/paper/3dba7f7211bb20a5618c896156ae1188d30678a0",
+          "citation_count": 0
+        },
+        {
+          "id": "b0018f963b45330c63045719a0244f4384608bcb",
+          "title": "Silicate fertilizer mitigates methane emissions from rice paddies by enriching Burkholderia to modulate microbial interactions",
+          "year": 2026,
+          "journal": "The ISME Journal",
+          "authors": [
+            "Seonghan Jang",
+            "Hyeonu Yang",
+            "Su-Ye-On Lee"
+          ],
+          "doi": "10.1093/ismejo/wrag255",
+          "url": "https://www.semanticscholar.org/paper/b0018f963b45330c63045719a0244f4384608bcb",
+          "citation_count": 0
+        },
+        {
+          "id": "9998824d8bb85044f5150565a7a28708224c9531",
+          "title": "Metagenomic Tools as Predictive Approaches to Decipher Soil and Rhizosphere Microbial Communities and Their Functions for Sustainable Agriculture",
+          "year": 2026,
+          "journal": "International Journal of Genomics",
+          "authors": [
+            "Oluwaseun Emmanuel Shittu",
+            "Jing Ge",
+            "O. Babalola"
+          ],
+          "doi": "10.1155/ijog/3098615",
+          "url": "https://www.semanticscholar.org/paper/9998824d8bb85044f5150565a7a28708224c9531",
+          "citation_count": 0
+        },
+        {
+          "id": "5798fa95b20a7ad8eb23e1f64fe15ed25e1fafad",
+          "title": "Periphyton-associated combined restoration promotes microbial restructuring and phosphorus cycling in gleyed paddy soil",
+          "year": 2026,
+          "journal": "ISME Communications",
+          "authors": [
+            "Ying Qin",
+            "Jun-Zhuo Liu",
+            "Qiu-Yue Wang"
+          ],
+          "doi": "10.1093/ismeco/ycag325",
+          "url": "https://www.semanticscholar.org/paper/5798fa95b20a7ad8eb23e1f64fe15ed25e1fafad",
+          "citation_count": 0
+        },
+        {
+          "id": "74c148065493da6c9ae64088a72a3dde9d69537e",
+          "title": "Algal symbiosis adaptively restructures the cnidarian microbiome to enhance holobiont metabolism",
+          "year": 2026,
+          "journal": "Nature Communications",
+          "authors": [
+            "Guo-Xin Cui",
+            "D. Ngugi",
+            "Migle K. Konciute"
+          ],
+          "doi": "10.1038/s41467-026-79238-6",
+          "url": "https://www.semanticscholar.org/paper/74c148065493da6c9ae64088a72a3dde9d69537e",
+          "citation_count": 0
+        }
+      ],
+      "fields_of_study": [],
+      "publication_types": [
+        "Study"
+      ],
+      "tldr": "",
+      "metrics_source": "Semantic Scholar",
+      "tags": [
+        "amg",
+        "carbon",
+        "soil",
+        "sulfur",
+        "virus"
+      ],
+      "edges_enriched_at": "2026-12-13T09:09:35.584913+00:00"
+    },
+    {
       "id": "9aca8bab323d6f2815dee47bb60d9a9b9d29f728",
       "semantic_scholar_id": "9aca8bab323d6f2815dee47bb60d9a9b9d29f728",
       "source": "Semantic Scholar",
@@ -9656,7 +9766,7 @@
       "authors": [
         "Satit Yousatit",
         "Sakdinun Nuntang",
-        "Toshiyuki Yokoi",
+        "T. Yokoi",
         "C. Ngamcharussrivichai",
         "N. Hinchiranan"
       ],
@@ -12740,7 +12850,7 @@
       "url": "https://www.semanticscholar.org/paper/139354af7dcd6aa24456bb37f9bb7bfc0047a402",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/139354af7dcd6aa24456bb37f9bb7bfc0047a402",
       "pdf_url": "https://doi.org/10.1073/pnas.2503199122",
-      "citation_count": 15,
+      "citation_count": 16,
       "influential_citation_count": 0,
       "reference_count": 84,
       "references": [
@@ -16179,7 +16289,7 @@
       "abstract": "Peatlands are essential reservoirs of carbon and critical zones for the cycling of greenhouse gases on Earth. Their ecological functions are primarily governed by the microbial communities inhabiting them, which vary with hydrological conditions. However, the roles of viruses in peatland ecosystems remain poorly understood despite their abundance and ubiquity. To address this gap, viral communities, their ecological roles, and their responses to environmental factors were explored using viromics, metatranscriptomics, and physicochemical property analyses of nine peat sediments collected from various layers of three profiles with different water table levels in the Dajiuhu Peatland, central China. This study revealed that the distance to the water table (DWT) significantly influenced the composition and function of viral communities by altering the levels of redox potential and total organic carbon, which in turn affected methane (CH4) concentrations in pore water. Furthermore, a notable abundance of putative auxiliary metabolic genes associated with methane, nitrogen, and sulfur metabolism was identified in peatland DNA viruses, with their community composition strongly regulated by DWT. Additionally, functional genes related to oxidative phosphorylation and cysteine synthesis were detected for the first time in peatland RNA viruses. This study advances our comprehension of how hydrological conditions affect viral communities in peatlands, provides new insights into the impact of viruses on the CH4 cycle, and serves as a crucial reference for future investigations into the ecological roles of viruses.",
       "url": "https://www.semanticscholar.org/paper/bea33d2e6d16e9227a19698213b98b304ba7d5ef",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/bea33d2e6d16e9227a19698213b98b304ba7d5ef",
-      "pdf_url": "https://doi.org/10.1016/j.envint.2025.109363",
+      "pdf_url": "https://www.sciencedirect.com/science/article/pii/S016041202500114X/pdf",
       "citation_count": 3,
       "influential_citation_count": 0,
       "reference_count": 70,
@@ -19588,7 +19698,7 @@
       "url": "https://www.semanticscholar.org/paper/5d7784107f6f3dbe0f3b03a8712735d67483382b",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/5d7784107f6f3dbe0f3b03a8712735d67483382b",
       "pdf_url": "https://www.nature.com/articles/s41467-025-59154-x.pdf",
-      "citation_count": 15,
+      "citation_count": 16,
       "influential_citation_count": 4,
       "reference_count": 105,
       "references": [
@@ -22554,7 +22664,7 @@
       "url": "https://www.semanticscholar.org/paper/0a8f7d88bae36d63e51a1260f9ecffd3462aa2ad",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/0a8f7d88bae36d63e51a1260f9ecffd3462aa2ad",
       "pdf_url": "https://doi.org/10.1038/s41467-024-46109-x",
-      "citation_count": 54,
+      "citation_count": 55,
       "influential_citation_count": 1,
       "reference_count": 100,
       "references": [
@@ -23589,7 +23699,7 @@
       "url": "https://www.semanticscholar.org/paper/13fd1521fd3269aa0b4627f07f8a741fced7900d",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/13fd1521fd3269aa0b4627f07f8a741fced7900d",
       "pdf_url": "https://academic.oup.com/ismej/advance-article-pdf/doi/10.1093/ismejo/wrae035/56901770/wrae035.pdf",
-      "citation_count": 28,
+      "citation_count": 29,
       "influential_citation_count": 5,
       "reference_count": 113,
       "references": [
@@ -24366,7 +24476,7 @@
       "url": "https://www.semanticscholar.org/paper/48ed1367c33ad2fe9cf83f7f204ab4a795278531",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/48ed1367c33ad2fe9cf83f7f204ab4a795278531",
       "pdf_url": "https://doi.org/10.59717/j.xinn-geo.2024.100101",
-      "citation_count": 9,
+      "citation_count": 10,
       "influential_citation_count": 1,
       "reference_count": 19,
       "references": [
@@ -28157,7 +28267,7 @@
       "url": "https://www.semanticscholar.org/paper/312b095349e0550c257a4beb49245fdea349d6b0",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/312b095349e0550c257a4beb49245fdea349d6b0",
       "pdf_url": "https://microbiomejournal.biomedcentral.com/counter/pdf/10.1186/s40168-023-01666-z",
-      "citation_count": 58,
+      "citation_count": 59,
       "influential_citation_count": 3,
       "reference_count": 116,
       "references": [
@@ -30809,7 +30919,7 @@
       "url": "https://www.semanticscholar.org/paper/ffc49d44ca2da7f5fb40517056380d071d42d849",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/ffc49d44ca2da7f5fb40517056380d071d42d849",
       "pdf_url": "https://microbiomejournal.biomedcentral.com/counter/pdf/10.1186/s40168-022-01384-y",
-      "citation_count": 245,
+      "citation_count": 246,
       "influential_citation_count": 14,
       "reference_count": 105,
       "references": [
@@ -32382,112 +32492,6 @@
       "edges_enriched_at": "2026-12-06T02:25:31.230096+00:00"
     },
     {
-      "id": "a9f278c65e4163f92823c3343a3626afbe6e13de",
-      "semantic_scholar_id": "a9f278c65e4163f92823c3343a3626afbe6e13de",
-      "source": "Semantic Scholar",
-      "pmid": "",
-      "doi": "10.31395/2310-0478-2022-1-106-115",
-      "title": "MICROCLONAL REPRODUCTION OF HAZELNUTS",
-      "authors": [
-        "О. В. Мацкевич"
-      ],
-      "journal": "Bulletin of Uman National University of Horticulture",
-      "publication_date": "2022-08-01",
-      "abstract": "For the rapid introduction of large quantities of high-quality hazelnut planting material, it is important to use various modifications of microclonal propagation: classic on gel media, bioreactors with periodic flooding (TiS) and photoautotrophic methods. At the first stage of classical methods there are three main problems: phenol formation; endogenous contamination; selection of trophic and hormonal determinants of in vitro ontogenesis. In cases of infection of mother plants with viruses, viroids, it is mandatory to use meristem explants with a size of not more than 0.3 mm, followed by diagnosis of the effectiveness of recovery. To prevent self-intoxication with phenol-like oxidation products, a set of measures is used to prepare explant donors and modify nutrient media. The most common artificial nutrient media are Driver and Buzzard (DKW) and Nas and Read (NRM). Hazelnuts are sensitive to excess nitrogen and calcium and copper deficiency in artificial nutrient media. On media with a high N content, regenerants have shortened and thickened shoots, often with signs of hypehydration. Inhibition of calcium uptake by nitrogen leads to necrotization of shoot tips and root tips. The incorporation of iron ions into the metabolism of a plant depends on their valence and the form of chelating agents. During the multiplication and induction of rhizogenesis in aseptic conditions, mainly synthetic cytokinin benzylaminopurine and auxin indolylbutyric acid are used. The effectiveness of hormones increases with the use of combinations within groups, in particular cytokinins are benzylaminopurine and kinetin. At the stage of multiplication there is a predominance of cytokinins over auxins, and at the stage of rhizogenesis the number of auxins in the environment is greater than the number of cytokinins. Of the organic components, vitamins B1, B6, C, PP, amino acids and inositol are added to the environment. Ex vitro acclimatization of plants is carried out on peat-pearlite substrates in closed soil or modules of photoautrophic microclonal propagation with increased light intensity and high carbon dioxide content. The photoautotrophic method combines animation, rhizogenesis and acclimatization at the same time. The effectiveness of adaptation to factor-nestatic conditions increases with mycorrhizae by fungi of the genera Glomus, Trichoderma, Tuber in the transfer of plants from aseptic conditions.",
-      "url": "https://www.semanticscholar.org/paper/a9f278c65e4163f92823c3343a3626afbe6e13de",
-      "semantic_scholar_url": "https://www.semanticscholar.org/paper/a9f278c65e4163f92823c3343a3626afbe6e13de",
-      "pdf_url": "https://doi.org/10.31395/2310-0478-2022-1-106-115",
-      "citation_count": 1,
-      "influential_citation_count": 0,
-      "reference_count": 0,
-      "references": [],
-      "similar_papers": [
-        {
-          "id": "bd8c296fcdae329b3118bde146b2678a04996ed2",
-          "title": "In vitro propagation of Gerbera for high-quality flower production",
-          "year": 2026,
-          "journal": "Innovations in Sustainable Agriculture Modern Strategies for a Resilient Future",
-          "authors": [
-            "Saptarshi Sengupta",
-            "S. Kundu"
-          ],
-          "doi": "10.65525/svup.9788199956056.2026.107-116",
-          "url": "https://www.semanticscholar.org/paper/bd8c296fcdae329b3118bde146b2678a04996ed2",
-          "citation_count": 0
-        },
-        {
-          "id": "a688f80008de4df3fb6f4ad68d69b839b30b6282",
-          "title": "In Vitro Culture Establishment and Micropropagation of Daphne altaica Pall., a Rare Medicinal Species of Kazakhstan",
-          "year": 2026,
-          "journal": "International Journal of Plant Biology",
-          "authors": [
-            "D. Tagimanova",
-            "A. Turzhanova",
-            "Asem Tumenbayeva"
-          ],
-          "doi": "10.3390/ijpb17110120",
-          "url": "https://www.semanticscholar.org/paper/a688f80008de4df3fb6f4ad68d69b839b30b6282",
-          "citation_count": 0
-        },
-        {
-          "id": "8129e5cfac3ba618562aab4b9a7bc206ddfd18b3",
-          "title": "Phytohormonal Regulation of In Vitro Micropropagation and Organogenesis in the Ethiopian Endemic Medicinal Shrub Weynageft (Inula confertiflora A. Rich.)",
-          "year": 2026,
-          "journal": "Journal of Tropical Crop Science",
-          "authors": [
-            "Desalegn Abebe Mekonen",
-            "Hulubanch Tadele Kassa",
-            "Derejaw Demelash Eshete"
-          ],
-          "doi": "10.29244/jtcs.13.03.793-807",
-          "url": "https://www.semanticscholar.org/paper/8129e5cfac3ba618562aab4b9a7bc206ddfd18b3",
-          "citation_count": 0
-        },
-        {
-          "id": "6b101b2f2389259211b51dd2000e1002d19b75bc",
-          "title": "The Development of Scalable Micropropagation Protocols for Alocasia zebrina G.W. Johnson & R.Hogg",
-          "year": 2026,
-          "journal": "Hayati Journal of Biosciences",
-          "authors": [
-            "Ahmad Syahrian Siregar",
-            "K. Budiarto",
-            "S. Mas'udah"
-          ],
-          "doi": "10.4308/hjb.33.6.1575-1581",
-          "url": "https://www.semanticscholar.org/paper/6b101b2f2389259211b51dd2000e1002d19b75bc",
-          "citation_count": 0
-        },
-        {
-          "id": "22f6c02647c9e3ec1031ac2887ec87129f4f8c23",
-          "title": "Micropropagation of Tamarindus indica L. - An underutilised tree: A critical review on methods and challenges",
-          "year": 2026,
-          "journal": "Plant Science Today",
-          "authors": [
-            "R. Monika",
-            "A. K. Adhya",
-            "M. Ranjan"
-          ],
-          "doi": "10.14719/pst.15741",
-          "url": "https://www.semanticscholar.org/paper/22f6c02647c9e3ec1031ac2887ec87129f4f8c23",
-          "citation_count": 0
-        }
-      ],
-      "fields_of_study": [],
-      "publication_types": [],
-      "tldr": "",
-      "metrics_source": "Semantic Scholar",
-      "tags": [
-        "biogeochemistry",
-        "carbon",
-        "nitrogen",
-        "soil",
-        "virus",
-        "water"
-      ],
-      "detail_enriched_at": "2026-12-02T16:53:28.882292+00:00",
-      "edges_enriched_at": "2026-12-03T21:03:48.211587+00:00"
-    },
-    {
       "id": "5ffcb92e410eb23903037a9c3b736b60d5f5671e",
       "semantic_scholar_id": "5ffcb92e410eb23903037a9c3b736b60d5f5671e",
       "source": "Semantic Scholar",
@@ -32642,6 +32646,112 @@
         "nitrogen",
         "phosphorus",
         "sediment",
+        "virus",
+        "water"
+      ],
+      "detail_enriched_at": "2026-12-02T16:53:28.882292+00:00",
+      "edges_enriched_at": "2026-12-03T21:03:48.211587+00:00"
+    },
+    {
+      "id": "a9f278c65e4163f92823c3343a3626afbe6e13de",
+      "semantic_scholar_id": "a9f278c65e4163f92823c3343a3626afbe6e13de",
+      "source": "Semantic Scholar",
+      "pmid": "",
+      "doi": "10.31395/2310-0478-2022-1-106-115",
+      "title": "MICROCLONAL REPRODUCTION OF HAZELNUTS",
+      "authors": [
+        "О. В. Мацкевич"
+      ],
+      "journal": "Bulletin of Uman National University of Horticulture",
+      "publication_date": "2022-08-01",
+      "abstract": "For the rapid introduction of large quantities of high-quality hazelnut planting material, it is important to use various modifications of microclonal propagation: classic on gel media, bioreactors with periodic flooding (TiS) and photoautotrophic methods. At the first stage of classical methods there are three main problems: phenol formation; endogenous contamination; selection of trophic and hormonal determinants of in vitro ontogenesis. In cases of infection of mother plants with viruses, viroids, it is mandatory to use meristem explants with a size of not more than 0.3 mm, followed by diagnosis of the effectiveness of recovery. To prevent self-intoxication with phenol-like oxidation products, a set of measures is used to prepare explant donors and modify nutrient media. The most common artificial nutrient media are Driver and Buzzard (DKW) and Nas and Read (NRM). Hazelnuts are sensitive to excess nitrogen and calcium and copper deficiency in artificial nutrient media. On media with a high N content, regenerants have shortened and thickened shoots, often with signs of hypehydration. Inhibition of calcium uptake by nitrogen leads to necrotization of shoot tips and root tips. The incorporation of iron ions into the metabolism of a plant depends on their valence and the form of chelating agents. During the multiplication and induction of rhizogenesis in aseptic conditions, mainly synthetic cytokinin benzylaminopurine and auxin indolylbutyric acid are used. The effectiveness of hormones increases with the use of combinations within groups, in particular cytokinins are benzylaminopurine and kinetin. At the stage of multiplication there is a predominance of cytokinins over auxins, and at the stage of rhizogenesis the number of auxins in the environment is greater than the number of cytokinins. Of the organic components, vitamins B1, B6, C, PP, amino acids and inositol are added to the environment. Ex vitro acclimatization of plants is carried out on peat-pearlite substrates in closed soil or modules of photoautrophic microclonal propagation with increased light intensity and high carbon dioxide content. The photoautotrophic method combines animation, rhizogenesis and acclimatization at the same time. The effectiveness of adaptation to factor-nestatic conditions increases with mycorrhizae by fungi of the genera Glomus, Trichoderma, Tuber in the transfer of plants from aseptic conditions.",
+      "url": "https://www.semanticscholar.org/paper/a9f278c65e4163f92823c3343a3626afbe6e13de",
+      "semantic_scholar_url": "https://www.semanticscholar.org/paper/a9f278c65e4163f92823c3343a3626afbe6e13de",
+      "pdf_url": "https://doi.org/10.31395/2310-0478-2022-1-106-115",
+      "citation_count": 1,
+      "influential_citation_count": 0,
+      "reference_count": 0,
+      "references": [],
+      "similar_papers": [
+        {
+          "id": "bd8c296fcdae329b3118bde146b2678a04996ed2",
+          "title": "In vitro propagation of Gerbera for high-quality flower production",
+          "year": 2026,
+          "journal": "Innovations in Sustainable Agriculture Modern Strategies for a Resilient Future",
+          "authors": [
+            "Saptarshi Sengupta",
+            "S. Kundu"
+          ],
+          "doi": "10.65525/svup.9788199956056.2026.107-116",
+          "url": "https://www.semanticscholar.org/paper/bd8c296fcdae329b3118bde146b2678a04996ed2",
+          "citation_count": 0
+        },
+        {
+          "id": "a688f80008de4df3fb6f4ad68d69b839b30b6282",
+          "title": "In Vitro Culture Establishment and Micropropagation of Daphne altaica Pall., a Rare Medicinal Species of Kazakhstan",
+          "year": 2026,
+          "journal": "International Journal of Plant Biology",
+          "authors": [
+            "D. Tagimanova",
+            "A. Turzhanova",
+            "Asem Tumenbayeva"
+          ],
+          "doi": "10.3390/ijpb17110120",
+          "url": "https://www.semanticscholar.org/paper/a688f80008de4df3fb6f4ad68d69b839b30b6282",
+          "citation_count": 0
+        },
+        {
+          "id": "8129e5cfac3ba618562aab4b9a7bc206ddfd18b3",
+          "title": "Phytohormonal Regulation of In Vitro Micropropagation and Organogenesis in the Ethiopian Endemic Medicinal Shrub Weynageft (Inula confertiflora A. Rich.)",
+          "year": 2026,
+          "journal": "Journal of Tropical Crop Science",
+          "authors": [
+            "Desalegn Abebe Mekonen",
+            "Hulubanch Tadele Kassa",
+            "Derejaw Demelash Eshete"
+          ],
+          "doi": "10.29244/jtcs.13.03.793-807",
+          "url": "https://www.semanticscholar.org/paper/8129e5cfac3ba618562aab4b9a7bc206ddfd18b3",
+          "citation_count": 0
+        },
+        {
+          "id": "6b101b2f2389259211b51dd2000e1002d19b75bc",
+          "title": "The Development of Scalable Micropropagation Protocols for Alocasia zebrina G.W. Johnson & R.Hogg",
+          "year": 2026,
+          "journal": "Hayati Journal of Biosciences",
+          "authors": [
+            "Ahmad Syahrian Siregar",
+            "K. Budiarto",
+            "S. Mas'udah"
+          ],
+          "doi": "10.4308/hjb.33.6.1575-1581",
+          "url": "https://www.semanticscholar.org/paper/6b101b2f2389259211b51dd2000e1002d19b75bc",
+          "citation_count": 0
+        },
+        {
+          "id": "22f6c02647c9e3ec1031ac2887ec87129f4f8c23",
+          "title": "Micropropagation of Tamarindus indica L. - An underutilised tree: A critical review on methods and challenges",
+          "year": 2026,
+          "journal": "Plant Science Today",
+          "authors": [
+            "R. Monika",
+            "A. K. Adhya",
+            "M. Ranjan"
+          ],
+          "doi": "10.14719/pst.15741",
+          "url": "https://www.semanticscholar.org/paper/22f6c02647c9e3ec1031ac2887ec87129f4f8c23",
+          "citation_count": 0
+        }
+      ],
+      "fields_of_study": [],
+      "publication_types": [],
+      "tldr": "",
+      "metrics_source": "Semantic Scholar",
+      "tags": [
+        "biogeochemistry",
+        "carbon",
+        "nitrogen",
+        "soil",
         "virus",
         "water"
       ],
@@ -33383,7 +33493,7 @@
       "url": "https://www.semanticscholar.org/paper/d5933918ef3a8a3274f85804ef5d2bc6556d12a5",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/d5933918ef3a8a3274f85804ef5d2bc6556d12a5",
       "pdf_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2022.834581/pdf",
-      "citation_count": 26,
+      "citation_count": 27,
       "influential_citation_count": 0,
       "reference_count": 140,
       "references": [
@@ -38891,167 +39001,6 @@
       "edges_enriched_at": "2026-12-03T21:03:48.211587+00:00"
     },
     {
-      "id": "49b0189a9f13efbd45c6ddc85bbe0de31500c6dd",
-      "semantic_scholar_id": "49b0189a9f13efbd45c6ddc85bbe0de31500c6dd",
-      "source": "Semantic Scholar",
-      "pmid": "",
-      "doi": "10.1101/2021.06.01.446436",
-      "title": "Bacterial predation on T4 phages",
-      "authors": [
-        "J. Godon",
-        "Ariane Bize",
-        "Hoang Ngo",
-        "L. Cauquil",
-        "Mathieu Almeida",
-        "M. Petit",
-        "O. Zemb"
-      ],
-      "journal": "bioRxiv",
-      "publication_date": "2021-06-01",
-      "abstract": "Background Bacterial consumption of viruses has never yet been reported, even though bacteria feed on almost anything. Viruses are omnipresent predators for all organisms, but have no acknowledged active biocontrol. The viral biomass undoubtedly reintegrates the trophic cycles, however the mechanisms of this phase still remain unknown. Methods Here, we used stable isotope probing with 13C labelled T4 phages to monitor the increase of density of the bacterial DNA concomitant with the decrease of plaque forming units. We used 12C T4 phages as control. Results T4 phage disappearance in wastewater sludge was found to occur mainly through predation by Aeromonadacea. Phage consumption also favours significant in situ bacterial growth. Furthermore, an isolated strain of Aeromonas was observed to grow on T4 phages as sole source of carbon, nitrogen and phosphorus. Conclusions bacterial species are capable of consuming bacteriophages in situ, which is likely a widespread and underestimated type of biocontrol.This assay is anticipated as a starting point for harnessing the bacterial potential in limiting the diffusion of harmful viruses within environments such as gut or water.",
-      "url": "https://www.semanticscholar.org/paper/49b0189a9f13efbd45c6ddc85bbe0de31500c6dd",
-      "semantic_scholar_url": "https://www.semanticscholar.org/paper/49b0189a9f13efbd45c6ddc85bbe0de31500c6dd",
-      "pdf_url": "https://www.mdpi.com/2076-2607/9/9/1852/pdf?version=1631238921",
-      "citation_count": 0,
-      "influential_citation_count": 0,
-      "reference_count": 29,
-      "references": [
-        {
-          "title": "Single Cell Genomics Reveals Viruses Consumed by Marine Protists",
-          "year": 2020,
-          "url": "https://www.semanticscholar.org/paper/d317cec512110e1070d236a91f5cd3061b309ce8",
-          "doi": "10.3389/fmicb.2020.524828"
-        },
-        {
-          "title": "Using SPAdes De Novo Assembler",
-          "year": 2020,
-          "url": "https://www.semanticscholar.org/paper/673b94c24e88398dce26f75a101976f85030f87a",
-          "doi": "10.1002/cpbi.102"
-        },
-        {
-          "title": "Absolute quantitation of microbes using 16S rRNA gene metabarcoding: A rapid normalization of relative abundances by quantitative PCR targeting a 16S rRNA gene spike‐in standard",
-          "year": 2020,
-          "url": "https://www.semanticscholar.org/paper/5e4510f274ac6915d6776ceca761ac781f61eef2",
-          "doi": "10.1002/mbo3.977"
-        },
-        {
-          "title": "Molecular anatomy of the receptor binding module of a bacteriophage long tail fiber",
-          "year": 2019,
-          "url": "https://www.semanticscholar.org/paper/36f3c9a05a26a6a8afdccf5cce616465c982bd49",
-          "doi": "10.1371/journal.ppat.1008193"
-        },
-        {
-          "title": "The biomass distribution on Earth",
-          "year": 2018,
-          "url": "https://www.semanticscholar.org/paper/7059225e3fd6718a4f3326638d5e15fae0cd76ea",
-          "doi": "10.1073/pnas.1711842115"
-        },
-        {
-          "title": "fastp: an ultra-fast all-in-one FASTQ preprocessor",
-          "year": 2018,
-          "url": "https://www.semanticscholar.org/paper/0fa56e9ad5cc3da874ce5d1d9a1e868f6528db1b",
-          "doi": "10.1093/bioinformatics/bty560"
-        },
-        {
-          "title": "Factors affecting decay of Salmonella Birkenhead and coliphage MS2 during mesophilic anaerobic digestion and air drying of sewage sludge.",
-          "year": 2015,
-          "url": "https://www.semanticscholar.org/paper/02c09a5fad63cf006962871f09b20f367a095715",
-          "doi": "10.2166/wh.2014.313"
-        },
-        {
-          "title": "The elemental composition of virus particles: implications for marine biogeochemical cycles",
-          "year": 2014,
-          "url": "https://www.semanticscholar.org/paper/a3191ba941fb0c70a0bf164028162a4350bdf2c8",
-          "doi": "10.1038/nrmicro3289"
-        }
-      ],
-      "similar_papers": [
-        {
-          "id": "3ba3dfe19e4d9449dc6c3c50441ff5313cf6ff52",
-          "title": "Phage preferential infection of antibiotic-susceptible bacteria enriches antibiotic-resistant bacteria in activated sludge microbiomes.",
-          "year": 2026,
-          "journal": "Water Research",
-          "authors": [
-            "Bing Li",
-            "H. Pang",
-            "Dan Huang"
-          ],
-          "doi": "10.1016/j.watres.2026.127160",
-          "url": "https://www.semanticscholar.org/paper/3ba3dfe19e4d9449dc6c3c50441ff5313cf6ff52",
-          "citation_count": 0
-        },
-        {
-          "id": "25bcd8e872b7f72ed9ccbaabca7f143f520d4ce6",
-          "title": "The diversity of bacteriophages capable of infecting Escherichia coli cultures in the stationary phase and the peculiarities of their SPI phenotypes",
-          "year": 2026,
-          "journal": "Problems of virology",
-          "authors": [
-            "P. Ivanov",
-            "D. Krivonos",
-            "O. Timoshina"
-          ],
-          "doi": "10.36233/0507-4088-434",
-          "url": "https://www.semanticscholar.org/paper/25bcd8e872b7f72ed9ccbaabca7f143f520d4ce6",
-          "citation_count": 2
-        },
-        {
-          "id": "c49ad064feafd3d5a6443d05a566a21e6646544c",
-          "title": "Engineered bacteriophages for bacterial control and detection: From genome design to translation.",
-          "year": 2026,
-          "journal": "Microbiology Research",
-          "authors": [
-            "Jinwoo Kim"
-          ],
-          "doi": "10.1016/j.micres.2026.128754",
-          "url": "https://www.semanticscholar.org/paper/c49ad064feafd3d5a6443d05a566a21e6646544c",
-          "citation_count": 0
-        },
-        {
-          "id": "7db612558efff92fb064239138c82542d081f74d",
-          "title": "Enterobacteriaceae and Bacteriophages: Implications Against Antimicrobial Resistance.",
-          "year": 2026,
-          "journal": "Letters in Applied Microbiology",
-          "authors": [
-            "R. Ramadoss",
-            "B. Moovarkumudalvan",
-            "Pradeep Jothimani"
-          ],
-          "doi": "10.1093/lambio/ovag095",
-          "url": "https://www.semanticscholar.org/paper/7db612558efff92fb064239138c82542d081f74d",
-          "citation_count": 0
-        },
-        {
-          "id": "c7f90678dacd792b04b160854d7378b1f1e2a859",
-          "title": "Species-specific bacteriophage-mediated engineering of an artificial microbiome composed of Bacteroides and Phocaeicola species.",
-          "year": 2026,
-          "journal": "New Biotechnology",
-          "authors": [
-            "Tomoki Tanaka",
-            "Ryota Ueki",
-            "Renya Fukuda"
-          ],
-          "doi": "10.1016/j.nbt.2026.11.012",
-          "url": "https://www.semanticscholar.org/paper/c7f90678dacd792b04b160854d7378b1f1e2a859",
-          "citation_count": 0
-        }
-      ],
-      "fields_of_study": [
-        "Biology"
-      ],
-      "publication_types": [],
-      "tldr": "Bacterial species are capable of consuming bacteriophages in situ, which is likely a widespread and underestimated type of biocontrol.",
-      "metrics_source": "Semantic Scholar",
-      "tags": [
-        "carbon",
-        "nitrogen",
-        "phosphorus",
-        "virus",
-        "water"
-      ],
-      "detail_enriched_at": "2026-12-02T16:53:28.882292+00:00",
-      "edges_enriched_at": "2026-12-03T21:03:48.211587+00:00"
-    },
-    {
       "id": "5c407c2dde1de147e943825d0424e08acd22d230",
       "semantic_scholar_id": "5c407c2dde1de147e943825d0424e08acd22d230",
       "source": "Semantic Scholar",
@@ -39210,6 +39159,167 @@
         "amg",
         "biogeochemistry",
         "sulfur",
+        "virus",
+        "water"
+      ],
+      "detail_enriched_at": "2026-12-02T16:53:28.882292+00:00",
+      "edges_enriched_at": "2026-12-03T21:03:48.211587+00:00"
+    },
+    {
+      "id": "49b0189a9f13efbd45c6ddc85bbe0de31500c6dd",
+      "semantic_scholar_id": "49b0189a9f13efbd45c6ddc85bbe0de31500c6dd",
+      "source": "Semantic Scholar",
+      "pmid": "",
+      "doi": "10.1101/2021.06.01.446436",
+      "title": "Bacterial predation on T4 phages",
+      "authors": [
+        "J. Godon",
+        "Ariane Bize",
+        "Hoang Ngo",
+        "L. Cauquil",
+        "Mathieu Almeida",
+        "M. Petit",
+        "O. Zemb"
+      ],
+      "journal": "bioRxiv",
+      "publication_date": "2021-06-01",
+      "abstract": "Background Bacterial consumption of viruses has never yet been reported, even though bacteria feed on almost anything. Viruses are omnipresent predators for all organisms, but have no acknowledged active biocontrol. The viral biomass undoubtedly reintegrates the trophic cycles, however the mechanisms of this phase still remain unknown. Methods Here, we used stable isotope probing with 13C labelled T4 phages to monitor the increase of density of the bacterial DNA concomitant with the decrease of plaque forming units. We used 12C T4 phages as control. Results T4 phage disappearance in wastewater sludge was found to occur mainly through predation by Aeromonadacea. Phage consumption also favours significant in situ bacterial growth. Furthermore, an isolated strain of Aeromonas was observed to grow on T4 phages as sole source of carbon, nitrogen and phosphorus. Conclusions bacterial species are capable of consuming bacteriophages in situ, which is likely a widespread and underestimated type of biocontrol.This assay is anticipated as a starting point for harnessing the bacterial potential in limiting the diffusion of harmful viruses within environments such as gut or water.",
+      "url": "https://www.semanticscholar.org/paper/49b0189a9f13efbd45c6ddc85bbe0de31500c6dd",
+      "semantic_scholar_url": "https://www.semanticscholar.org/paper/49b0189a9f13efbd45c6ddc85bbe0de31500c6dd",
+      "pdf_url": "https://www.mdpi.com/2076-2607/9/9/1852/pdf?version=1631238921",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "reference_count": 29,
+      "references": [
+        {
+          "title": "Single Cell Genomics Reveals Viruses Consumed by Marine Protists",
+          "year": 2020,
+          "url": "https://www.semanticscholar.org/paper/d317cec512110e1070d236a91f5cd3061b309ce8",
+          "doi": "10.3389/fmicb.2020.524828"
+        },
+        {
+          "title": "Using SPAdes De Novo Assembler",
+          "year": 2020,
+          "url": "https://www.semanticscholar.org/paper/673b94c24e88398dce26f75a101976f85030f87a",
+          "doi": "10.1002/cpbi.102"
+        },
+        {
+          "title": "Absolute quantitation of microbes using 16S rRNA gene metabarcoding: A rapid normalization of relative abundances by quantitative PCR targeting a 16S rRNA gene spike‐in standard",
+          "year": 2020,
+          "url": "https://www.semanticscholar.org/paper/5e4510f274ac6915d6776ceca761ac781f61eef2",
+          "doi": "10.1002/mbo3.977"
+        },
+        {
+          "title": "Molecular anatomy of the receptor binding module of a bacteriophage long tail fiber",
+          "year": 2019,
+          "url": "https://www.semanticscholar.org/paper/36f3c9a05a26a6a8afdccf5cce616465c982bd49",
+          "doi": "10.1371/journal.ppat.1008193"
+        },
+        {
+          "title": "The biomass distribution on Earth",
+          "year": 2018,
+          "url": "https://www.semanticscholar.org/paper/7059225e3fd6718a4f3326638d5e15fae0cd76ea",
+          "doi": "10.1073/pnas.1711842115"
+        },
+        {
+          "title": "fastp: an ultra-fast all-in-one FASTQ preprocessor",
+          "year": 2018,
+          "url": "https://www.semanticscholar.org/paper/0fa56e9ad5cc3da874ce5d1d9a1e868f6528db1b",
+          "doi": "10.1093/bioinformatics/bty560"
+        },
+        {
+          "title": "Factors affecting decay of Salmonella Birkenhead and coliphage MS2 during mesophilic anaerobic digestion and air drying of sewage sludge.",
+          "year": 2015,
+          "url": "https://www.semanticscholar.org/paper/02c09a5fad63cf006962871f09b20f367a095715",
+          "doi": "10.2166/wh.2014.313"
+        },
+        {
+          "title": "The elemental composition of virus particles: implications for marine biogeochemical cycles",
+          "year": 2014,
+          "url": "https://www.semanticscholar.org/paper/a3191ba941fb0c70a0bf164028162a4350bdf2c8",
+          "doi": "10.1038/nrmicro3289"
+        }
+      ],
+      "similar_papers": [
+        {
+          "id": "3ba3dfe19e4d9449dc6c3c50441ff5313cf6ff52",
+          "title": "Phage preferential infection of antibiotic-susceptible bacteria enriches antibiotic-resistant bacteria in activated sludge microbiomes.",
+          "year": 2026,
+          "journal": "Water Research",
+          "authors": [
+            "Bing Li",
+            "H. Pang",
+            "Dan Huang"
+          ],
+          "doi": "10.1016/j.watres.2026.127160",
+          "url": "https://www.semanticscholar.org/paper/3ba3dfe19e4d9449dc6c3c50441ff5313cf6ff52",
+          "citation_count": 0
+        },
+        {
+          "id": "25bcd8e872b7f72ed9ccbaabca7f143f520d4ce6",
+          "title": "The diversity of bacteriophages capable of infecting Escherichia coli cultures in the stationary phase and the peculiarities of their SPI phenotypes",
+          "year": 2026,
+          "journal": "Problems of virology",
+          "authors": [
+            "P. Ivanov",
+            "D. Krivonos",
+            "O. Timoshina"
+          ],
+          "doi": "10.36233/0507-4088-434",
+          "url": "https://www.semanticscholar.org/paper/25bcd8e872b7f72ed9ccbaabca7f143f520d4ce6",
+          "citation_count": 2
+        },
+        {
+          "id": "c49ad064feafd3d5a6443d05a566a21e6646544c",
+          "title": "Engineered bacteriophages for bacterial control and detection: From genome design to translation.",
+          "year": 2026,
+          "journal": "Microbiology Research",
+          "authors": [
+            "Jinwoo Kim"
+          ],
+          "doi": "10.1016/j.micres.2026.128754",
+          "url": "https://www.semanticscholar.org/paper/c49ad064feafd3d5a6443d05a566a21e6646544c",
+          "citation_count": 0
+        },
+        {
+          "id": "7db612558efff92fb064239138c82542d081f74d",
+          "title": "Enterobacteriaceae and Bacteriophages: Implications Against Antimicrobial Resistance.",
+          "year": 2026,
+          "journal": "Letters in Applied Microbiology",
+          "authors": [
+            "R. Ramadoss",
+            "B. Moovarkumudalvan",
+            "Pradeep Jothimani"
+          ],
+          "doi": "10.1093/lambio/ovag095",
+          "url": "https://www.semanticscholar.org/paper/7db612558efff92fb064239138c82542d081f74d",
+          "citation_count": 0
+        },
+        {
+          "id": "c7f90678dacd792b04b160854d7378b1f1e2a859",
+          "title": "Species-specific bacteriophage-mediated engineering of an artificial microbiome composed of Bacteroides and Phocaeicola species.",
+          "year": 2026,
+          "journal": "New Biotechnology",
+          "authors": [
+            "Tomoki Tanaka",
+            "Ryota Ueki",
+            "Renya Fukuda"
+          ],
+          "doi": "10.1016/j.nbt.2026.11.012",
+          "url": "https://www.semanticscholar.org/paper/c7f90678dacd792b04b160854d7378b1f1e2a859",
+          "citation_count": 0
+        }
+      ],
+      "fields_of_study": [
+        "Biology"
+      ],
+      "publication_types": [],
+      "tldr": "Bacterial species are capable of consuming bacteriophages in situ, which is likely a widespread and underestimated type of biocontrol.",
+      "metrics_source": "Semantic Scholar",
+      "tags": [
+        "carbon",
+        "nitrogen",
+        "phosphorus",
         "virus",
         "water"
       ],
@@ -44619,7 +44729,7 @@
       "url": "https://www.semanticscholar.org/paper/62072a836459945610a36b09df2b043035a96fd1",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/62072a836459945610a36b09df2b043035a96fd1",
       "pdf_url": "https://microbiomejournal.biomedcentral.com/track/pdf/10.1186/s40168-018-0606-1",
-      "citation_count": 32,
+      "citation_count": 33,
       "influential_citation_count": 0,
       "reference_count": 101,
       "references": [
@@ -44783,7 +44893,7 @@
       "url": "https://www.semanticscholar.org/paper/87a2183f8da820586041071e60415ab0b3b7a9b7",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/87a2183f8da820586041071e60415ab0b3b7a9b7",
       "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7616804/",
-      "citation_count": 792,
+      "citation_count": 793,
       "influential_citation_count": 25,
       "reference_count": 123,
       "references": [
@@ -45189,7 +45299,7 @@
       "url": "https://www.semanticscholar.org/paper/7d6540022527d2bdc60d4c521fbe41f3e58b8dc0",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/7d6540022527d2bdc60d4c521fbe41f3e58b8dc0",
       "pdf_url": "https://www.nature.com/articles/s41564-018-0190-y.pdf",
-      "citation_count": 574,
+      "citation_count": 576,
       "influential_citation_count": 30,
       "reference_count": 70,
       "references": [
