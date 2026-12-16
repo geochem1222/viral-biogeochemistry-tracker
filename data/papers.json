@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T15:29:28.683678+00:00",
+  "updated_at": "2026-12-16T09:32:27.822689+00:00",
   "sources": [
     "Semantic Scholar"
   ],
@@ -7230,7 +7230,7 @@
       "url": "https://www.semanticscholar.org/paper/bbc947f427a96e1de4e115c01088fd8c0a8ff334",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/bbc947f427a96e1de4e115c01088fd8c0a8ff334",
       "pdf_url": "",
-      "citation_count": 7,
+      "citation_count": 8,
       "influential_citation_count": 0,
       "reference_count": 101,
       "references": [],
@@ -7330,7 +7330,7 @@
       "title": "Metabolic capacities and potential microbial interactions in red and green snow of the Antarctic Peninsula",
       "authors": [
         "Xue-Jing Chen",
-        "Mu-Kan Ji",
+        "Mukan Ji",
         "De-Cun Yan",
         "Yang Liu",
         "Yun-Jie Chen",
@@ -7465,7 +7465,7 @@
       "url": "https://www.semanticscholar.org/paper/bee209bdce6c3017abc3fd01a584c647589daeda",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/bee209bdce6c3017abc3fd01a584c647589daeda",
       "pdf_url": "https://doi.org/10.1038/s41467-026-70744-1",
-      "citation_count": 2,
+      "citation_count": 3,
       "influential_citation_count": 0,
       "reference_count": 98,
       "references": [
@@ -8404,7 +8404,7 @@
       "url": "https://www.semanticscholar.org/paper/6088bae8148e075021142668d486f8f20c4703e3",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/6088bae8148e075021142668d486f8f20c4703e3",
       "pdf_url": "https://www.nature.com/articles/s41467-026-68914-2_reference.pdf",
-      "citation_count": 9,
+      "citation_count": 10,
       "influential_citation_count": 0,
       "reference_count": 126,
       "references": [
@@ -12731,7 +12731,7 @@
       "url": "https://www.semanticscholar.org/paper/5f0cd2bcf68b0d35d6ddd9dffed090180bb0529e",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/5f0cd2bcf68b0d35d6ddd9dffed090180bb0529e",
       "pdf_url": "https://doi.org/10.3390/biology14081092",
-      "citation_count": 3,
+      "citation_count": 4,
       "influential_citation_count": 1,
       "reference_count": 125,
       "references": [
@@ -18806,7 +18806,7 @@
       "url": "https://www.semanticscholar.org/paper/c324a63b2188db0be352cab07d1b705e075c821f",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/c324a63b2188db0be352cab07d1b705e075c821f",
       "pdf_url": "https://www.nature.com/articles/s41467-024-51230-y.pdf",
-      "citation_count": 38,
+      "citation_count": 40,
       "influential_citation_count": 8,
       "reference_count": 106,
       "references": [
@@ -20720,7 +20720,7 @@
       "url": "https://www.semanticscholar.org/paper/0948677932828872b7018a0855067ccd5e151571",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/0948677932828872b7018a0855067ccd5e151571",
       "pdf_url": "https://doi.org/10.1128/msphere.00259-24",
-      "citation_count": 14,
+      "citation_count": 15,
       "influential_citation_count": 1,
       "reference_count": 113,
       "references": [
@@ -23752,7 +23752,7 @@
       "url": "https://www.semanticscholar.org/paper/13fd1521fd3269aa0b4627f07f8a741fced7900d",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/13fd1521fd3269aa0b4627f07f8a741fced7900d",
       "pdf_url": "https://academic.oup.com/ismej/advance-article-pdf/doi/10.1093/ismejo/wrae035/56901770/wrae035.pdf",
-      "citation_count": 29,
+      "citation_count": 30,
       "influential_citation_count": 5,
       "reference_count": 113,
       "references": [
@@ -23894,6 +23894,119 @@
       ],
       "detail_enriched_at": "2026-12-02T16:53:28.882292+00:00",
       "edges_enriched_at": "2026-12-02T16:53:55.716460+00:00"
+    },
+    {
+      "id": "6a48edd3a428d70634666d18ad2f8e575a22be60",
+      "semantic_scholar_id": "6a48edd3a428d70634666d18ad2f8e575a22be60",
+      "source": "Semantic Scholar",
+      "pmid": "37966591",
+      "doi": "10.1007/978-1-0716-3549-0_3",
+      "title": "Breaking the Ice: A Review of Phages in Polar Ecosystems.",
+      "authors": [
+        "M. Heinrichs",
+        "G. J. Piedade",
+        "O. Popa",
+        "P. Sommers",
+        "G. Trubl",
+        "J. Weissenbach",
+        "J. Rahlff"
+      ],
+      "journal": "Methods in molecular biology",
+      "publication_date": "2024-01-01",
+      "abstract": "Bacteriophages, or phages, are viruses that infect and replicate within bacterial hosts, playing a significant role in regulating microbial populations and ecosystem dynamics. However, phages from extreme environments such as polar regions remain relatively understudied due to challenges such as restricted ecosystem access and low biomass. Understanding the diversity, structure, and functions of polar phages is crucial for advancing our knowledge of the microbial ecology and biogeochemistry of these environments. In this review, we will explore the current state of knowledge on phages from the Arctic and Antarctic, focusing on insights gained from -omic studies, phage isolation, and virus-like particle abundance data. Metagenomic studies of polar environments have revealed a high diversity of phages with unique genetic characteristics, providing insights into their evolutionary and ecological roles. Phage isolation studies have identified novel phage-host interactions and contributed to the discovery of new phage species. Virus-like particle abundance and lysis rate data, on the other hand, have highlighted the importance of phages in regulating bacterial populations and nutrient cycling in polar environments. Overall, this review aims to provide a comprehensive overview of the current state of knowledge about polar phages, and by synthesizing these different sources of information, we can better understand the diversity, dynamics, and functions of polar phages in the context of ongoing climate change, which will help to predict how polar ecosystems and residing phages may respond to future environmental perturbations.",
+      "url": "https://www.semanticscholar.org/paper/6a48edd3a428d70634666d18ad2f8e575a22be60",
+      "semantic_scholar_url": "https://www.semanticscholar.org/paper/6a48edd3a428d70634666d18ad2f8e575a22be60",
+      "pdf_url": "https://ecoevorxiv.org/repository/object/5436/download/12203/",
+      "citation_count": 17,
+      "influential_citation_count": 1,
+      "reference_count": 0,
+      "references": [],
+      "similar_papers": [
+        {
+          "id": "4d6b69f2f268974e61c8addb086aa15c9e18bfe7",
+          "title": "Analysis of bacteriophage diversity in Ganga river ecosystem: insights from metagenome-based sequencing.",
+          "year": 2026,
+          "journal": "International Microbiology",
+          "authors": [
+            "Annapurna Katara",
+            "Sumit Chand",
+            "Vijeta Chaudhry"
+          ],
+          "doi": "10.1007/s10123-026-00901-5",
+          "url": "https://www.semanticscholar.org/paper/4d6b69f2f268974e61c8addb086aa15c9e18bfe7",
+          "citation_count": 0
+        },
+        {
+          "id": "7db612558efff92fb064239138c82542d081f74d",
+          "title": "Enterobacteriaceae and Bacteriophages: Implications Against Antimicrobial Resistance.",
+          "year": 2026,
+          "journal": "Letters in Applied Microbiology",
+          "authors": [
+            "R. Ramadoss",
+            "B. Moovarkumudalvan",
+            "Pradeep Jothimani"
+          ],
+          "doi": "10.1093/lambio/ovag095",
+          "url": "https://www.semanticscholar.org/paper/7db612558efff92fb064239138c82542d081f74d",
+          "citation_count": 0
+        },
+        {
+          "id": "c49ad064feafd3d5a6443d05a566a21e6646544c",
+          "title": "Engineered bacteriophages for bacterial control and detection: From genome design to translation.",
+          "year": 2026,
+          "journal": "Microbiology Research",
+          "authors": [
+            "Jinwoo Kim"
+          ],
+          "doi": "10.1016/j.micres.2026.128754",
+          "url": "https://www.semanticscholar.org/paper/c49ad064feafd3d5a6443d05a566a21e6646544c",
+          "citation_count": 0
+        },
+        {
+          "id": "e2a9589f939d6d9df155c09b716d7e25449d2704",
+          "title": "Viral biodiversity and human health: the potential role of environmental bacteriophages in training the human immune system",
+          "year": 2026,
+          "journal": "FEMS Microbiology Ecology",
+          "authors": [
+            "M. Romantschuk",
+            "Rasmus Malmgren",
+            "Nina S. Atanasova"
+          ],
+          "doi": "10.1093/femsec/fiag122",
+          "url": "https://www.semanticscholar.org/paper/e2a9589f939d6d9df155c09b716d7e25449d2704",
+          "citation_count": 0
+        },
+        {
+          "id": "6c6a860b7ac063836a66683315232c490fd73358",
+          "title": "Phenotypic and Genomic Characterization of Five Novel Klebsiella Bacteriophages: Exploring the Relationship Between Spot-Lysis Patterns and Host Defense Systems.",
+          "year": 2026,
+          "journal": "Journal of Infection and Chemotherapy",
+          "authors": [
+            "Shunsuke Nagashima",
+            "Kageto Yamada",
+            "K. Aoki"
+          ],
+          "doi": "10.1016/j.jiac.2026.103119",
+          "url": "https://www.semanticscholar.org/paper/6c6a860b7ac063836a66683315232c490fd73358",
+          "citation_count": 0
+        }
+      ],
+      "fields_of_study": [
+        "Medicine"
+      ],
+      "publication_types": [
+        "JournalArticle",
+        "Review"
+      ],
+      "tldr": "This review will explore the current state of knowledge on phages from the Arctic and Antarctic, focusing on insights gained from -omic studies, phage isolation, and virus-like particle abundance data to better understand the diversity, dynamics, and functions of polar phages in the context of ongoing climate change.",
+      "metrics_source": "Semantic Scholar",
+      "tags": [
+        "biogeochemistry",
+        "virus",
+        "water"
+      ],
+      "detail_enriched_at": "2026-12-14T09:33:00.099439+00:00",
+      "edges_enriched_at": "2026-12-14T09:33:00.788747+00:00"
     },
     {
       "id": "f884b7bad9504859b0e859a37890c0f66ab0e712",
@@ -24417,7 +24530,7 @@
       "url": "https://www.semanticscholar.org/paper/48ed1367c33ad2fe9cf83f7f204ab4a795278531",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/48ed1367c33ad2fe9cf83f7f204ab4a795278531",
       "pdf_url": "https://doi.org/10.59717/j.xinn-geo.2024.100101",
-      "citation_count": 10,
+      "citation_count": 11,
       "influential_citation_count": 1,
       "reference_count": 19,
       "references": [
@@ -24556,119 +24669,6 @@
       ],
       "detail_enriched_at": "2026-12-02T16:53:28.882292+00:00",
       "edges_enriched_at": "2026-12-03T21:03:48.211587+00:00"
-    },
-    {
-      "id": "6a48edd3a428d70634666d18ad2f8e575a22be60",
-      "semantic_scholar_id": "6a48edd3a428d70634666d18ad2f8e575a22be60",
-      "source": "Semantic Scholar",
-      "pmid": "37966591",
-      "doi": "10.1007/978-1-0716-3549-0_3",
-      "title": "Breaking the Ice: A Review of Phages in Polar Ecosystems.",
-      "authors": [
-        "M. Heinrichs",
-        "G. J. Piedade",
-        "O. Popa",
-        "P. Sommers",
-        "G. Trubl",
-        "J. Weissenbach",
-        "J. Rahlff"
-      ],
-      "journal": "Methods in molecular biology",
-      "publication_date": "2024-01-01",
-      "abstract": "Bacteriophages, or phages, are viruses that infect and replicate within bacterial hosts, playing a significant role in regulating microbial populations and ecosystem dynamics. However, phages from extreme environments such as polar regions remain relatively understudied due to challenges such as restricted ecosystem access and low biomass. Understanding the diversity, structure, and functions of polar phages is crucial for advancing our knowledge of the microbial ecology and biogeochemistry of these environments. In this review, we will explore the current state of knowledge on phages from the Arctic and Antarctic, focusing on insights gained from -omic studies, phage isolation, and virus-like particle abundance data. Metagenomic studies of polar environments have revealed a high diversity of phages with unique genetic characteristics, providing insights into their evolutionary and ecological roles. Phage isolation studies have identified novel phage-host interactions and contributed to the discovery of new phage species. Virus-like particle abundance and lysis rate data, on the other hand, have highlighted the importance of phages in regulating bacterial populations and nutrient cycling in polar environments. Overall, this review aims to provide a comprehensive overview of the current state of knowledge about polar phages, and by synthesizing these different sources of information, we can better understand the diversity, dynamics, and functions of polar phages in the context of ongoing climate change, which will help to predict how polar ecosystems and residing phages may respond to future environmental perturbations.",
-      "url": "https://www.semanticscholar.org/paper/6a48edd3a428d70634666d18ad2f8e575a22be60",
-      "semantic_scholar_url": "https://www.semanticscholar.org/paper/6a48edd3a428d70634666d18ad2f8e575a22be60",
-      "pdf_url": "https://ecoevorxiv.org/repository/object/5436/download/12203/",
-      "citation_count": 17,
-      "influential_citation_count": 1,
-      "reference_count": 0,
-      "references": [],
-      "similar_papers": [
-        {
-          "id": "4d6b69f2f268974e61c8addb086aa15c9e18bfe7",
-          "title": "Analysis of bacteriophage diversity in Ganga river ecosystem: insights from metagenome-based sequencing.",
-          "year": 2026,
-          "journal": "International Microbiology",
-          "authors": [
-            "Annapurna Katara",
-            "Sumit Chand",
-            "Vijeta Chaudhry"
-          ],
-          "doi": "10.1007/s10123-026-00901-5",
-          "url": "https://www.semanticscholar.org/paper/4d6b69f2f268974e61c8addb086aa15c9e18bfe7",
-          "citation_count": 0
-        },
-        {
-          "id": "7db612558efff92fb064239138c82542d081f74d",
-          "title": "Enterobacteriaceae and Bacteriophages: Implications Against Antimicrobial Resistance.",
-          "year": 2026,
-          "journal": "Letters in Applied Microbiology",
-          "authors": [
-            "R. Ramadoss",
-            "B. Moovarkumudalvan",
-            "Pradeep Jothimani"
-          ],
-          "doi": "10.1093/lambio/ovag095",
-          "url": "https://www.semanticscholar.org/paper/7db612558efff92fb064239138c82542d081f74d",
-          "citation_count": 0
-        },
-        {
-          "id": "c49ad064feafd3d5a6443d05a566a21e6646544c",
-          "title": "Engineered bacteriophages for bacterial control and detection: From genome design to translation.",
-          "year": 2026,
-          "journal": "Microbiology Research",
-          "authors": [
-            "Jinwoo Kim"
-          ],
-          "doi": "10.1016/j.micres.2026.128754",
-          "url": "https://www.semanticscholar.org/paper/c49ad064feafd3d5a6443d05a566a21e6646544c",
-          "citation_count": 0
-        },
-        {
-          "id": "e2a9589f939d6d9df155c09b716d7e25449d2704",
-          "title": "Viral biodiversity and human health: the potential role of environmental bacteriophages in training the human immune system",
-          "year": 2026,
-          "journal": "FEMS Microbiology Ecology",
-          "authors": [
-            "M. Romantschuk",
-            "Rasmus Malmgren",
-            "Nina S. Atanasova"
-          ],
-          "doi": "10.1093/femsec/fiag122",
-          "url": "https://www.semanticscholar.org/paper/e2a9589f939d6d9df155c09b716d7e25449d2704",
-          "citation_count": 0
-        },
-        {
-          "id": "6c6a860b7ac063836a66683315232c490fd73358",
-          "title": "Phenotypic and Genomic Characterization of Five Novel Klebsiella Bacteriophages: Exploring the Relationship Between Spot-Lysis Patterns and Host Defense Systems.",
-          "year": 2026,
-          "journal": "Journal of Infection and Chemotherapy",
-          "authors": [
-            "Shunsuke Nagashima",
-            "Kageto Yamada",
-            "K. Aoki"
-          ],
-          "doi": "10.1016/j.jiac.2026.103119",
-          "url": "https://www.semanticscholar.org/paper/6c6a860b7ac063836a66683315232c490fd73358",
-          "citation_count": 0
-        }
-      ],
-      "fields_of_study": [
-        "Medicine"
-      ],
-      "publication_types": [
-        "JournalArticle",
-        "Review"
-      ],
-      "tldr": "This review will explore the current state of knowledge on phages from the Arctic and Antarctic, focusing on insights gained from -omic studies, phage isolation, and virus-like particle abundance data to better understand the diversity, dynamics, and functions of polar phages in the context of ongoing climate change.",
-      "metrics_source": "Semantic Scholar",
-      "tags": [
-        "biogeochemistry",
-        "virus",
-        "water"
-      ],
-      "detail_enriched_at": "2026-12-14T09:33:00.099439+00:00",
-      "edges_enriched_at": "2026-12-14T09:33:00.788747+00:00"
     },
     {
       "id": "0955c58f16df455103cb943222fe32476d42f2c9",
@@ -27011,7 +27011,7 @@
       "url": "https://www.semanticscholar.org/paper/733d09023ff28fb32d628436806a552c3fe2d400",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/733d09023ff28fb32d628436806a552c3fe2d400",
       "pdf_url": "https://www.mdpi.com/2813-3145/2/2/19/pdf?version=1686715910",
-      "citation_count": 264,
+      "citation_count": 265,
       "influential_citation_count": 9,
       "reference_count": 248,
       "references": [
@@ -30973,7 +30973,7 @@
       "url": "https://www.semanticscholar.org/paper/ffc49d44ca2da7f5fb40517056380d071d42d849",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/ffc49d44ca2da7f5fb40517056380d071d42d849",
       "pdf_url": "https://microbiomejournal.biomedcentral.com/counter/pdf/10.1186/s40168-022-01384-y",
-      "citation_count": 246,
+      "citation_count": 247,
       "influential_citation_count": 14,
       "reference_count": 105,
       "references": [
@@ -31798,7 +31798,7 @@
       "url": "https://www.semanticscholar.org/paper/ae26d8d8bbcada3186a57873a5f47cb567af2447",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/ae26d8d8bbcada3186a57873a5f47cb567af2447",
       "pdf_url": "https://www.nature.com/articles/s41564-022-01203-y.pdf",
-      "citation_count": 242,
+      "citation_count": 244,
       "influential_citation_count": 12,
       "reference_count": 124,
       "references": [
@@ -33275,7 +33275,7 @@
       "url": "https://www.semanticscholar.org/paper/0e1e22346f7c906a647f1f8ea2d89b9fa519db61",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/0e1e22346f7c906a647f1f8ea2d89b9fa519db61",
       "pdf_url": "https://www.nature.com/articles/s41467-022-30049-5.pdf",
-      "citation_count": 102,
+      "citation_count": 103,
       "influential_citation_count": 2,
       "reference_count": 95,
       "references": [
@@ -34539,7 +34539,7 @@
       "url": "https://www.semanticscholar.org/paper/9c4349738ee1816bea240e8e886f4a5394d7f196",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/9c4349738ee1816bea240e8e886f4a5394d7f196",
       "pdf_url": "https://www.annualreviews.org/doi/pdf/10.1146/annurev-arplant-061722-090342",
-      "citation_count": 403,
+      "citation_count": 405,
       "influential_citation_count": 12,
       "reference_count": 0,
       "references": [],
@@ -36688,7 +36688,7 @@
       "url": "https://www.semanticscholar.org/paper/4728b31cdbd2f1d1777f8b80594f71511afeb21f",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/4728b31cdbd2f1d1777f8b80594f71511afeb21f",
       "pdf_url": "",
-      "citation_count": 39,
+      "citation_count": 40,
       "influential_citation_count": 1,
       "reference_count": 0,
       "references": [],
@@ -42361,7 +42361,7 @@
       "url": "https://www.semanticscholar.org/paper/d3da0f2c7993b29d05271e996fefceaa14568774",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/d3da0f2c7993b29d05271e996fefceaa14568774",
       "pdf_url": "https://sfamjournals.onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1462-2920.15010",
-      "citation_count": 109,
+      "citation_count": 110,
       "influential_citation_count": 4,
       "reference_count": 73,
       "references": [],
@@ -44783,7 +44783,7 @@
       "url": "https://www.semanticscholar.org/paper/62072a836459945610a36b09df2b043035a96fd1",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/62072a836459945610a36b09df2b043035a96fd1",
       "pdf_url": "https://microbiomejournal.biomedcentral.com/track/pdf/10.1186/s40168-018-0606-1",
-      "citation_count": 33,
+      "citation_count": 34,
       "influential_citation_count": 0,
       "reference_count": 101,
       "references": [
@@ -44947,7 +44947,7 @@
       "url": "https://www.semanticscholar.org/paper/87a2183f8da820586041071e60415ab0b3b7a9b7",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/87a2183f8da820586041071e60415ab0b3b7a9b7",
       "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7616804/",
-      "citation_count": 793,
+      "citation_count": 794,
       "influential_citation_count": 25,
       "reference_count": 123,
       "references": [
@@ -46869,7 +46869,7 @@
       "url": "https://www.semanticscholar.org/paper/11f2984bccfb6cb8952bceea9209357821a0583a",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/11f2984bccfb6cb8952bceea9209357821a0583a",
       "pdf_url": "https://doi.org/10.1371/journal.pntd.0004648",
-      "citation_count": 58,
+      "citation_count": 59,
       "influential_citation_count": 3,
       "reference_count": 35,
       "references": [
@@ -48316,7 +48316,7 @@
       "abstract": "",
       "url": "https://www.semanticscholar.org/paper/659fbf01c64cee36e8de1be0136c8d4a13b14f19",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/659fbf01c64cee36e8de1be0136c8d4a13b14f19",
-      "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4817613/",
+      "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4817613/pdf/ismej201438a.pdf",
       "citation_count": 36,
       "influential_citation_count": 0,
       "reference_count": 84,
