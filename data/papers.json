@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T00:27:04.489451+00:00",
+  "updated_at": "2026-12-22T02:44:23.976196+00:00",
   "sources": [
     "Semantic Scholar"
   ],
@@ -1455,17 +1455,17 @@
       "references": [],
       "similar_papers": [
         {
-          "id": "87c46612000442a2b0f81a908c3d1208f29cb01d",
-          "title": "Calligonum comosum stabilized fluorescent silver nanocluster-based dual optical sensing for aluminum and copper ions.",
+          "id": "a9831182be58080f06d87dda2b0c21511de68c45",
+          "title": "Magnetophoretic gold nanoparticle nanoprobes (AuNPs) and polycarboxylic carbon dot (pCDs) signal amplification enable a fluorometric aptasensor for picomolar progesterone monitoring.",
           "year": 2026,
-          "journal": "Analytical Methods",
+          "journal": "Talanta: The International Journal of Pure and Applied Analytical Chemistry",
           "authors": [
-            "S. Saleh",
-            "F. Alotaibi",
-            "R. Ali"
+            "S. Chavan",
+            "Pooja Ramrao Rathod",
+            "Gopi Karuppaiah"
           ],
-          "doi": "10.1039/d6ay01741j",
-          "url": "https://www.semanticscholar.org/paper/87c46612000442a2b0f81a908c3d1208f29cb01d",
+          "doi": "10.1016/j.talanta.2026.130901",
+          "url": "https://www.semanticscholar.org/paper/a9831182be58080f06d87dda2b0c21511de68c45",
           "citation_count": 0
         },
         {
@@ -1483,31 +1483,31 @@
           "citation_count": 0
         },
         {
-          "id": "a6c02153db45a902b1f5b518f1d5d95cbddb2ce1",
-          "title": "Engineering a Single-Plasmid Dual-Pigment Escherichia coli Biosensor for Simultaneous Colorimetric Detection of Pb(II) and Hg(II)",
+          "id": "608c0d59e021c34670d6007df80b6c03ceefe766",
+          "title": "Gold nanoparticle-modified Ti3C2Tx MXene for electrochemical detection of influenza virus promoter DNA sequences",
           "year": 2026,
-          "journal": "ACS Omega",
+          "journal": "Microchimica Acta",
           "authors": [
-            "Zhao-Bo Hu",
-            "Yan Guo",
-            "Pei-Shuo Cao"
+            "Keerthana Shanmuganathan",
+            "Ye-Rin Bang",
+            "Ji-In Choi"
           ],
-          "doi": "10.1021/acsomega.6c07888",
-          "url": "https://www.semanticscholar.org/paper/a6c02153db45a902b1f5b518f1d5d95cbddb2ce1",
+          "doi": "10.1007/s00604-026-08644-w",
+          "url": "https://www.semanticscholar.org/paper/608c0d59e021c34670d6007df80b6c03ceefe766",
           "citation_count": 0
         },
         {
-          "id": "df3ac46bcb47740f9123983d3404234d77a28e8b",
-          "title": "A cucurbit[7]uril/gold nanoparticle self-assembly mediated chemiluminescence resonance energy transfer immunoassay for insulin detection.",
+          "id": "7266d4d9178231af4087e4ed9b509778aa835426",
+          "title": "Application of Microbial Metal Reduction to Recover Catalytically Active Gold Nanoparticles from E-Waste Leachates.",
           "year": 2026,
-          "journal": "In Analysis",
+          "journal": "Environmental Science and Technology",
           "authors": [
-            "Jiang-Min Qing",
-            "Ling-Yu Zhao",
-            "Xiao-Juan Yu"
+            "Jin-Xin Xie",
+            "Natalie Byrd",
+            "Ane Bueno"
           ],
-          "doi": "10.1039/d6an00337k",
-          "url": "https://www.semanticscholar.org/paper/df3ac46bcb47740f9123983d3404234d77a28e8b",
+          "doi": "10.1021/acs.est.6c06835",
+          "url": "https://www.semanticscholar.org/paper/7266d4d9178231af4087e4ed9b509778aa835426",
           "citation_count": 0
         },
         {
@@ -1540,7 +1540,7 @@
         "water"
       ],
       "detail_enriched_at": "2026-12-21T00:26:19.057605+00:00",
-      "edges_enriched_at": "2026-11-21T02:23:29.746885+00:00"
+      "edges_enriched_at": "2026-12-22T02:43:58.949461+00:00"
     },
     {
       "id": "f402a6fcc25105ec945a3a5aae777f21e02b5c93",
@@ -3180,74 +3180,74 @@
       ],
       "similar_papers": [
         {
-          "id": "769fb934ebf5bc8c4f05dc24bbba9fd4fa2e7bc6",
-          "title": "Viral diversity and ecological functions in the world’s largest deep-sea mineral exploration region",
-          "year": 2026,
-          "journal": "Nature Communications",
+          "id": "0fcdf1d9e283775f39dae472b1a2a7d74db9d955",
+          "title": "Saline soil reclamation by halophytes increased soil multifunctionality through modulation of soil microbial communities",
+          "year": 2022,
+          "journal": "Research Square",
           "authors": [
-            "Bo-Wen Hou",
-            "Li-Lan Zhang",
-            "Dong Sun"
+            "Shuai Zhao",
+            "S. Banerjee",
+            "Martin Hartmann"
           ],
-          "doi": "10.1038/s41467-026-78161-0",
-          "url": "https://www.semanticscholar.org/paper/769fb934ebf5bc8c4f05dc24bbba9fd4fa2e7bc6",
+          "doi": "10.21203/rs.3.rs-2157078/v1",
+          "url": "https://www.semanticscholar.org/paper/0fcdf1d9e283775f39dae472b1a2a7d74db9d955",
+          "citation_count": 1
+        },
+        {
+          "id": "735e98ba10c4eea2ac2f815faa6bf2117c4a401c",
+          "title": "Environmental Drivers of Soil Microbial Diversity and Metabolic Potential Across the Western Himalayan Treeline",
+          "year": 2025,
+          "journal": "Research Square",
+          "authors": [
+            "Vikas Sharma",
+            "Hari Shankar Gadri",
+            "Mohammed Asif Chowdhary"
+          ],
+          "doi": "10.21203/rs.3.rs-7306065/v1",
+          "url": "https://www.semanticscholar.org/paper/735e98ba10c4eea2ac2f815faa6bf2117c4a401c",
           "citation_count": 0
         },
         {
-          "id": "74c148065493da6c9ae64088a72a3dde9d69537e",
-          "title": "Algal symbiosis adaptively restructures the cnidarian microbiome to enhance holobiont metabolism",
+          "id": "99248020bc2ce2d953e594f021c365a551b7f8d4",
+          "title": "Depth constrains carbohydrate turnover in mangrove sediments through microbial assembly and functional loss",
           "year": 2026,
-          "journal": "Nature Communications",
+          "journal": "Research Square",
           "authors": [
-            "Guo-Xin Cui",
-            "D. Ngugi",
-            "Migle K. Konciute"
+            "Qi Yan",
+            "Ming-Sheng Ng",
+            "Mindia A. S. Haryono"
           ],
-          "doi": "10.1038/s41467-026-79238-6",
-          "url": "https://www.semanticscholar.org/paper/74c148065493da6c9ae64088a72a3dde9d69537e",
+          "doi": "10.21203/rs.3.rs-7957522/v1",
+          "url": "https://www.semanticscholar.org/paper/99248020bc2ce2d953e594f021c365a551b7f8d4",
           "citation_count": 0
         },
         {
-          "id": "e2867ee4fc1b201a73997870ece77a47d082e190",
-          "title": "Urban land use influences microbial functional traits along a management intensity gradient",
-          "year": 2026,
-          "journal": "Frontiers in microbiomes",
+          "id": "f809ef945a62dec4366bfd377d9e78932afe4768",
+          "title": "Linear responses of soil microbiomes, metagenomic and metabolomic functioning across ecosystems along water gradients in the Altai region, northwestern China",
+          "year": 2023,
+          "journal": "Research Square",
           "authors": [
-            "Fadwa Khalfallah",
-            "Nicolas Legay",
-            "Sébastien Bonthoux"
+            "Qi Fu",
+            "Ying Qiu",
+            "Jia-Yi Zhao"
           ],
-          "doi": "10.3389/frmbi.2026.1946255",
-          "url": "https://www.semanticscholar.org/paper/e2867ee4fc1b201a73997870ece77a47d082e190",
+          "doi": "10.21203/rs.3.rs-3338997/v1",
+          "url": "https://www.semanticscholar.org/paper/f809ef945a62dec4366bfd377d9e78932afe4768",
           "citation_count": 0
         },
         {
-          "id": "eb0e7d46d10d265a24eefc08026f4771dfcaad50",
-          "title": "Warming and Nitrogen Addition Induce Asynchronous Taxonomic and Functional Responses and Reorganize Microbial C, N, P Cycling Potential in an Alpine Wetland on the Qinghai–Tibet Plateau",
-          "year": 2026,
-          "journal": "Microorganisms",
+          "id": "c9c072c34d4a757719256dd3fe3490c59145772a",
+          "title": "Soil microbial genomic responses to aridity-driven elemental imbalance across global biomes",
+          "year": 2025,
+          "journal": "Research Square",
           "authors": [
-            "Wen-Hua Chang",
-            "Wei-Wei Ma",
-            "Jia-Nan Du"
+            "You-Zhi Feng",
+            "Chun-Kai Li",
+            "Tadeo Sáez-Sandino"
           ],
-          "doi": "10.3390/microorganisms14102151",
-          "url": "https://www.semanticscholar.org/paper/eb0e7d46d10d265a24eefc08026f4771dfcaad50",
-          "citation_count": 0
-        },
-        {
-          "id": "7b3b064c6ee720bdd36747bdf9c3745d3b370416",
-          "title": "Alkaline Soil pH and Phosphorus Depletion Are Associated with Microbial Community Changes Under Long-Term Continuous Cropping of Paeonia ostii",
-          "year": 2026,
-          "journal": "Microorganisms",
-          "authors": [
-            "Xin Tang",
-            "Rui-Ming Bi",
-            "Ying-Ying Li"
-          ],
-          "doi": "10.3390/microorganisms14102248",
-          "url": "https://www.semanticscholar.org/paper/7b3b064c6ee720bdd36747bdf9c3745d3b370416",
-          "citation_count": 0
+          "doi": "10.21203/rs.3.rs-6656511/v1",
+          "url": "https://www.semanticscholar.org/paper/c9c072c34d4a757719256dd3fe3490c59145772a",
+          "citation_count": 2
         }
       ],
       "fields_of_study": [
@@ -3268,7 +3268,7 @@
         "water"
       ],
       "detail_enriched_at": "2026-11-23T01:47:59.055342+00:00",
-      "edges_enriched_at": "2026-11-22T01:25:18.139034+00:00"
+      "edges_enriched_at": "2026-12-22T02:43:58.949461+00:00"
     },
     {
       "id": "576127ca9255de18a30762d503abcdc549b0b737",
@@ -10976,7 +10976,7 @@
         "Shunkang Zhou",
         "Li-Qi Zhang",
         "Yu-Lu Yang",
-        "Zhepu Ruan",
+        "Zhe-Pu Ruan",
         "Keng-Bo Ding",
         "Ying Yang",
         "Ke Yuan",
@@ -34972,7 +34972,7 @@
       "url": "https://www.semanticscholar.org/paper/9c4349738ee1816bea240e8e886f4a5394d7f196",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/9c4349738ee1816bea240e8e886f4a5394d7f196",
       "pdf_url": "https://www.annualreviews.org/doi/pdf/10.1146/annurev-arplant-061722-090342",
-      "citation_count": 409,
+      "citation_count": 410,
       "influential_citation_count": 12,
       "reference_count": 0,
       "references": [],
@@ -44046,7 +44046,7 @@
       "url": "https://www.semanticscholar.org/paper/d318f8556393855315e64e7cebd7cb40a8f12254",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/d318f8556393855315e64e7cebd7cb40a8f12254",
       "pdf_url": "https://msystems.asm.org/content/msys/4/4/e00296-19.full.pdf",
-      "citation_count": 85,
+      "citation_count": 86,
       "influential_citation_count": 6,
       "reference_count": 643,
       "references": [
