@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T02:44:23.976196+00:00",
+  "updated_at": "2026-12-23T01:29:20.928595+00:00",
   "sources": [
     "Semantic Scholar"
   ],
@@ -9157,6 +9157,166 @@
       ],
       "detail_enriched_at": "2026-12-02T16:53:28.882292+00:00",
       "edges_enriched_at": "2026-12-03T21:03:48.211587+00:00"
+    },
+    {
+      "id": "8568985862885cf16c8bf6199caf67ada3df3857",
+      "semantic_scholar_id": "8568985862885cf16c8bf6199caf67ada3df3857",
+      "source": "Semantic Scholar",
+      "pmid": "",
+      "doi": "10.64898/2026.12.17.774911",
+      "title": "Viral metabolic reprogramming impacts global ocean biogeochemistry",
+      "authors": [
+        "C. Andreani-Gerard",
+        "D. Eveillard",
+        "L. Guidi",
+        "A. Régimbeau",
+        "M. Sullivan"
+      ],
+      "journal": "bioRxiv",
+      "publication_date": "2026-01-01",
+      "abstract": "The Ocean plays a significant role in the global carbon cycle where marine microbes fuel a biological pump that modulates climate. Viruses infect a substantial fraction of them at any moment and are increasingly recognized as key carbon modulators, yet ocean models treat infection as a simple mortality term. This overlooks that infection turns host cells into virocells and their biogeochemical footprint. Here we propagate cellular-scale biology to the Earth-system scale by coupling genome-scale metabolic models of the cyanobacterium Prochlorococcus marinus MED4, infected by the cyanophage P-HM2, with an ocean biogeochemical model. We show that viral metabolic reprogramming rewires 6.0±2.4 GtCyr -1, 8.2±2.8 GtCyr -1 and 0.7±0.4 GtCyr -1 at 5 m, 55 m and 105 m depth of dissolved organic carbon (DOC), respectively. Moreover, virocells alter the quality of the chemical pool, broadening uptake toward semi-labile DOC and, in deeper waters, shifting release away from labile DOC toward more recalcitrant fractions. Infection therefore does not merely recycle carbon; it sets its lability and, hence, its fate—a feedback that reshapes the conditions selecting on host and virus alike. This mechanistic link between infection and carbon quality offers a route to resolving the uncertainty around viral contributions to global carbon budgets.",
+      "url": "https://www.semanticscholar.org/paper/8568985862885cf16c8bf6199caf67ada3df3857",
+      "semantic_scholar_url": "https://www.semanticscholar.org/paper/8568985862885cf16c8bf6199caf67ada3df3857",
+      "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/18/2026.12.17.774911.full.pdf",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "reference_count": 81,
+      "references": [
+        {
+          "title": "Synergy in viral-bacterial co-infection expedites algal bloom demise.",
+          "year": 2026,
+          "url": "https://www.semanticscholar.org/paper/0be2f382f692b139b1275211c4c01f3c98d71f33",
+          "doi": "10.1038/s41586-026-11243-7"
+        },
+        {
+          "title": "The Multi-Scale Virocell-Engine Framework: Connecting Sub-Cellular Marine Viral-Host Encounters to the Global Carbon Export",
+          "year": 2026,
+          "url": "https://www.semanticscholar.org/paper/eb5f6c0f34d206c39e41b4df0b3f4d13ef62baf6",
+          "doi": "10.17582/journal.nrmj/2026/10.5.530.538"
+        },
+        {
+          "title": "Planetary-scale heterotrophic microbial community modeling assesses metabolic synergy and viral impacts",
+          "year": 2026,
+          "url": "https://www.semanticscholar.org/paper/775d4c1899832e47b4be8bb04997c257bd8fbd13",
+          "doi": "10.1101/2025.02.13.638167"
+        },
+        {
+          "title": "Beyond AMGs: Phage-encoded transcription and sigma factors as understudied virocell reprogramming tools.",
+          "year": 2026,
+          "url": "https://www.semanticscholar.org/paper/14bfba4d9deef952d8309643050a4ffada6ea128",
+          "doi": "10.1016/j.tim.2026.05.019"
+        },
+        {
+          "title": "Phage portal proteins counteract stringent-response–mediated restriction",
+          "year": 2026,
+          "url": "https://www.semanticscholar.org/paper/b8ab4176e1a8719936361800c1424cf493eec891",
+          "doi": "10.1038/s41467-026-75532-5"
+        },
+        {
+          "title": "Lethal permeabilization of host bacteria to small-molecule compounds during phage penetration",
+          "year": 2026,
+          "url": "https://www.semanticscholar.org/paper/00a74c082bd0479689298c2045070cfa8016e6e3",
+          "doi": "10.1038/s41467-026-74307-2"
+        },
+        {
+          "title": "Metabolome restructuring reveals distinct virocell infection strategies in bacteriophage–host interaction",
+          "year": 2026,
+          "url": "https://www.semanticscholar.org/paper/f86df43b2516ada7e9c939284cd6c56f22f8f9b2",
+          "doi": "10.1093/ismeco/ycag223"
+        },
+        {
+          "title": "Viruses in multi-scale ocean models: challenges and opportunities",
+          "year": 2025,
+          "url": "https://www.semanticscholar.org/paper/cbeead7a19f8a723e28d15877de5e67aed4a3fcc",
+          "doi": "10.3389/fmars.2025.1717845"
+        }
+      ],
+      "similar_papers": [
+        {
+          "id": "3ba8745516d870a503c9b113e6f6dfcc9cc4153b",
+          "title": "Metabolic network modeling of heterotrophic bacteria for ocean biogeochemistry",
+          "year": 2026,
+          "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+          "authors": [
+            "Heather H. Kim",
+            "Wiley H. Wolfe",
+            "Eleanor Lawrence"
+          ],
+          "doi": "10.1073/pnas.2600085123",
+          "url": "https://www.semanticscholar.org/paper/3ba8745516d870a503c9b113e6f6dfcc9cc4153b",
+          "citation_count": 0
+        },
+        {
+          "id": "a3d3cb0b957c3865bac4576dcd7f502c2c47e262",
+          "title": "Depth structures metabolic potential and warming responses in marine microbial eukaryotes",
+          "year": 2026,
+          "journal": "bioRxiv",
+          "authors": [
+            "M. Greco",
+            "Lidia Montiel",
+            "F. Latorre"
+          ],
+          "doi": "10.64898/2026.11.10.765571",
+          "url": "https://www.semanticscholar.org/paper/a3d3cb0b957c3865bac4576dcd7f502c2c47e262",
+          "citation_count": 0
+        },
+        {
+          "id": "63b39181aef71fb5e0c42e468246f3d31a9d3f6e",
+          "title": "Reviewer #1 (Public review): Planetary-scale heterotrophic microbial community modeling assesses metabolic synergy and viral impacts",
+          "year": 2026,
+          "journal": "",
+          "authors": [
+            "A. Régimbeau",
+            "F. Tian",
+            "Garrett J. Smith"
+          ],
+          "doi": "10.7554/elife.111488.1.sa1",
+          "url": "https://www.semanticscholar.org/paper/63b39181aef71fb5e0c42e468246f3d31a9d3f6e",
+          "citation_count": 0
+        },
+        {
+          "id": "3289122bdf090377bf0a035940b93cea83341572",
+          "title": "A Manually Curated Metabolic Model of Alteromonas macleodii MIT1002 and its Ecological Implications",
+          "year": 2026,
+          "journal": "bioRxiv",
+          "authors": [
+            "Helen Scott",
+            "Devlin C. Moyer",
+            "Osnat Weissberg"
+          ],
+          "doi": "10.64898/2026.11.16.767100",
+          "url": "https://www.semanticscholar.org/paper/3289122bdf090377bf0a035940b93cea83341572",
+          "citation_count": 0
+        },
+        {
+          "id": "be5418e16c6513c13c464ae28ec09372b181a09b",
+          "title": "Marine bacterial taxonomy and metabolic exchange control the fate of extracellular glycolate carbon",
+          "year": 2026,
+          "journal": "ISME Communications",
+          "authors": [
+            "T. Samo",
+            "Jeffrey A. Kimbrel",
+            "K. Rolison"
+          ],
+          "doi": "10.1093/ismeco/ycag320",
+          "url": "https://www.semanticscholar.org/paper/be5418e16c6513c13c464ae28ec09372b181a09b",
+          "citation_count": 0
+        }
+      ],
+      "fields_of_study": [],
+      "publication_types": [
+        "Study"
+      ],
+      "tldr": "This work shows that viral metabolic reprogramming rewires 6.0±2.4 GtCyr -1, 8.2±2.8 GtCyr -1 and 0.7±0.4 GtCyr -1 at 5 m, 55 m and 105 m depth of dissolved organic carbon (DOC), respectively, which offers a mechanistic link between infection and carbon quality.",
+      "metrics_source": "Semantic Scholar",
+      "tags": [
+        "biogeochemistry",
+        "carbon",
+        "virus",
+        "water"
+      ],
+      "detail_enriched_at": "2026-12-23T01:28:39.687357+00:00",
+      "edges_enriched_at": "2026-12-23T01:28:48.295537+00:00"
     },
     {
       "id": "7bdb2e47a4e3a0039ec575b1993841cedbc4e24e",
@@ -32979,112 +33139,6 @@
       "edges_enriched_at": "2026-12-06T02:25:31.230096+00:00"
     },
     {
-      "id": "a9f278c65e4163f92823c3343a3626afbe6e13de",
-      "semantic_scholar_id": "a9f278c65e4163f92823c3343a3626afbe6e13de",
-      "source": "Semantic Scholar",
-      "pmid": "",
-      "doi": "10.31395/2310-0478-2022-1-106-115",
-      "title": "MICROCLONAL REPRODUCTION OF HAZELNUTS",
-      "authors": [
-        "О. В. Мацкевич"
-      ],
-      "journal": "Bulletin of Uman National University of Horticulture",
-      "publication_date": "2022-08-01",
-      "abstract": "For the rapid introduction of large quantities of high-quality hazelnut planting material, it is important to use various modifications of microclonal propagation: classic on gel media, bioreactors with periodic flooding (TiS) and photoautotrophic methods. At the first stage of classical methods there are three main problems: phenol formation; endogenous contamination; selection of trophic and hormonal determinants of in vitro ontogenesis. In cases of infection of mother plants with viruses, viroids, it is mandatory to use meristem explants with a size of not more than 0.3 mm, followed by diagnosis of the effectiveness of recovery. To prevent self-intoxication with phenol-like oxidation products, a set of measures is used to prepare explant donors and modify nutrient media. The most common artificial nutrient media are Driver and Buzzard (DKW) and Nas and Read (NRM). Hazelnuts are sensitive to excess nitrogen and calcium and copper deficiency in artificial nutrient media. On media with a high N content, regenerants have shortened and thickened shoots, often with signs of hypehydration. Inhibition of calcium uptake by nitrogen leads to necrotization of shoot tips and root tips. The incorporation of iron ions into the metabolism of a plant depends on their valence and the form of chelating agents. During the multiplication and induction of rhizogenesis in aseptic conditions, mainly synthetic cytokinin benzylaminopurine and auxin indolylbutyric acid are used. The effectiveness of hormones increases with the use of combinations within groups, in particular cytokinins are benzylaminopurine and kinetin. At the stage of multiplication there is a predominance of cytokinins over auxins, and at the stage of rhizogenesis the number of auxins in the environment is greater than the number of cytokinins. Of the organic components, vitamins B1, B6, C, PP, amino acids and inositol are added to the environment. Ex vitro acclimatization of plants is carried out on peat-pearlite substrates in closed soil or modules of photoautrophic microclonal propagation with increased light intensity and high carbon dioxide content. The photoautotrophic method combines animation, rhizogenesis and acclimatization at the same time. The effectiveness of adaptation to factor-nestatic conditions increases with mycorrhizae by fungi of the genera Glomus, Trichoderma, Tuber in the transfer of plants from aseptic conditions.",
-      "url": "https://www.semanticscholar.org/paper/a9f278c65e4163f92823c3343a3626afbe6e13de",
-      "semantic_scholar_url": "https://www.semanticscholar.org/paper/a9f278c65e4163f92823c3343a3626afbe6e13de",
-      "pdf_url": "https://doi.org/10.31395/2310-0478-2022-1-106-115",
-      "citation_count": 1,
-      "influential_citation_count": 0,
-      "reference_count": 0,
-      "references": [],
-      "similar_papers": [
-        {
-          "id": "bd8c296fcdae329b3118bde146b2678a04996ed2",
-          "title": "In vitro propagation of Gerbera for high-quality flower production",
-          "year": 2026,
-          "journal": "Innovations in Sustainable Agriculture Modern Strategies for a Resilient Future",
-          "authors": [
-            "Saptarshi Sengupta",
-            "S. Kundu"
-          ],
-          "doi": "10.65525/svup.9788199956056.2026.107-116",
-          "url": "https://www.semanticscholar.org/paper/bd8c296fcdae329b3118bde146b2678a04996ed2",
-          "citation_count": 0
-        },
-        {
-          "id": "a688f80008de4df3fb6f4ad68d69b839b30b6282",
-          "title": "In Vitro Culture Establishment and Micropropagation of Daphne altaica Pall., a Rare Medicinal Species of Kazakhstan",
-          "year": 2026,
-          "journal": "International Journal of Plant Biology",
-          "authors": [
-            "D. Tagimanova",
-            "A. Turzhanova",
-            "Asem Tumenbayeva"
-          ],
-          "doi": "10.3390/ijpb17110120",
-          "url": "https://www.semanticscholar.org/paper/a688f80008de4df3fb6f4ad68d69b839b30b6282",
-          "citation_count": 0
-        },
-        {
-          "id": "8129e5cfac3ba618562aab4b9a7bc206ddfd18b3",
-          "title": "Phytohormonal Regulation of In Vitro Micropropagation and Organogenesis in the Ethiopian Endemic Medicinal Shrub Weynageft (Inula confertiflora A. Rich.)",
-          "year": 2026,
-          "journal": "Journal of Tropical Crop Science",
-          "authors": [
-            "Desalegn Abebe Mekonen",
-            "Hulubanch Tadele Kassa",
-            "Derejaw Demelash Eshete"
-          ],
-          "doi": "10.29244/jtcs.13.03.793-807",
-          "url": "https://www.semanticscholar.org/paper/8129e5cfac3ba618562aab4b9a7bc206ddfd18b3",
-          "citation_count": 0
-        },
-        {
-          "id": "6b101b2f2389259211b51dd2000e1002d19b75bc",
-          "title": "The Development of Scalable Micropropagation Protocols for Alocasia zebrina G.W. Johnson & R.Hogg",
-          "year": 2026,
-          "journal": "Hayati Journal of Biosciences",
-          "authors": [
-            "Ahmad Syahrian Siregar",
-            "K. Budiarto",
-            "S. Mas'udah"
-          ],
-          "doi": "10.4308/hjb.33.6.1575-1581",
-          "url": "https://www.semanticscholar.org/paper/6b101b2f2389259211b51dd2000e1002d19b75bc",
-          "citation_count": 0
-        },
-        {
-          "id": "22f6c02647c9e3ec1031ac2887ec87129f4f8c23",
-          "title": "Micropropagation of Tamarindus indica L. - An underutilised tree: A critical review on methods and challenges",
-          "year": 2026,
-          "journal": "Plant Science Today",
-          "authors": [
-            "R. Monika",
-            "A. K. Adhya",
-            "M. Ranjan"
-          ],
-          "doi": "10.14719/pst.15741",
-          "url": "https://www.semanticscholar.org/paper/22f6c02647c9e3ec1031ac2887ec87129f4f8c23",
-          "citation_count": 0
-        }
-      ],
-      "fields_of_study": [],
-      "publication_types": [],
-      "tldr": "",
-      "metrics_source": "Semantic Scholar",
-      "tags": [
-        "biogeochemistry",
-        "carbon",
-        "nitrogen",
-        "soil",
-        "virus",
-        "water"
-      ],
-      "detail_enriched_at": "2026-12-02T16:53:28.882292+00:00",
-      "edges_enriched_at": "2026-12-03T21:03:48.211587+00:00"
-    },
-    {
       "id": "5ffcb92e410eb23903037a9c3b736b60d5f5671e",
       "semantic_scholar_id": "5ffcb92e410eb23903037a9c3b736b60d5f5671e",
       "source": "Semantic Scholar",
@@ -33239,6 +33293,112 @@
         "nitrogen",
         "phosphorus",
         "sediment",
+        "virus",
+        "water"
+      ],
+      "detail_enriched_at": "2026-12-02T16:53:28.882292+00:00",
+      "edges_enriched_at": "2026-12-03T21:03:48.211587+00:00"
+    },
+    {
+      "id": "a9f278c65e4163f92823c3343a3626afbe6e13de",
+      "semantic_scholar_id": "a9f278c65e4163f92823c3343a3626afbe6e13de",
+      "source": "Semantic Scholar",
+      "pmid": "",
+      "doi": "10.31395/2310-0478-2022-1-106-115",
+      "title": "MICROCLONAL REPRODUCTION OF HAZELNUTS",
+      "authors": [
+        "О. В. Мацкевич"
+      ],
+      "journal": "Bulletin of Uman National University of Horticulture",
+      "publication_date": "2022-08-01",
+      "abstract": "For the rapid introduction of large quantities of high-quality hazelnut planting material, it is important to use various modifications of microclonal propagation: classic on gel media, bioreactors with periodic flooding (TiS) and photoautotrophic methods. At the first stage of classical methods there are three main problems: phenol formation; endogenous contamination; selection of trophic and hormonal determinants of in vitro ontogenesis. In cases of infection of mother plants with viruses, viroids, it is mandatory to use meristem explants with a size of not more than 0.3 mm, followed by diagnosis of the effectiveness of recovery. To prevent self-intoxication with phenol-like oxidation products, a set of measures is used to prepare explant donors and modify nutrient media. The most common artificial nutrient media are Driver and Buzzard (DKW) and Nas and Read (NRM). Hazelnuts are sensitive to excess nitrogen and calcium and copper deficiency in artificial nutrient media. On media with a high N content, regenerants have shortened and thickened shoots, often with signs of hypehydration. Inhibition of calcium uptake by nitrogen leads to necrotization of shoot tips and root tips. The incorporation of iron ions into the metabolism of a plant depends on their valence and the form of chelating agents. During the multiplication and induction of rhizogenesis in aseptic conditions, mainly synthetic cytokinin benzylaminopurine and auxin indolylbutyric acid are used. The effectiveness of hormones increases with the use of combinations within groups, in particular cytokinins are benzylaminopurine and kinetin. At the stage of multiplication there is a predominance of cytokinins over auxins, and at the stage of rhizogenesis the number of auxins in the environment is greater than the number of cytokinins. Of the organic components, vitamins B1, B6, C, PP, amino acids and inositol are added to the environment. Ex vitro acclimatization of plants is carried out on peat-pearlite substrates in closed soil or modules of photoautrophic microclonal propagation with increased light intensity and high carbon dioxide content. The photoautotrophic method combines animation, rhizogenesis and acclimatization at the same time. The effectiveness of adaptation to factor-nestatic conditions increases with mycorrhizae by fungi of the genera Glomus, Trichoderma, Tuber in the transfer of plants from aseptic conditions.",
+      "url": "https://www.semanticscholar.org/paper/a9f278c65e4163f92823c3343a3626afbe6e13de",
+      "semantic_scholar_url": "https://www.semanticscholar.org/paper/a9f278c65e4163f92823c3343a3626afbe6e13de",
+      "pdf_url": "https://doi.org/10.31395/2310-0478-2022-1-106-115",
+      "citation_count": 1,
+      "influential_citation_count": 0,
+      "reference_count": 0,
+      "references": [],
+      "similar_papers": [
+        {
+          "id": "bd8c296fcdae329b3118bde146b2678a04996ed2",
+          "title": "In vitro propagation of Gerbera for high-quality flower production",
+          "year": 2026,
+          "journal": "Innovations in Sustainable Agriculture Modern Strategies for a Resilient Future",
+          "authors": [
+            "Saptarshi Sengupta",
+            "S. Kundu"
+          ],
+          "doi": "10.65525/svup.9788199956056.2026.107-116",
+          "url": "https://www.semanticscholar.org/paper/bd8c296fcdae329b3118bde146b2678a04996ed2",
+          "citation_count": 0
+        },
+        {
+          "id": "a688f80008de4df3fb6f4ad68d69b839b30b6282",
+          "title": "In Vitro Culture Establishment and Micropropagation of Daphne altaica Pall., a Rare Medicinal Species of Kazakhstan",
+          "year": 2026,
+          "journal": "International Journal of Plant Biology",
+          "authors": [
+            "D. Tagimanova",
+            "A. Turzhanova",
+            "Asem Tumenbayeva"
+          ],
+          "doi": "10.3390/ijpb17110120",
+          "url": "https://www.semanticscholar.org/paper/a688f80008de4df3fb6f4ad68d69b839b30b6282",
+          "citation_count": 0
+        },
+        {
+          "id": "8129e5cfac3ba618562aab4b9a7bc206ddfd18b3",
+          "title": "Phytohormonal Regulation of In Vitro Micropropagation and Organogenesis in the Ethiopian Endemic Medicinal Shrub Weynageft (Inula confertiflora A. Rich.)",
+          "year": 2026,
+          "journal": "Journal of Tropical Crop Science",
+          "authors": [
+            "Desalegn Abebe Mekonen",
+            "Hulubanch Tadele Kassa",
+            "Derejaw Demelash Eshete"
+          ],
+          "doi": "10.29244/jtcs.13.03.793-807",
+          "url": "https://www.semanticscholar.org/paper/8129e5cfac3ba618562aab4b9a7bc206ddfd18b3",
+          "citation_count": 0
+        },
+        {
+          "id": "6b101b2f2389259211b51dd2000e1002d19b75bc",
+          "title": "The Development of Scalable Micropropagation Protocols for Alocasia zebrina G.W. Johnson & R.Hogg",
+          "year": 2026,
+          "journal": "Hayati Journal of Biosciences",
+          "authors": [
+            "Ahmad Syahrian Siregar",
+            "K. Budiarto",
+            "S. Mas'udah"
+          ],
+          "doi": "10.4308/hjb.33.6.1575-1581",
+          "url": "https://www.semanticscholar.org/paper/6b101b2f2389259211b51dd2000e1002d19b75bc",
+          "citation_count": 0
+        },
+        {
+          "id": "22f6c02647c9e3ec1031ac2887ec87129f4f8c23",
+          "title": "Micropropagation of Tamarindus indica L. - An underutilised tree: A critical review on methods and challenges",
+          "year": 2026,
+          "journal": "Plant Science Today",
+          "authors": [
+            "R. Monika",
+            "A. K. Adhya",
+            "M. Ranjan"
+          ],
+          "doi": "10.14719/pst.15741",
+          "url": "https://www.semanticscholar.org/paper/22f6c02647c9e3ec1031ac2887ec87129f4f8c23",
+          "citation_count": 0
+        }
+      ],
+      "fields_of_study": [],
+      "publication_types": [],
+      "tldr": "",
+      "metrics_source": "Semantic Scholar",
+      "tags": [
+        "biogeochemistry",
+        "carbon",
+        "nitrogen",
+        "soil",
         "virus",
         "water"
       ],
@@ -34488,7 +34648,7 @@
       "url": "https://www.semanticscholar.org/paper/8a2591782b80949d97f16828b59b919393852575",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/8a2591782b80949d97f16828b59b919393852575",
       "pdf_url": "https://www.nature.com/articles/s41564-022-01088-x.pdf",
-      "citation_count": 60,
+      "citation_count": 61,
       "influential_citation_count": 5,
       "reference_count": 89,
       "references": [
@@ -40559,51 +40719,55 @@
           "citation_count": 0
         },
         {
-          "id": "ec4eb91203e0a70de48468b8aaa62abd8a55a320",
-          "title": "SUSTAINABILITY REPORTING AND BUSINESS RESPECT FOR HUMAN RIGHTS IN EU LAW: KEY CONSIDERATIONS FOR UKRAINE",
-          "year": 2026,
-          "journal": "Baltic Journal of Economic Studies",
+          "id": "03d2ea4234db7b88241f5b14034f59ec1b08f832",
+          "title": "The international dimension of European climate policy",
+          "year": 2025,
+          "journal": "Research Papers in Economics",
           "authors": [
-            "A. Tokunova"
+            "Ole Adolphsen",
+            "J. Könneke",
+            "Felix Schenuit"
           ],
-          "doi": "10.30525/2256-0742/2026-12-4-322-332",
-          "url": "https://www.semanticscholar.org/paper/ec4eb91203e0a70de48468b8aaa62abd8a55a320",
+          "doi": "10.18449/2025c03",
+          "url": "https://www.semanticscholar.org/paper/03d2ea4234db7b88241f5b14034f59ec1b08f832",
           "citation_count": 0
         },
         {
-          "id": "528b763545bb4c0d40f132ce0dca3e8ba8386e2b",
-          "title": "REGULATION OF METHANE EMISSIONS IN UKRAINE’S OIL, GAS AND COAL SECTORS CONSIDERING THE EXPERIENCE OF EU COUNTRIES",
-          "year": 2026,
-          "journal": "Economic scope",
+          "id": "674b65b32ec68ec93cb077fdc1e722ce6002bbda",
+          "title": "The EU in a Multidimensional Regime: The Regulation of Climate Neutrality",
+          "year": 2024,
+          "journal": "United Nations University series on regionalism",
           "authors": [
-            "O. Savytskyi"
+            "Jamile Bergamaschine Mata Diz",
+            "M. D. de Oliveira"
           ],
-          "doi": "10.30838/ep.217.306-313",
-          "url": "https://www.semanticscholar.org/paper/528b763545bb4c0d40f132ce0dca3e8ba8386e2b",
-          "citation_count": 0
+          "doi": "10.1007/978-3-031-49329-4_2",
+          "url": "https://www.semanticscholar.org/paper/674b65b32ec68ec93cb077fdc1e722ce6002bbda",
+          "citation_count": 1
         },
         {
-          "id": "ee683317874b979679105f96c91b32235c8ffea0",
-          "title": "Political challenges of creating the EU Space Policy",
-          "year": 2026,
-          "journal": "Przegląd europejski",
+          "id": "15f5e3218c6f3a11ec39d071aa11a45a67496c08",
+          "title": "Global Sustainability in the International Arena Beyond the EU Policy Agenda",
+          "year": 2025,
+          "journal": "European Union and its Neighbours in a Globalized World",
           "authors": [
-            "Aleksandra Rozmus"
+            "Claudia Candelmo"
           ],
-          "doi": "10.31338/1641-2478pe.3.26.2",
-          "url": "https://www.semanticscholar.org/paper/ee683317874b979679105f96c91b32235c8ffea0",
-          "citation_count": 0
+          "doi": "10.1007/978-3-032-07795-0_11",
+          "url": "https://www.semanticscholar.org/paper/15f5e3218c6f3a11ec39d071aa11a45a67496c08",
+          "citation_count": 1
         },
         {
-          "id": "edeeb29500e80f53c1cd83a91462b9e922a2f098",
-          "title": "EUROPEAN COMPETENCY FRAMEWORK FOR CIVIL SERVANTS (EUPACK): COMPARATIVE ANALYSIS OF GOVERNANCE QUALITY MODELS IN EU MEMBER STATES",
-          "year": 2026,
-          "journal": "Фінансовий простір",
+          "id": "33cca4eae61ab1b45178b2e2e8754e72bae1dbba",
+          "title": "The European Green Deal: An Eco-Social Contract for Europe?",
+          "year": 2025,
+          "journal": "Springer eBooks",
           "authors": [
-            "I. Snovydovych"
+            "David Sofia",
+            "P. Huntjens"
           ],
-          "doi": "10.30970/fp.3(61).2026.516061",
-          "url": "https://www.semanticscholar.org/paper/edeeb29500e80f53c1cd83a91462b9e922a2f098",
+          "doi": "10.1007/978-3-031-99109-7_9",
+          "url": "https://www.semanticscholar.org/paper/33cca4eae61ab1b45178b2e2e8754e72bae1dbba",
           "citation_count": 0
         }
       ],
@@ -40623,7 +40787,7 @@
         "water"
       ],
       "detail_enriched_at": "2026-11-23T01:47:59.055342+00:00",
-      "edges_enriched_at": "2026-11-22T01:25:18.139034+00:00"
+      "edges_enriched_at": "2026-12-23T01:28:48.295537+00:00"
     },
     {
       "id": "9c56c14fd722706ab00b213604348f567bd45c47",
@@ -45380,7 +45544,7 @@
       "url": "https://www.semanticscholar.org/paper/87a2183f8da820586041071e60415ab0b3b7a9b7",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/87a2183f8da820586041071e60415ab0b3b7a9b7",
       "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7616804/pdf/EMS200000.pdf",
-      "citation_count": 799,
+      "citation_count": 801,
       "influential_citation_count": 25,
       "reference_count": 123,
       "references": [
@@ -45536,7 +45700,7 @@
       "url": "https://www.semanticscholar.org/paper/fc81a12ccb8bb7ea649d382e619a86d3a79d9b06",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/fc81a12ccb8bb7ea649d382e619a86d3a79d9b06",
       "pdf_url": "",
-      "citation_count": 64,
+      "citation_count": 65,
       "influential_citation_count": 1,
       "reference_count": 52,
       "references": [],
