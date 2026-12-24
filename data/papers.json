@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T01:29:20.928595+00:00",
+  "updated_at": "2026-12-24T01:31:39.063040+00:00",
   "sources": [
     "Semantic Scholar"
   ],
@@ -102,6 +102,48 @@
     "groundwater estuary auxiliary metabolic genes AMGs phosphorus cycle phosphorus phosphate biogeochem*"
   ],
   "papers": [
+    {
+      "id": "5cabf0689c0d11ef27ea58a2d4fd2c42b1824657",
+      "semantic_scholar_id": "5cabf0689c0d11ef27ea58a2d4fd2c42b1824657",
+      "source": "Semantic Scholar",
+      "pmid": "43216721",
+      "doi": "10.1016/j.biortech.2026.136518",
+      "title": "Untangling hidden stress of per- and polyfluoroalkyl substances on anammox ecosystems: Occurrence, mechanisms and environmental implications.",
+      "authors": [
+        "Lin-Lin Zhang",
+        "Jia-Rui Li",
+        "Xiao Huang"
+      ],
+      "journal": "Bioresource Technology",
+      "publication_date": "2026-12-19",
+      "abstract": "Per- and polyfluoroalkyl substances (PFASs) are ubiquitous persistent contaminants whose strong carbon-fluorine bonds and exceptional chemical and thermal stability promote their extreme persistence and bioaccumulation in wastewater environments, potentially threatening microbially mediated nitrogen removal. However, the complicated interactions between PFASs and anaerobic ammonium oxidation (Anammox) remain poorly resolved, particularly regarding transformation product toxicity, microbial and viral ecology responses, and environmental health implications. Herein, we critically synthesized the occurrence and profiles of PFASs in wastewater and their fates in Anammox systems, including phase partitioning, biotransformation, chain shortening, and partial biodefluorination. We summarized the concentration- and structure-dependent effects of legacy, emerging, and short-chain PFASs on Anammox performance and discussed the potential mechanisms involving disrupted extracellular polymeric substances secretion, substrate transport, oxidative homeostasis, energy metabolism, and enzyme functionalization. Further, PFAS exposure might reshape Anammox microbial community composition and potentially altered microbial co-occurrence patterns. PFAS exposure might influence viral ecology through potential changes in host selection, lysogenic-lytic dynamics, and auxiliary metabolic regulation. Additionally, long-term PFAS exposure might induce antibiotic resistance gene (ARG) dissemination risks in Anammox sludge, although direct evidence of ARG transfer and phenotypic antimicrobial resistance remains limited. Finally, future research should focus on multi-omics and long-term authentic PFAS wastewater studies, advanced mitigation strategies, and comprehensive PFAS screening and toxicity assessment. This review provides an integrated framework for understanding the hidden stress of PFASs on Anammox ecosystems and for advancing resilient and environmentally safe nitrogen removal technologies.",
+      "url": "https://www.semanticscholar.org/paper/5cabf0689c0d11ef27ea58a2d4fd2c42b1824657",
+      "semantic_scholar_url": "https://www.semanticscholar.org/paper/5cabf0689c0d11ef27ea58a2d4fd2c42b1824657",
+      "pdf_url": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "reference_count": 90,
+      "references": [],
+      "similar_papers": [],
+      "fields_of_study": [
+        "Medicine"
+      ],
+      "publication_types": [
+        "Review",
+        "JournalArticle"
+      ],
+      "tldr": "",
+      "metrics_source": "Semantic Scholar",
+      "tags": [
+        "amg",
+        "biogeochemistry",
+        "carbon",
+        "nitrogen",
+        "virus",
+        "water"
+      ],
+      "detail_enriched_at": "2026-12-24T01:31:17.875958+00:00"
+    },
     {
       "id": "8ecce4c5f2f34a3562f96f92248b3272334f39a8",
       "semantic_scholar_id": "8ecce4c5f2f34a3562f96f92248b3272334f39a8",
@@ -3267,7 +3309,7 @@
         "virus",
         "water"
       ],
-      "detail_enriched_at": "2026-11-23T01:47:59.055342+00:00",
+      "detail_enriched_at": "2026-12-24T01:31:17.875958+00:00",
       "edges_enriched_at": "2026-12-22T02:43:58.949461+00:00"
     },
     {
@@ -7042,7 +7084,7 @@
       "url": "https://www.semanticscholar.org/paper/bee3d6b6b152a4c735dc5ef3cc7e58f15e1afa11",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/bee3d6b6b152a4c735dc5ef3cc7e58f15e1afa11",
       "pdf_url": "https://doi.org/10.1016/j.celrep.2026.117274",
-      "citation_count": 10,
+      "citation_count": 12,
       "influential_citation_count": 0,
       "reference_count": 100,
       "references": [
@@ -8453,7 +8495,7 @@
       "url": "https://www.semanticscholar.org/paper/51d748c2e57aea46c3b9f2b818637a71d5303c9c",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/51d748c2e57aea46c3b9f2b818637a71d5303c9c",
       "pdf_url": "",
-      "citation_count": 2,
+      "citation_count": 3,
       "influential_citation_count": 1,
       "reference_count": 73,
       "references": [],
@@ -14135,7 +14177,7 @@
         "Xue Zhao",
         "Fa-Zhu Zhao",
         "Jie-Ying Wang",
-        "Liyuan He",
+        "Li-Yuan He",
         "Ji Chen",
         "C. Ren",
         "Yao-Xin Guo",
@@ -14697,7 +14739,7 @@
         "Minjie Hu",
         "Jing Liao",
         "Xi Xiao",
-        "Zhaorong Li",
+        "Zhao-Rong Li",
         "Xi-Yang Dong"
       ],
       "journal": "Nature Communications",
@@ -16708,7 +16750,7 @@
       "url": "https://www.semanticscholar.org/paper/a5821505595e6a27076b8fea056f715e5fbcec7a",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/a5821505595e6a27076b8fea056f715e5fbcec7a",
       "pdf_url": "",
-      "citation_count": 10,
+      "citation_count": 11,
       "influential_citation_count": 0,
       "reference_count": 90,
       "references": [],
@@ -20344,7 +20386,7 @@
       "url": "https://www.semanticscholar.org/paper/5d7784107f6f3dbe0f3b03a8712735d67483382b",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/5d7784107f6f3dbe0f3b03a8712735d67483382b",
       "pdf_url": "https://www.nature.com/articles/s41467-025-59154-x.pdf",
-      "citation_count": 17,
+      "citation_count": 18,
       "influential_citation_count": 4,
       "reference_count": 105,
       "references": [
@@ -20500,7 +20542,7 @@
         "Minjie Hu",
         "Jing Liao",
         "Xi Xiao",
-        "Zhaorong Li",
+        "Zhao-Rong Li",
         "Xi-Yang Dong"
       ],
       "journal": "bioRxiv",
@@ -21974,7 +22016,7 @@
       "url": "https://www.semanticscholar.org/paper/3e5c355ca102ef87363e42a367e1bc2724ee940f",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/3e5c355ca102ef87363e42a367e1bc2724ee940f",
       "pdf_url": "https://www.nature.com/articles/s41564-024-01686-x.pdf",
-      "citation_count": 115,
+      "citation_count": 116,
       "influential_citation_count": 4,
       "reference_count": 113,
       "references": [
@@ -22532,7 +22574,7 @@
       "url": "https://www.semanticscholar.org/paper/3115ab1d73813115a1fd7d74a8dccbd91d24aa21",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/3115ab1d73813115a1fd7d74a8dccbd91d24aa21",
       "pdf_url": "https://www.pnas.org/doi/pdf/10.1073/pnas.2318160121",
-      "citation_count": 128,
+      "citation_count": 130,
       "influential_citation_count": 3,
       "reference_count": 49,
       "references": [
@@ -25449,7 +25491,7 @@
       "url": "https://www.semanticscholar.org/paper/08aec355945c835e06701a2a307d2106839c7c47",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/08aec355945c835e06701a2a307d2106839c7c47",
       "pdf_url": "https://www.researchsquare.com/article/rs-3338997/latest.pdf",
-      "citation_count": 17,
+      "citation_count": 18,
       "influential_citation_count": 0,
       "reference_count": 217,
       "references": [
@@ -27443,7 +27485,7 @@
       "url": "https://www.semanticscholar.org/paper/68c1abdfef311bffa569daae30716c4a872122b7",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/68c1abdfef311bffa569daae30716c4a872122b7",
       "pdf_url": "https://www.nature.com/articles/s43705-023-00335-4.pdf",
-      "citation_count": 21,
+      "citation_count": 22,
       "influential_citation_count": 0,
       "reference_count": 100,
       "references": [
@@ -33139,6 +33181,112 @@
       "edges_enriched_at": "2026-12-06T02:25:31.230096+00:00"
     },
     {
+      "id": "a9f278c65e4163f92823c3343a3626afbe6e13de",
+      "semantic_scholar_id": "a9f278c65e4163f92823c3343a3626afbe6e13de",
+      "source": "Semantic Scholar",
+      "pmid": "",
+      "doi": "10.31395/2310-0478-2022-1-106-115",
+      "title": "MICROCLONAL REPRODUCTION OF HAZELNUTS",
+      "authors": [
+        "О. В. Мацкевич"
+      ],
+      "journal": "Bulletin of Uman National University of Horticulture",
+      "publication_date": "2022-08-01",
+      "abstract": "For the rapid introduction of large quantities of high-quality hazelnut planting material, it is important to use various modifications of microclonal propagation: classic on gel media, bioreactors with periodic flooding (TiS) and photoautotrophic methods. At the first stage of classical methods there are three main problems: phenol formation; endogenous contamination; selection of trophic and hormonal determinants of in vitro ontogenesis. In cases of infection of mother plants with viruses, viroids, it is mandatory to use meristem explants with a size of not more than 0.3 mm, followed by diagnosis of the effectiveness of recovery. To prevent self-intoxication with phenol-like oxidation products, a set of measures is used to prepare explant donors and modify nutrient media. The most common artificial nutrient media are Driver and Buzzard (DKW) and Nas and Read (NRM). Hazelnuts are sensitive to excess nitrogen and calcium and copper deficiency in artificial nutrient media. On media with a high N content, regenerants have shortened and thickened shoots, often with signs of hypehydration. Inhibition of calcium uptake by nitrogen leads to necrotization of shoot tips and root tips. The incorporation of iron ions into the metabolism of a plant depends on their valence and the form of chelating agents. During the multiplication and induction of rhizogenesis in aseptic conditions, mainly synthetic cytokinin benzylaminopurine and auxin indolylbutyric acid are used. The effectiveness of hormones increases with the use of combinations within groups, in particular cytokinins are benzylaminopurine and kinetin. At the stage of multiplication there is a predominance of cytokinins over auxins, and at the stage of rhizogenesis the number of auxins in the environment is greater than the number of cytokinins. Of the organic components, vitamins B1, B6, C, PP, amino acids and inositol are added to the environment. Ex vitro acclimatization of plants is carried out on peat-pearlite substrates in closed soil or modules of photoautrophic microclonal propagation with increased light intensity and high carbon dioxide content. The photoautotrophic method combines animation, rhizogenesis and acclimatization at the same time. The effectiveness of adaptation to factor-nestatic conditions increases with mycorrhizae by fungi of the genera Glomus, Trichoderma, Tuber in the transfer of plants from aseptic conditions.",
+      "url": "https://www.semanticscholar.org/paper/a9f278c65e4163f92823c3343a3626afbe6e13de",
+      "semantic_scholar_url": "https://www.semanticscholar.org/paper/a9f278c65e4163f92823c3343a3626afbe6e13de",
+      "pdf_url": "https://doi.org/10.31395/2310-0478-2022-1-106-115",
+      "citation_count": 1,
+      "influential_citation_count": 0,
+      "reference_count": 0,
+      "references": [],
+      "similar_papers": [
+        {
+          "id": "bd8c296fcdae329b3118bde146b2678a04996ed2",
+          "title": "In vitro propagation of Gerbera for high-quality flower production",
+          "year": 2026,
+          "journal": "Innovations in Sustainable Agriculture Modern Strategies for a Resilient Future",
+          "authors": [
+            "Saptarshi Sengupta",
+            "S. Kundu"
+          ],
+          "doi": "10.65525/svup.9788199956056.2026.107-116",
+          "url": "https://www.semanticscholar.org/paper/bd8c296fcdae329b3118bde146b2678a04996ed2",
+          "citation_count": 0
+        },
+        {
+          "id": "a688f80008de4df3fb6f4ad68d69b839b30b6282",
+          "title": "In Vitro Culture Establishment and Micropropagation of Daphne altaica Pall., a Rare Medicinal Species of Kazakhstan",
+          "year": 2026,
+          "journal": "International Journal of Plant Biology",
+          "authors": [
+            "D. Tagimanova",
+            "A. Turzhanova",
+            "Asem Tumenbayeva"
+          ],
+          "doi": "10.3390/ijpb17110120",
+          "url": "https://www.semanticscholar.org/paper/a688f80008de4df3fb6f4ad68d69b839b30b6282",
+          "citation_count": 0
+        },
+        {
+          "id": "8129e5cfac3ba618562aab4b9a7bc206ddfd18b3",
+          "title": "Phytohormonal Regulation of In Vitro Micropropagation and Organogenesis in the Ethiopian Endemic Medicinal Shrub Weynageft (Inula confertiflora A. Rich.)",
+          "year": 2026,
+          "journal": "Journal of Tropical Crop Science",
+          "authors": [
+            "Desalegn Abebe Mekonen",
+            "Hulubanch Tadele Kassa",
+            "Derejaw Demelash Eshete"
+          ],
+          "doi": "10.29244/jtcs.13.03.793-807",
+          "url": "https://www.semanticscholar.org/paper/8129e5cfac3ba618562aab4b9a7bc206ddfd18b3",
+          "citation_count": 0
+        },
+        {
+          "id": "6b101b2f2389259211b51dd2000e1002d19b75bc",
+          "title": "The Development of Scalable Micropropagation Protocols for Alocasia zebrina G.W. Johnson & R.Hogg",
+          "year": 2026,
+          "journal": "Hayati Journal of Biosciences",
+          "authors": [
+            "Ahmad Syahrian Siregar",
+            "K. Budiarto",
+            "S. Mas'udah"
+          ],
+          "doi": "10.4308/hjb.33.6.1575-1581",
+          "url": "https://www.semanticscholar.org/paper/6b101b2f2389259211b51dd2000e1002d19b75bc",
+          "citation_count": 0
+        },
+        {
+          "id": "22f6c02647c9e3ec1031ac2887ec87129f4f8c23",
+          "title": "Micropropagation of Tamarindus indica L. - An underutilised tree: A critical review on methods and challenges",
+          "year": 2026,
+          "journal": "Plant Science Today",
+          "authors": [
+            "R. Monika",
+            "A. K. Adhya",
+            "M. Ranjan"
+          ],
+          "doi": "10.14719/pst.15741",
+          "url": "https://www.semanticscholar.org/paper/22f6c02647c9e3ec1031ac2887ec87129f4f8c23",
+          "citation_count": 0
+        }
+      ],
+      "fields_of_study": [],
+      "publication_types": [],
+      "tldr": "",
+      "metrics_source": "Semantic Scholar",
+      "tags": [
+        "biogeochemistry",
+        "carbon",
+        "nitrogen",
+        "soil",
+        "virus",
+        "water"
+      ],
+      "detail_enriched_at": "2026-12-02T16:53:28.882292+00:00",
+      "edges_enriched_at": "2026-12-03T21:03:48.211587+00:00"
+    },
+    {
       "id": "5ffcb92e410eb23903037a9c3b736b60d5f5671e",
       "semantic_scholar_id": "5ffcb92e410eb23903037a9c3b736b60d5f5671e",
       "source": "Semantic Scholar",
@@ -33293,112 +33441,6 @@
         "nitrogen",
         "phosphorus",
         "sediment",
-        "virus",
-        "water"
-      ],
-      "detail_enriched_at": "2026-12-02T16:53:28.882292+00:00",
-      "edges_enriched_at": "2026-12-03T21:03:48.211587+00:00"
-    },
-    {
-      "id": "a9f278c65e4163f92823c3343a3626afbe6e13de",
-      "semantic_scholar_id": "a9f278c65e4163f92823c3343a3626afbe6e13de",
-      "source": "Semantic Scholar",
-      "pmid": "",
-      "doi": "10.31395/2310-0478-2022-1-106-115",
-      "title": "MICROCLONAL REPRODUCTION OF HAZELNUTS",
-      "authors": [
-        "О. В. Мацкевич"
-      ],
-      "journal": "Bulletin of Uman National University of Horticulture",
-      "publication_date": "2022-08-01",
-      "abstract": "For the rapid introduction of large quantities of high-quality hazelnut planting material, it is important to use various modifications of microclonal propagation: classic on gel media, bioreactors with periodic flooding (TiS) and photoautotrophic methods. At the first stage of classical methods there are three main problems: phenol formation; endogenous contamination; selection of trophic and hormonal determinants of in vitro ontogenesis. In cases of infection of mother plants with viruses, viroids, it is mandatory to use meristem explants with a size of not more than 0.3 mm, followed by diagnosis of the effectiveness of recovery. To prevent self-intoxication with phenol-like oxidation products, a set of measures is used to prepare explant donors and modify nutrient media. The most common artificial nutrient media are Driver and Buzzard (DKW) and Nas and Read (NRM). Hazelnuts are sensitive to excess nitrogen and calcium and copper deficiency in artificial nutrient media. On media with a high N content, regenerants have shortened and thickened shoots, often with signs of hypehydration. Inhibition of calcium uptake by nitrogen leads to necrotization of shoot tips and root tips. The incorporation of iron ions into the metabolism of a plant depends on their valence and the form of chelating agents. During the multiplication and induction of rhizogenesis in aseptic conditions, mainly synthetic cytokinin benzylaminopurine and auxin indolylbutyric acid are used. The effectiveness of hormones increases with the use of combinations within groups, in particular cytokinins are benzylaminopurine and kinetin. At the stage of multiplication there is a predominance of cytokinins over auxins, and at the stage of rhizogenesis the number of auxins in the environment is greater than the number of cytokinins. Of the organic components, vitamins B1, B6, C, PP, amino acids and inositol are added to the environment. Ex vitro acclimatization of plants is carried out on peat-pearlite substrates in closed soil or modules of photoautrophic microclonal propagation with increased light intensity and high carbon dioxide content. The photoautotrophic method combines animation, rhizogenesis and acclimatization at the same time. The effectiveness of adaptation to factor-nestatic conditions increases with mycorrhizae by fungi of the genera Glomus, Trichoderma, Tuber in the transfer of plants from aseptic conditions.",
-      "url": "https://www.semanticscholar.org/paper/a9f278c65e4163f92823c3343a3626afbe6e13de",
-      "semantic_scholar_url": "https://www.semanticscholar.org/paper/a9f278c65e4163f92823c3343a3626afbe6e13de",
-      "pdf_url": "https://doi.org/10.31395/2310-0478-2022-1-106-115",
-      "citation_count": 1,
-      "influential_citation_count": 0,
-      "reference_count": 0,
-      "references": [],
-      "similar_papers": [
-        {
-          "id": "bd8c296fcdae329b3118bde146b2678a04996ed2",
-          "title": "In vitro propagation of Gerbera for high-quality flower production",
-          "year": 2026,
-          "journal": "Innovations in Sustainable Agriculture Modern Strategies for a Resilient Future",
-          "authors": [
-            "Saptarshi Sengupta",
-            "S. Kundu"
-          ],
-          "doi": "10.65525/svup.9788199956056.2026.107-116",
-          "url": "https://www.semanticscholar.org/paper/bd8c296fcdae329b3118bde146b2678a04996ed2",
-          "citation_count": 0
-        },
-        {
-          "id": "a688f80008de4df3fb6f4ad68d69b839b30b6282",
-          "title": "In Vitro Culture Establishment and Micropropagation of Daphne altaica Pall., a Rare Medicinal Species of Kazakhstan",
-          "year": 2026,
-          "journal": "International Journal of Plant Biology",
-          "authors": [
-            "D. Tagimanova",
-            "A. Turzhanova",
-            "Asem Tumenbayeva"
-          ],
-          "doi": "10.3390/ijpb17110120",
-          "url": "https://www.semanticscholar.org/paper/a688f80008de4df3fb6f4ad68d69b839b30b6282",
-          "citation_count": 0
-        },
-        {
-          "id": "8129e5cfac3ba618562aab4b9a7bc206ddfd18b3",
-          "title": "Phytohormonal Regulation of In Vitro Micropropagation and Organogenesis in the Ethiopian Endemic Medicinal Shrub Weynageft (Inula confertiflora A. Rich.)",
-          "year": 2026,
-          "journal": "Journal of Tropical Crop Science",
-          "authors": [
-            "Desalegn Abebe Mekonen",
-            "Hulubanch Tadele Kassa",
-            "Derejaw Demelash Eshete"
-          ],
-          "doi": "10.29244/jtcs.13.03.793-807",
-          "url": "https://www.semanticscholar.org/paper/8129e5cfac3ba618562aab4b9a7bc206ddfd18b3",
-          "citation_count": 0
-        },
-        {
-          "id": "6b101b2f2389259211b51dd2000e1002d19b75bc",
-          "title": "The Development of Scalable Micropropagation Protocols for Alocasia zebrina G.W. Johnson & R.Hogg",
-          "year": 2026,
-          "journal": "Hayati Journal of Biosciences",
-          "authors": [
-            "Ahmad Syahrian Siregar",
-            "K. Budiarto",
-            "S. Mas'udah"
-          ],
-          "doi": "10.4308/hjb.33.6.1575-1581",
-          "url": "https://www.semanticscholar.org/paper/6b101b2f2389259211b51dd2000e1002d19b75bc",
-          "citation_count": 0
-        },
-        {
-          "id": "22f6c02647c9e3ec1031ac2887ec87129f4f8c23",
-          "title": "Micropropagation of Tamarindus indica L. - An underutilised tree: A critical review on methods and challenges",
-          "year": 2026,
-          "journal": "Plant Science Today",
-          "authors": [
-            "R. Monika",
-            "A. K. Adhya",
-            "M. Ranjan"
-          ],
-          "doi": "10.14719/pst.15741",
-          "url": "https://www.semanticscholar.org/paper/22f6c02647c9e3ec1031ac2887ec87129f4f8c23",
-          "citation_count": 0
-        }
-      ],
-      "fields_of_study": [],
-      "publication_types": [],
-      "tldr": "",
-      "metrics_source": "Semantic Scholar",
-      "tags": [
-        "biogeochemistry",
-        "carbon",
-        "nitrogen",
-        "soil",
         "virus",
         "water"
       ],
@@ -40786,7 +40828,7 @@
         "virus",
         "water"
       ],
-      "detail_enriched_at": "2026-11-23T01:47:59.055342+00:00",
+      "detail_enriched_at": "2026-12-24T01:31:17.875958+00:00",
       "edges_enriched_at": "2026-12-23T01:28:48.295537+00:00"
     },
     {
@@ -41142,7 +41184,7 @@
       "url": "https://www.semanticscholar.org/paper/85bf314f0eda34d28a2f9fcab43d9244f3e49938",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/85bf314f0eda34d28a2f9fcab43d9244f3e49938",
       "pdf_url": "https://www.nature.com/articles/s41396-020-00825-6.pdf",
-      "citation_count": 129,
+      "citation_count": 130,
       "influential_citation_count": 6,
       "reference_count": 139,
       "references": [
@@ -41742,7 +41784,7 @@
       "url": "https://www.semanticscholar.org/paper/c5c6cca0bc69aa36452523770171b563bb2fb5e5",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/c5c6cca0bc69aa36452523770171b563bb2fb5e5",
       "pdf_url": "https://doi.org/10.1038/s41396-021-00932-y",
-      "citation_count": 199,
+      "citation_count": 200,
       "influential_citation_count": 22,
       "reference_count": 104,
       "references": [
@@ -42222,116 +42264,6 @@
       "edges_enriched_at": "2026-12-04T10:43:51.038095+00:00"
     },
     {
-      "id": "86dd778bf622faa10b54386015d01e452e7d3f34",
-      "semantic_scholar_id": "86dd778bf622faa10b54386015d01e452e7d3f34",
-      "source": "Semantic Scholar",
-      "pmid": "",
-      "doi": "10.1017/s1431927620023971",
-      "title": "Advances in Soft X-ray Tomography",
-      "authors": [
-        "V. Weinhardt",
-        "Jian-Hua Chen",
-        "A. Ekman",
-        "M. Le Gros",
-        "G. Mcdermott",
-        "C. Larabell"
-      ],
-      "journal": "Microscopy and Microanalysis",
-      "publication_date": "2020-08-01",
-      "abstract": "Soft x-ray tomography (SXT) has emerged as a unique method for three-dimensional (3D) imaging of single cells [1,2]. Soft x-rays from 284 to 543 eV (2.34 to 4.4 nm) generate contrast for cells in their native, wet state without the use of chemical fixation or staining. In this so-called “water window” energy range, absorption of photons by molecular building blocks, in particular carbon and nitrogen, prevails while water is nearly transparent. Over the last decade, several groups around the world including ours designed, built and applied x-ray microscopes for 3D imaging of bacteria, yeast, algae, plankton, protozoa, viruses, and immortalized and primary cells [3,4]. This presentation will focus on describing recent advances in instrumentation, acquisition strategies, and novel application directions of SXT.",
-      "url": "https://www.semanticscholar.org/paper/86dd778bf622faa10b54386015d01e452e7d3f34",
-      "semantic_scholar_url": "https://www.semanticscholar.org/paper/86dd778bf622faa10b54386015d01e452e7d3f34",
-      "pdf_url": "https://doi.org/10.1017/s1431927620023971",
-      "citation_count": 0,
-      "influential_citation_count": 0,
-      "reference_count": 15,
-      "references": [],
-      "similar_papers": [
-        {
-          "id": "ed89e7f47e1735de562aba40c07b9c22a8ad95ac",
-          "title": "Design and Development\nof the Soft X-ray Ptychographic\nNanoscopy Beamline at the Hefei Advanced Light Facility",
-          "year": 2026,
-          "journal": "Photon Science",
-          "authors": [
-            "Yong-Qi Dong",
-            "Ke-Ran Zhu",
-            "Liang Chen"
-          ],
-          "doi": "10.1021/photonsci.6c00047",
-          "url": "https://www.semanticscholar.org/paper/ed89e7f47e1735de562aba40c07b9c22a8ad95ac",
-          "citation_count": 0
-        },
-        {
-          "id": "427caf13b97c281c00758b4a6a00fda1ed400025",
-          "title": "Visualising Physcomitrium patens protoplasts with full-rotation soft X-ray tomography.",
-          "year": 2026,
-          "journal": "Journal of Microscopy",
-          "authors": [
-            "Fariha Mahzabin Annesha",
-            "Sadia S. Tamanna",
-            "Katharina Grasser"
-          ],
-          "doi": "10.1111/jmi.70164",
-          "url": "https://www.semanticscholar.org/paper/427caf13b97c281c00758b4a6a00fda1ed400025",
-          "citation_count": 0
-        },
-        {
-          "id": "6a50c4e0345ca42a181ec7fc233d349b144e1d19",
-          "title": "Development of an adaptive x-ray imaging optical system for high-resolution full-field microscopy",
-          "year": 2026,
-          "journal": "Advances in X-Ray/EUV Sources, Optics, and Components XXI",
-          "authors": [
-            "S. Matsuyama",
-            "T. Inoue",
-            "R. Minamisawa"
-          ],
-          "doi": "10.1117/12.3114220",
-          "url": "https://www.semanticscholar.org/paper/6a50c4e0345ca42a181ec7fc233d349b144e1d19",
-          "citation_count": 0
-        },
-        {
-          "id": "634f9b1987541c3f1b18b565fc52af567ae0d832",
-          "title": "Light-Sheet Microscopy\nbeyond 3D Imaging: Scalable\nand Quantitative Measurement across Biomedical and Analytical Sciences",
-          "year": 2026,
-          "journal": "Chemical &amp; Biomedical\nImaging",
-          "authors": [
-            "Sooyeon Kim",
-            "Takuya Hidaka",
-            "Latiefa Kamarulzaman"
-          ],
-          "doi": "10.1021/cbmi.6c00167",
-          "url": "https://www.semanticscholar.org/paper/634f9b1987541c3f1b18b565fc52af567ae0d832",
-          "citation_count": 0
-        },
-        {
-          "id": "c2965b74d948b9b5d5c1b78cf9cce420e61cd812",
-          "title": "eLife Assessment: An open-source, high resolution, automated fluorescence microscope",
-          "year": 2023,
-          "journal": "",
-          "authors": [
-            "F. Campelo"
-          ],
-          "doi": "10.7554/elife.89826.1.sa2",
-          "url": "https://www.semanticscholar.org/paper/c2965b74d948b9b5d5c1b78cf9cce420e61cd812",
-          "citation_count": 10
-        }
-      ],
-      "fields_of_study": [
-        "Materials Science"
-      ],
-      "publication_types": [],
-      "tldr": "",
-      "metrics_source": "Semantic Scholar",
-      "tags": [
-        "carbon",
-        "nitrogen",
-        "virus",
-        "water"
-      ],
-      "detail_enriched_at": "2026-12-02T16:53:28.882292+00:00",
-      "edges_enriched_at": "2026-12-06T02:25:31.230096+00:00"
-    },
-    {
       "id": "f094760e8c9d05ee4f445f7c1a3e8e7e43c335cb",
       "semantic_scholar_id": "f094760e8c9d05ee4f445f7c1a3e8e7e43c335cb",
       "source": "Semantic Scholar",
@@ -42492,6 +42424,116 @@
       ],
       "detail_enriched_at": "2026-12-02T16:53:28.882292+00:00",
       "edges_enriched_at": "2026-12-05T02:56:44.821014+00:00"
+    },
+    {
+      "id": "86dd778bf622faa10b54386015d01e452e7d3f34",
+      "semantic_scholar_id": "86dd778bf622faa10b54386015d01e452e7d3f34",
+      "source": "Semantic Scholar",
+      "pmid": "",
+      "doi": "10.1017/s1431927620023971",
+      "title": "Advances in Soft X-ray Tomography",
+      "authors": [
+        "V. Weinhardt",
+        "Jian-Hua Chen",
+        "A. Ekman",
+        "M. Le Gros",
+        "G. Mcdermott",
+        "C. Larabell"
+      ],
+      "journal": "Microscopy and Microanalysis",
+      "publication_date": "2020-08-01",
+      "abstract": "Soft x-ray tomography (SXT) has emerged as a unique method for three-dimensional (3D) imaging of single cells [1,2]. Soft x-rays from 284 to 543 eV (2.34 to 4.4 nm) generate contrast for cells in their native, wet state without the use of chemical fixation or staining. In this so-called “water window” energy range, absorption of photons by molecular building blocks, in particular carbon and nitrogen, prevails while water is nearly transparent. Over the last decade, several groups around the world including ours designed, built and applied x-ray microscopes for 3D imaging of bacteria, yeast, algae, plankton, protozoa, viruses, and immortalized and primary cells [3,4]. This presentation will focus on describing recent advances in instrumentation, acquisition strategies, and novel application directions of SXT.",
+      "url": "https://www.semanticscholar.org/paper/86dd778bf622faa10b54386015d01e452e7d3f34",
+      "semantic_scholar_url": "https://www.semanticscholar.org/paper/86dd778bf622faa10b54386015d01e452e7d3f34",
+      "pdf_url": "https://doi.org/10.1017/s1431927620023971",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "reference_count": 15,
+      "references": [],
+      "similar_papers": [
+        {
+          "id": "ed89e7f47e1735de562aba40c07b9c22a8ad95ac",
+          "title": "Design and Development\nof the Soft X-ray Ptychographic\nNanoscopy Beamline at the Hefei Advanced Light Facility",
+          "year": 2026,
+          "journal": "Photon Science",
+          "authors": [
+            "Yong-Qi Dong",
+            "Ke-Ran Zhu",
+            "Liang Chen"
+          ],
+          "doi": "10.1021/photonsci.6c00047",
+          "url": "https://www.semanticscholar.org/paper/ed89e7f47e1735de562aba40c07b9c22a8ad95ac",
+          "citation_count": 0
+        },
+        {
+          "id": "427caf13b97c281c00758b4a6a00fda1ed400025",
+          "title": "Visualising Physcomitrium patens protoplasts with full-rotation soft X-ray tomography.",
+          "year": 2026,
+          "journal": "Journal of Microscopy",
+          "authors": [
+            "Fariha Mahzabin Annesha",
+            "Sadia S. Tamanna",
+            "Katharina Grasser"
+          ],
+          "doi": "10.1111/jmi.70164",
+          "url": "https://www.semanticscholar.org/paper/427caf13b97c281c00758b4a6a00fda1ed400025",
+          "citation_count": 0
+        },
+        {
+          "id": "6a50c4e0345ca42a181ec7fc233d349b144e1d19",
+          "title": "Development of an adaptive x-ray imaging optical system for high-resolution full-field microscopy",
+          "year": 2026,
+          "journal": "Advances in X-Ray/EUV Sources, Optics, and Components XXI",
+          "authors": [
+            "S. Matsuyama",
+            "T. Inoue",
+            "R. Minamisawa"
+          ],
+          "doi": "10.1117/12.3114220",
+          "url": "https://www.semanticscholar.org/paper/6a50c4e0345ca42a181ec7fc233d349b144e1d19",
+          "citation_count": 0
+        },
+        {
+          "id": "634f9b1987541c3f1b18b565fc52af567ae0d832",
+          "title": "Light-Sheet Microscopy\nbeyond 3D Imaging: Scalable\nand Quantitative Measurement across Biomedical and Analytical Sciences",
+          "year": 2026,
+          "journal": "Chemical &amp; Biomedical\nImaging",
+          "authors": [
+            "Sooyeon Kim",
+            "Takuya Hidaka",
+            "Latiefa Kamarulzaman"
+          ],
+          "doi": "10.1021/cbmi.6c00167",
+          "url": "https://www.semanticscholar.org/paper/634f9b1987541c3f1b18b565fc52af567ae0d832",
+          "citation_count": 0
+        },
+        {
+          "id": "c2965b74d948b9b5d5c1b78cf9cce420e61cd812",
+          "title": "eLife Assessment: An open-source, high resolution, automated fluorescence microscope",
+          "year": 2023,
+          "journal": "",
+          "authors": [
+            "F. Campelo"
+          ],
+          "doi": "10.7554/elife.89826.1.sa2",
+          "url": "https://www.semanticscholar.org/paper/c2965b74d948b9b5d5c1b78cf9cce420e61cd812",
+          "citation_count": 10
+        }
+      ],
+      "fields_of_study": [
+        "Materials Science"
+      ],
+      "publication_types": [],
+      "tldr": "",
+      "metrics_source": "Semantic Scholar",
+      "tags": [
+        "carbon",
+        "nitrogen",
+        "virus",
+        "water"
+      ],
+      "detail_enriched_at": "2026-12-02T16:53:28.882292+00:00",
+      "edges_enriched_at": "2026-12-06T02:25:31.230096+00:00"
     },
     {
       "id": "d083e898c73f01cd46b87ec582b70f1cf8a4540c",
@@ -43850,6 +43892,115 @@
       "edges_enriched_at": "2026-12-06T02:25:31.230096+00:00"
     },
     {
+      "id": "1029d7078471e24e31cf8b629de584051a8f96b8",
+      "semantic_scholar_id": "1029d7078471e24e31cf8b629de584051a8f96b8",
+      "source": "Semantic Scholar",
+      "pmid": "",
+      "doi": "10.46427/gold2020.1931",
+      "title": "Virus-Host Dynamics in a Suboxic, High-Temperature Vent in Yellowstone Lake",
+      "authors": [
+        "O. Nigro",
+        "L. McKay",
+        "K. Luttrell",
+        "W. Inskeep"
+      ],
+      "journal": "Goldschmidt Abstracts",
+      "publication_date": "2020-01-01",
+      "abstract": "Viruses exist at the fringes of the spectrum of life, characteristically unable to independently reproduce, or metabolize. However, numerous studies have shown that viruses play significant roles in microbial evolution, ecology and biogeochemical cycling. Our understanding of virus-host dynamics in early Earth analog environments is limited, and advancing our knowledge is critical to understanding early evolved metabolisms such as sulfur and methane-based processes. In this study, we focus on the steam-dominated hydrothermal vents in the bottom of Yellowstone Lake (YLAKE). Vents eject fluids of up to 150°C and are characterized by some of the highest concentrations of methane and sulfide yet measured in Yellowstone National Park. Microbial communities that colonize sediments and streamers at YLAKE vents exist across steep gradients in temperature, hydrogen sulfide, and oxygen. Microbial streamer communities were collected for metagenomic analyses from high-temperature (~120-140°C) vents in the 120-meter ‘deep hole’ east of Stevenson Island. Streamer DNA was sequenced by the Census of Deep Life. Microbial communities in the streamers are low diversity and dominated by Sulfurihydrogenibium populations, with genomic sequence coverage values 10- to 100-fold higher than other populations. Viral scaffolds were mined, and microbial hosts were identified using an in-house tetranucleotide frequency analysis pipeline and CRISPR spacer analysis. This revealed a total of 192 viral scaffolds that infect the dominant microbial populations in streamer communities. Forty-two of the viral scaffolds were linked to Sulfurihydrogenibium spp., which have highly variable genomes that may be indicative of",
+      "url": "https://www.semanticscholar.org/paper/1029d7078471e24e31cf8b629de584051a8f96b8",
+      "semantic_scholar_url": "https://www.semanticscholar.org/paper/1029d7078471e24e31cf8b629de584051a8f96b8",
+      "pdf_url": "https://doi.org/10.46427/gold2020.1931",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "reference_count": 0,
+      "references": [],
+      "similar_papers": [
+        {
+          "id": "e836f5242dd256748d8155224ea70574634935fd",
+          "title": "Unexplored Viral Diversity and Ecological Potentials in Baiyangdian Lake Sediments Under Anthropogenic Stress",
+          "year": 2026,
+          "journal": "Viruses",
+          "authors": [
+            "Xiao-Yue Guo",
+            "Jin-Kai Sui",
+            "Xiao-Yuan Cheng"
+          ],
+          "doi": "10.3390/v18121318",
+          "url": "https://www.semanticscholar.org/paper/e836f5242dd256748d8155224ea70574634935fd",
+          "citation_count": 0
+        },
+        {
+          "id": "753f2aae69a276be93e728983eef7a7741afe26b",
+          "title": "Cave ecosystems as drivers of viral diversity, endemism, and ecological function at a global scale",
+          "year": 2026,
+          "journal": "bioRxiv",
+          "authors": [
+            "B. Barosa",
+            "A. Firrincieli",
+            "L. Gabrielli"
+          ],
+          "doi": "10.64898/2026.11.13.766150",
+          "url": "https://www.semanticscholar.org/paper/753f2aae69a276be93e728983eef7a7741afe26b",
+          "citation_count": 0
+        },
+        {
+          "id": "4951293041b028ff7d17143a96518baf83129e30",
+          "title": "Metagenome-based analysis of metal resistance potential in microbial communities from Southern Mid-Atlantic Ridge surface sediments.",
+          "year": 2026,
+          "journal": "Marine Genomics",
+          "authors": [
+            "Cong-Hui Huang",
+            "Ai-Fang Deng",
+            "Wei-Feng Liu"
+          ],
+          "doi": "10.1016/j.margen.2026.101283",
+          "url": "https://www.semanticscholar.org/paper/4951293041b028ff7d17143a96518baf83129e30",
+          "citation_count": 0
+        },
+        {
+          "id": "65f65ca0005d20bd9d57ba3442d6ef3f1f739e6c",
+          "title": "Deep microbial biosphere.",
+          "year": 2026,
+          "journal": "Current Biology",
+          "authors": [
+            "Rachel C. Beaver",
+            "J. Neufeld"
+          ],
+          "doi": "10.1016/j.cub.2026.03.074",
+          "url": "https://www.semanticscholar.org/paper/65f65ca0005d20bd9d57ba3442d6ef3f1f739e6c",
+          "citation_count": 0
+        },
+        {
+          "id": "3542b5cee2d8b918d274092a3f10ed8a4450e14f",
+          "title": "Genomic Insights into Estuarine Dimethylsulfide Production via the Hydrogen Sulfide and Methanethiol\n S\n -Methylation",
+          "year": 2026,
+          "journal": "ISME Communications",
+          "authors": [
+            "Da-Yu Zou",
+            "Yan-Ling Qi",
+            "Li Liu"
+          ],
+          "doi": "10.1093/ismeco/ycag343",
+          "url": "https://www.semanticscholar.org/paper/3542b5cee2d8b918d274092a3f10ed8a4450e14f",
+          "citation_count": 0
+        }
+      ],
+      "fields_of_study": [],
+      "publication_types": [],
+      "tldr": "This study focuses on the steam-dominated hydrothermal vents in the bottom of Yellowstone Lake, which are characterized by some of the highest concentrations of methane and sulfide yet measured in Yellowstone National Park.",
+      "metrics_source": "Semantic Scholar",
+      "tags": [
+        "biogeochemistry",
+        "carbon",
+        "sediment",
+        "sulfur",
+        "virus",
+        "water"
+      ],
+      "detail_enriched_at": "2026-12-02T16:53:28.882292+00:00",
+      "edges_enriched_at": "2026-12-04T10:43:51.038095+00:00"
+    },
+    {
       "id": "e0b2f12c47f900ac3174e79d7881a7f84defe9a0",
       "semantic_scholar_id": "e0b2f12c47f900ac3174e79d7881a7f84defe9a0",
       "source": "Semantic Scholar",
@@ -43960,115 +44111,6 @@
       ],
       "detail_enriched_at": "2026-12-02T16:53:28.882292+00:00",
       "edges_enriched_at": "2026-12-05T02:56:44.821014+00:00"
-    },
-    {
-      "id": "1029d7078471e24e31cf8b629de584051a8f96b8",
-      "semantic_scholar_id": "1029d7078471e24e31cf8b629de584051a8f96b8",
-      "source": "Semantic Scholar",
-      "pmid": "",
-      "doi": "10.46427/gold2020.1931",
-      "title": "Virus-Host Dynamics in a Suboxic, High-Temperature Vent in Yellowstone Lake",
-      "authors": [
-        "O. Nigro",
-        "L. McKay",
-        "K. Luttrell",
-        "W. Inskeep"
-      ],
-      "journal": "Goldschmidt Abstracts",
-      "publication_date": "2020-01-01",
-      "abstract": "Viruses exist at the fringes of the spectrum of life, characteristically unable to independently reproduce, or metabolize. However, numerous studies have shown that viruses play significant roles in microbial evolution, ecology and biogeochemical cycling. Our understanding of virus-host dynamics in early Earth analog environments is limited, and advancing our knowledge is critical to understanding early evolved metabolisms such as sulfur and methane-based processes. In this study, we focus on the steam-dominated hydrothermal vents in the bottom of Yellowstone Lake (YLAKE). Vents eject fluids of up to 150°C and are characterized by some of the highest concentrations of methane and sulfide yet measured in Yellowstone National Park. Microbial communities that colonize sediments and streamers at YLAKE vents exist across steep gradients in temperature, hydrogen sulfide, and oxygen. Microbial streamer communities were collected for metagenomic analyses from high-temperature (~120-140°C) vents in the 120-meter ‘deep hole’ east of Stevenson Island. Streamer DNA was sequenced by the Census of Deep Life. Microbial communities in the streamers are low diversity and dominated by Sulfurihydrogenibium populations, with genomic sequence coverage values 10- to 100-fold higher than other populations. Viral scaffolds were mined, and microbial hosts were identified using an in-house tetranucleotide frequency analysis pipeline and CRISPR spacer analysis. This revealed a total of 192 viral scaffolds that infect the dominant microbial populations in streamer communities. Forty-two of the viral scaffolds were linked to Sulfurihydrogenibium spp., which have highly variable genomes that may be indicative of",
-      "url": "https://www.semanticscholar.org/paper/1029d7078471e24e31cf8b629de584051a8f96b8",
-      "semantic_scholar_url": "https://www.semanticscholar.org/paper/1029d7078471e24e31cf8b629de584051a8f96b8",
-      "pdf_url": "https://doi.org/10.46427/gold2020.1931",
-      "citation_count": 0,
-      "influential_citation_count": 0,
-      "reference_count": 0,
-      "references": [],
-      "similar_papers": [
-        {
-          "id": "e836f5242dd256748d8155224ea70574634935fd",
-          "title": "Unexplored Viral Diversity and Ecological Potentials in Baiyangdian Lake Sediments Under Anthropogenic Stress",
-          "year": 2026,
-          "journal": "Viruses",
-          "authors": [
-            "Xiao-Yue Guo",
-            "Jin-Kai Sui",
-            "Xiao-Yuan Cheng"
-          ],
-          "doi": "10.3390/v18121318",
-          "url": "https://www.semanticscholar.org/paper/e836f5242dd256748d8155224ea70574634935fd",
-          "citation_count": 0
-        },
-        {
-          "id": "753f2aae69a276be93e728983eef7a7741afe26b",
-          "title": "Cave ecosystems as drivers of viral diversity, endemism, and ecological function at a global scale",
-          "year": 2026,
-          "journal": "bioRxiv",
-          "authors": [
-            "B. Barosa",
-            "A. Firrincieli",
-            "L. Gabrielli"
-          ],
-          "doi": "10.64898/2026.11.13.766150",
-          "url": "https://www.semanticscholar.org/paper/753f2aae69a276be93e728983eef7a7741afe26b",
-          "citation_count": 0
-        },
-        {
-          "id": "4951293041b028ff7d17143a96518baf83129e30",
-          "title": "Metagenome-based analysis of metal resistance potential in microbial communities from Southern Mid-Atlantic Ridge surface sediments.",
-          "year": 2026,
-          "journal": "Marine Genomics",
-          "authors": [
-            "Cong-Hui Huang",
-            "Ai-Fang Deng",
-            "Wei-Feng Liu"
-          ],
-          "doi": "10.1016/j.margen.2026.101283",
-          "url": "https://www.semanticscholar.org/paper/4951293041b028ff7d17143a96518baf83129e30",
-          "citation_count": 0
-        },
-        {
-          "id": "65f65ca0005d20bd9d57ba3442d6ef3f1f739e6c",
-          "title": "Deep microbial biosphere.",
-          "year": 2026,
-          "journal": "Current Biology",
-          "authors": [
-            "Rachel C. Beaver",
-            "J. Neufeld"
-          ],
-          "doi": "10.1016/j.cub.2026.03.074",
-          "url": "https://www.semanticscholar.org/paper/65f65ca0005d20bd9d57ba3442d6ef3f1f739e6c",
-          "citation_count": 0
-        },
-        {
-          "id": "3542b5cee2d8b918d274092a3f10ed8a4450e14f",
-          "title": "Genomic Insights into Estuarine Dimethylsulfide Production via the Hydrogen Sulfide and Methanethiol\n S\n -Methylation",
-          "year": 2026,
-          "journal": "ISME Communications",
-          "authors": [
-            "Da-Yu Zou",
-            "Yan-Ling Qi",
-            "Li Liu"
-          ],
-          "doi": "10.1093/ismeco/ycag343",
-          "url": "https://www.semanticscholar.org/paper/3542b5cee2d8b918d274092a3f10ed8a4450e14f",
-          "citation_count": 0
-        }
-      ],
-      "fields_of_study": [],
-      "publication_types": [],
-      "tldr": "This study focuses on the steam-dominated hydrothermal vents in the bottom of Yellowstone Lake, which are characterized by some of the highest concentrations of methane and sulfide yet measured in Yellowstone National Park.",
-      "metrics_source": "Semantic Scholar",
-      "tags": [
-        "biogeochemistry",
-        "carbon",
-        "sediment",
-        "sulfur",
-        "virus",
-        "water"
-      ],
-      "detail_enriched_at": "2026-12-02T16:53:28.882292+00:00",
-      "edges_enriched_at": "2026-12-04T10:43:51.038095+00:00"
     },
     {
       "id": "4404bfe941f5f32748ff3489057936ac8c709d07",
@@ -45950,7 +45992,7 @@
       "url": "https://www.semanticscholar.org/paper/7d6540022527d2bdc60d4c521fbe41f3e58b8dc0",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/7d6540022527d2bdc60d4c521fbe41f3e58b8dc0",
       "pdf_url": "https://www.nature.com/articles/s41564-018-0190-y.pdf",
-      "citation_count": 578,
+      "citation_count": 579,
       "influential_citation_count": 30,
       "reference_count": 70,
       "references": [
