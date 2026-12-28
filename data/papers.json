@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T00:54:54.660141+00:00",
+  "updated_at": "2026-12-28T01:18:21.271437+00:00",
   "sources": [
     "Semantic Scholar"
   ],
@@ -128,7 +128,7 @@
       "abstract": "\n Cloud water harbors diverse microbial communities despite its extreme oligotrophic conditions. However, the ecological and evolutionary dynamics of viruses and their interactions with microbial hosts in these transient atmospheric habitats remain poorly understood. In this study, cloud water was sampled over a period of two weeks at Monte Verde, Cape Verde Islands (744 m a.s.l.). We performed metagenomic analyses of iron-flocculated cloud water alongside genome characterization of 24 bacterial isolates and 62 high-quality metagenome-assembled genomes (MAGs), including 14 novel species lineages. In silico replication rates (iRep) were consistent with active bacterial replication at the time of sampling. We identified 458 viral operational taxonomic units and 237 virus-host linkages, revealing virus-host predictions across diverse bacterial taxa, including the previously uncharacterized Deinococcus nubigenus MPC36. Viral populations exhibited microdiversity and shifts in strain composition between temporally proximate cloud events, consistent with short-term changes in viral population composition. Furthermore, viruses encoded auxiliary genes for host adaptation to environmental stressors, including cold-shock response, UV radiation resistance, and osmotic stress. This viral-mediated adaptation was experimentally validated in the novel cloud isolate Curtobacterium nubigenum MPC39, which revealed pronounced UV-B resistance and harbored an inducible prophage, Curtobacterium phage vB_CnuS_Cirrus1, representing a new viral family Nebulaviridae. Together, these findings indicate that clouds are not merely passive carriers of microorganisms but dynamic atmospheric ecosystems where virus-host interactions may influence microbial community composition, with potential implications for microbial turnover, atmospheric dispersal, and cloud water biogeochemistry.",
       "url": "https://www.semanticscholar.org/paper/da0bf8fed6837b898c25e07136bfac34aad957c0",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/da0bf8fed6837b898c25e07136bfac34aad957c0",
-      "pdf_url": "https://doi.org/10.1093/ismeco/ycag385",
+      "pdf_url": "https://academic.oup.com/ismecommun/advance-article-pdf/doi/10.1093/ismeco/ycag385/75454796/ycag385.pdf",
       "citation_count": 0,
       "influential_citation_count": 0,
       "reference_count": 0,
@@ -2210,7 +2210,7 @@
         "virus",
         "water"
       ],
-      "detail_enriched_at": "2026-11-27T03:42:50.101467+00:00",
+      "detail_enriched_at": "2026-12-28T01:18:07.525236+00:00",
       "edges_enriched_at": "2026-11-28T03:22:25.762604+00:00"
     },
     {
@@ -2646,121 +2646,6 @@
       "edges_enriched_at": "2026-12-08T07:11:41.081848+00:00"
     },
     {
-      "id": "e33e2cc464d758f81cc25af70879e1a893492626",
-      "semantic_scholar_id": "e33e2cc464d758f81cc25af70879e1a893492626",
-      "source": "Semantic Scholar",
-      "pmid": "42702111",
-      "doi": "10.1016/j.watres.2026.126856",
-      "title": "Magnetite facilitates phage-bacteria interactions and phage-associated metabolic coordination for medium-chain fatty acid biosynthesis under ammonia stress.",
-      "authors": [
-        "Meng Zhang",
-        "Zi-Yi Wang",
-        "Jun-Tao Xia",
-        "Yu-Ming Zhen",
-        "Feng Jiang",
-        "Liang Zhang"
-      ],
-      "journal": "Water Research",
-      "publication_date": "2026-09-01",
-      "abstract": "Medium-chain fatty acid (MCFA) production from waste activated sludge (WAS) is considered to rely on the syntrophic interactions among distinct functional microorganisms. Whether phages represent an overlooked ecological component involved in MCFA biosynthesis remains unclear. MCFA production is often inhibited by high total ammonia nitrogen (TAN). Conductive materials have been proposed as effective strategies to enhance or recover MCFA production under TAN stress. Therefore, the inhibition-recovery system could provide a useful framework for investigating whether viral ecological responses are associated with MCFA-related metabolic processes. In this study, magnetite (Fe3O4) was selected as the recovery strategy of MCFA production under TAN stress. Results showed that a total of 3915 vOTUs and 118 metagenome-assembled genomes were recovered from the anaerobic bioreactors subjected to three conditions: Control (without TAN stress), TAN stress, and TAN stress with Fe3O4 presence. Under high TAN environment (∼5 g/L), MCFA production reduced by 49% (1.3 g COD/L) in comparison to that without high TAN stress. The ecological coupling between temperate phages and MCFA-related bacterial hosts was weakened, accompanied by substantial decreases in the abundance and transcriptional abundance of phage-associated auxiliary metabolic genes (AMGs) related to MCFA synthesis (e.g., fatty acid biosynthesis, acyl-chain metabolism). In the presence of Fe3O4 (i.e., 10 g/L), MCFA production was four and two times higher than those with and without high TAN stress. In addition to enhanced phage-bacteria ecological coupling and increased the abundance and transcription of AMGs related to MCFA formation, Fe3O4 increased the abundance and expressions of electron-transfer-related AMGs (e.g., cbb3-type cytochrome c oxidase, type IV pilus assembly genes) and QS-related LuxR-family and HTH-type regulators, indicating that such indirect pathway could be largely overlooked during MCFA synthesis. This is also the first-time reporting that phages could represent an ecological layer responsive to iron oxide. Analyses of publicly available metagenomes collected from MCFA-oriented anaerobic systems further confirmed that phages could be broadly associated with the metabolic processes involved in MCFA biosynthesis. Taken together, this study reveals that phages could serve as an overlooked ecological layer associated with MCFA metabolism and provide a viral-ecology perspective for understanding TAN inhibition and iron oxide-mediated recovery during WAS-to-MCFA bioconversion.",
-      "url": "https://www.semanticscholar.org/paper/e33e2cc464d758f81cc25af70879e1a893492626",
-      "semantic_scholar_url": "https://www.semanticscholar.org/paper/e33e2cc464d758f81cc25af70879e1a893492626",
-      "pdf_url": "",
-      "citation_count": 0,
-      "influential_citation_count": 0,
-      "reference_count": 53,
-      "references": [],
-      "similar_papers": [
-        {
-          "id": "ade1717ccb7987ef90a307e0956977680ec007af",
-          "title": "Enhancing Chain\nElongation via Bacteria-Yeast Cooperation\nUsing an Endogenous Electron Donor for Medium-Chain Fatty Acids Production",
-          "year": 2026,
-          "journal": "ACS ES&amp;T Engineering",
-          "authors": [
-            "Y. Zhang",
-            "Jun Yu Li",
-            "Xian-Bao Xu"
-          ],
-          "doi": "10.1021/acsestengg.6c00727",
-          "url": "https://www.semanticscholar.org/paper/ade1717ccb7987ef90a307e0956977680ec007af",
-          "citation_count": 0
-        },
-        {
-          "id": "64980f8acc6fdb3f4a876fbfa03b67d9a47ec7a2",
-          "title": "Coordinating substrate accessibility with indigenous microorganisms functionality to enhance medium-chain fatty acid production from waste activated sludge.",
-          "year": 2026,
-          "journal": "Environmental Research",
-          "authors": [
-            "L. Tan",
-            "Jun Mei",
-            "Xin Song"
-          ],
-          "doi": "10.1016/j.envres.2026.126132",
-          "url": "https://www.semanticscholar.org/paper/64980f8acc6fdb3f4a876fbfa03b67d9a47ec7a2",
-          "citation_count": 0
-        },
-        {
-          "id": "ac5df3f367640fedb109f784cb8e5200d718b279",
-          "title": "New insights into anaerobic electrochemical digestion under long-chain fatty acids (LCFA) stress: viral functions and virus-host interactions.",
-          "year": 2026,
-          "journal": "Water Research",
-          "authors": [
-            "Mou Zhang",
-            "Zi-Wei Zhao",
-            "Qiong-Ying Xu"
-          ],
-          "doi": "10.1016/j.watres.2026.127439",
-          "url": "https://www.semanticscholar.org/paper/ac5df3f367640fedb109f784cb8e5200d718b279",
-          "citation_count": 0
-        },
-        {
-          "id": "e183588b172e2112940c43e4d69c6425fe79266b",
-          "title": "Microbial Community Structure and Functional Potential in Fixed-Bed Biofilm Reactors for Sustainable Medium-Chain Fatty Acids Production from Organic Waste",
-          "year": 2026,
-          "journal": "Biomass",
-          "authors": [
-            "S. Crognale",
-            "Alessio Massimi",
-            "F. Di Pippo"
-          ],
-          "doi": "10.3390/biomass6060117",
-          "url": "https://www.semanticscholar.org/paper/e183588b172e2112940c43e4d69c6425fe79266b",
-          "citation_count": 0
-        },
-        {
-          "id": "a0fbdf17c4847a2f4c722c15f752931fd5554e54",
-          "title": "Polyaniline-modified red mud promotes chain elongation during anaerobic fermentation of waste activated sludge through a hydrated electroactive interface.",
-          "year": 2026,
-          "journal": "Bioresource Technology",
-          "authors": [
-            "Qiu-Peng Cai",
-            "Jun-Guo He",
-            "Wei Qiu"
-          ],
-          "doi": "10.1016/j.biortech.2026.136157",
-          "url": "https://www.semanticscholar.org/paper/a0fbdf17c4847a2f4c722c15f752931fd5554e54",
-          "citation_count": 0
-        }
-      ],
-      "fields_of_study": [
-        "Medicine"
-      ],
-      "publication_types": [
-        "JournalArticle"
-      ],
-      "tldr": "",
-      "metrics_source": "Semantic Scholar",
-      "tags": [
-        "amg",
-        "biogeochemistry",
-        "nitrogen",
-        "virus",
-        "water"
-      ],
-      "detail_enriched_at": "2026-12-09T05:53:30.755485+00:00",
-      "edges_enriched_at": "2026-12-09T05:53:51.997777+00:00"
-    },
-    {
       "id": "d758faf31f7d10adb643425ff644fa1f88cb448d",
       "semantic_scholar_id": "d758faf31f7d10adb643425ff644fa1f88cb448d",
       "source": "Semantic Scholar",
@@ -2922,6 +2807,121 @@
       ],
       "detail_enriched_at": "2026-12-26T01:16:58.010914+00:00",
       "edges_enriched_at": "2026-12-26T01:17:18.898977+00:00"
+    },
+    {
+      "id": "e33e2cc464d758f81cc25af70879e1a893492626",
+      "semantic_scholar_id": "e33e2cc464d758f81cc25af70879e1a893492626",
+      "source": "Semantic Scholar",
+      "pmid": "42702111",
+      "doi": "10.1016/j.watres.2026.126856",
+      "title": "Magnetite facilitates phage-bacteria interactions and phage-associated metabolic coordination for medium-chain fatty acid biosynthesis under ammonia stress.",
+      "authors": [
+        "Meng Zhang",
+        "Zi-Yi Wang",
+        "Jun-Tao Xia",
+        "Yu-Ming Zhen",
+        "Feng Jiang",
+        "Liang Zhang"
+      ],
+      "journal": "Water Research",
+      "publication_date": "2026-09-01",
+      "abstract": "Medium-chain fatty acid (MCFA) production from waste activated sludge (WAS) is considered to rely on the syntrophic interactions among distinct functional microorganisms. Whether phages represent an overlooked ecological component involved in MCFA biosynthesis remains unclear. MCFA production is often inhibited by high total ammonia nitrogen (TAN). Conductive materials have been proposed as effective strategies to enhance or recover MCFA production under TAN stress. Therefore, the inhibition-recovery system could provide a useful framework for investigating whether viral ecological responses are associated with MCFA-related metabolic processes. In this study, magnetite (Fe3O4) was selected as the recovery strategy of MCFA production under TAN stress. Results showed that a total of 3915 vOTUs and 118 metagenome-assembled genomes were recovered from the anaerobic bioreactors subjected to three conditions: Control (without TAN stress), TAN stress, and TAN stress with Fe3O4 presence. Under high TAN environment (∼5 g/L), MCFA production reduced by 49% (1.3 g COD/L) in comparison to that without high TAN stress. The ecological coupling between temperate phages and MCFA-related bacterial hosts was weakened, accompanied by substantial decreases in the abundance and transcriptional abundance of phage-associated auxiliary metabolic genes (AMGs) related to MCFA synthesis (e.g., fatty acid biosynthesis, acyl-chain metabolism). In the presence of Fe3O4 (i.e., 10 g/L), MCFA production was four and two times higher than those with and without high TAN stress. In addition to enhanced phage-bacteria ecological coupling and increased the abundance and transcription of AMGs related to MCFA formation, Fe3O4 increased the abundance and expressions of electron-transfer-related AMGs (e.g., cbb3-type cytochrome c oxidase, type IV pilus assembly genes) and QS-related LuxR-family and HTH-type regulators, indicating that such indirect pathway could be largely overlooked during MCFA synthesis. This is also the first-time reporting that phages could represent an ecological layer responsive to iron oxide. Analyses of publicly available metagenomes collected from MCFA-oriented anaerobic systems further confirmed that phages could be broadly associated with the metabolic processes involved in MCFA biosynthesis. Taken together, this study reveals that phages could serve as an overlooked ecological layer associated with MCFA metabolism and provide a viral-ecology perspective for understanding TAN inhibition and iron oxide-mediated recovery during WAS-to-MCFA bioconversion.",
+      "url": "https://www.semanticscholar.org/paper/e33e2cc464d758f81cc25af70879e1a893492626",
+      "semantic_scholar_url": "https://www.semanticscholar.org/paper/e33e2cc464d758f81cc25af70879e1a893492626",
+      "pdf_url": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "reference_count": 53,
+      "references": [],
+      "similar_papers": [
+        {
+          "id": "ade1717ccb7987ef90a307e0956977680ec007af",
+          "title": "Enhancing Chain\nElongation via Bacteria-Yeast Cooperation\nUsing an Endogenous Electron Donor for Medium-Chain Fatty Acids Production",
+          "year": 2026,
+          "journal": "ACS ES&amp;T Engineering",
+          "authors": [
+            "Y. Zhang",
+            "Jun Yu Li",
+            "Xian-Bao Xu"
+          ],
+          "doi": "10.1021/acsestengg.6c00727",
+          "url": "https://www.semanticscholar.org/paper/ade1717ccb7987ef90a307e0956977680ec007af",
+          "citation_count": 0
+        },
+        {
+          "id": "64980f8acc6fdb3f4a876fbfa03b67d9a47ec7a2",
+          "title": "Coordinating substrate accessibility with indigenous microorganisms functionality to enhance medium-chain fatty acid production from waste activated sludge.",
+          "year": 2026,
+          "journal": "Environmental Research",
+          "authors": [
+            "L. Tan",
+            "Jun Mei",
+            "Xin Song"
+          ],
+          "doi": "10.1016/j.envres.2026.126132",
+          "url": "https://www.semanticscholar.org/paper/64980f8acc6fdb3f4a876fbfa03b67d9a47ec7a2",
+          "citation_count": 0
+        },
+        {
+          "id": "ac5df3f367640fedb109f784cb8e5200d718b279",
+          "title": "New insights into anaerobic electrochemical digestion under long-chain fatty acids (LCFA) stress: viral functions and virus-host interactions.",
+          "year": 2026,
+          "journal": "Water Research",
+          "authors": [
+            "Mou Zhang",
+            "Zi-Wei Zhao",
+            "Qiong-Ying Xu"
+          ],
+          "doi": "10.1016/j.watres.2026.127439",
+          "url": "https://www.semanticscholar.org/paper/ac5df3f367640fedb109f784cb8e5200d718b279",
+          "citation_count": 0
+        },
+        {
+          "id": "e183588b172e2112940c43e4d69c6425fe79266b",
+          "title": "Microbial Community Structure and Functional Potential in Fixed-Bed Biofilm Reactors for Sustainable Medium-Chain Fatty Acids Production from Organic Waste",
+          "year": 2026,
+          "journal": "Biomass",
+          "authors": [
+            "S. Crognale",
+            "Alessio Massimi",
+            "F. Di Pippo"
+          ],
+          "doi": "10.3390/biomass6060117",
+          "url": "https://www.semanticscholar.org/paper/e183588b172e2112940c43e4d69c6425fe79266b",
+          "citation_count": 0
+        },
+        {
+          "id": "a0fbdf17c4847a2f4c722c15f752931fd5554e54",
+          "title": "Polyaniline-modified red mud promotes chain elongation during anaerobic fermentation of waste activated sludge through a hydrated electroactive interface.",
+          "year": 2026,
+          "journal": "Bioresource Technology",
+          "authors": [
+            "Qiu-Peng Cai",
+            "Jun-Guo He",
+            "Wei Qiu"
+          ],
+          "doi": "10.1016/j.biortech.2026.136157",
+          "url": "https://www.semanticscholar.org/paper/a0fbdf17c4847a2f4c722c15f752931fd5554e54",
+          "citation_count": 0
+        }
+      ],
+      "fields_of_study": [
+        "Medicine"
+      ],
+      "publication_types": [
+        "JournalArticle"
+      ],
+      "tldr": "",
+      "metrics_source": "Semantic Scholar",
+      "tags": [
+        "amg",
+        "biogeochemistry",
+        "nitrogen",
+        "virus",
+        "water"
+      ],
+      "detail_enriched_at": "2026-12-09T05:53:30.755485+00:00",
+      "edges_enriched_at": "2026-12-09T05:53:51.997777+00:00"
     },
     {
       "id": "b912c05577018754bd3f6456a40eca4891784a1f",
@@ -4322,7 +4322,7 @@
         "virus",
         "water"
       ],
-      "detail_enriched_at": "2026-11-27T03:42:50.101467+00:00",
+      "detail_enriched_at": "2026-12-28T01:18:07.525236+00:00",
       "edges_enriched_at": "2026-12-27T00:54:19.205874+00:00"
     },
     {
@@ -5016,7 +5016,7 @@
         "sediment",
         "virus"
       ],
-      "detail_enriched_at": "2026-11-27T03:42:50.101467+00:00",
+      "detail_enriched_at": "2026-12-28T01:18:07.525236+00:00",
       "edges_enriched_at": "2026-12-27T00:54:19.205874+00:00"
     },
     {
@@ -5628,7 +5628,7 @@
         "virus",
         "water"
       ],
-      "detail_enriched_at": "2026-11-27T03:42:50.101467+00:00",
+      "detail_enriched_at": "2026-12-28T01:18:07.525236+00:00",
       "edges_enriched_at": "2026-12-27T00:54:19.205874+00:00"
     },
     {
@@ -5657,7 +5657,7 @@
       "abstract": "Background Cloud water harbors diverse microbial communities despite its extreme oligotrophic conditions. However, the ecological and evolutionary dynamics of viruses in these transient atmospheric habitats remain poorly understood. Clouds have traditionally been regarded primarily as passive carriers of microorganisms rather than as active ecological environments supporting microbial interactions. In this study, cloud water was sampled at Mount Verde, Cape Verde Islands (744 m a.s.l.). We performed metagenomic analyses of iron-flocculated cloud water alongside genome analyses of a bacterial isolate and metagenome-assembled genomes using established bioinformatic approaches. Viral diversity, virus-host interactions, metabolic functions, genetic adaptations, and viral population dynamics across cloud events were investigated. In addition, UV-B resistance experiments were conducted for a novel cloud-water isolate. Results We isolated 24 cloud water bacteria, including four novel species lineages, and recovered 62 high-quality metagenome-assembled genomes, including 10 novel species lineages. We identified 458 viral operational taxonomic units and 237 virus-host linkages across diverse prokaryotic hosts, revealing active viral predation across diverse bacterial taxa. In addition, CRISPR spacer matches from isolates of novel bacterial lineages such as Deinococcus nubigenus MPC36 were found. Viruses carried genes involved in host adaptation to environmental stressors, including cold-shock response, UV radiation resistance, and osmotic stress. In addition, viral populations exhibited SNP-level microdiversity and shifts in single-nucleotide variant composition across temporally proximate cloud events, indicating rapid population turnover. Experimental characterization of the cloud isolate Curtobacterium nubigenum MPC39 further revealed pronounced resistance to UV-B radiation and the presence of an inducible prophage, Curtobacterium phage vB_CnuS_Cirrus1 assigned to the new viral family Nebulaviridae, which could be validated in transmission electron microscopy. Reconstructed genomes from cloud-associated bacteria encoded carbon monoxide dehydrogenase genes and UV resistance genes, suggesting trace gas metabolism and enhanced UV protection as survival strategies in oligotrophic cloud droplets. In silico replication rates estimated using iRep were consistent with active bacterial replication at the time of sampling. Conclusions Together, these findings demonstrate that clouds are not merely passive carriers of microorganisms, but dynamic atmospheric ecosystems in which virus-host interactions shape microbial diversity and contribute to microbial turnover, atmospheric dispersal, and cloud-water biogeochemistry.",
       "url": "https://www.semanticscholar.org/paper/3d38ec892863be95cbbe871b4238d51dc9a9ba50",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/3d38ec892863be95cbbe871b4238d51dc9a9ba50",
-      "pdf_url": "https://doi.org/10.1093/ismeco/ycag385",
+      "pdf_url": "https://academic.oup.com/ismecommun/advance-article-pdf/doi/10.1093/ismeco/ycag385/75454796/ycag385.pdf",
       "citation_count": 0,
       "influential_citation_count": 0,
       "reference_count": 61,
@@ -7997,171 +7997,6 @@
       "edges_enriched_at": "2026-12-02T16:53:55.716460+00:00"
     },
     {
-      "id": "bee209bdce6c3017abc3fd01a584c647589daeda",
-      "semantic_scholar_id": "bee209bdce6c3017abc3fd01a584c647589daeda",
-      "source": "Semantic Scholar",
-      "pmid": "41851125",
-      "doi": "10.1038/s41467-026-70744-1",
-      "title": "The hidden role of rhizospheric viruses in promoting nitrogen fixation in soils",
-      "authors": [
-        "Dong Zhu",
-        "Wen Zhang",
-        "J. Balcázar",
-        "Dan-Rui Wang",
-        "Ming-Ming Sun",
-        "Feng Hu",
-        "J. Peňuelas",
-        "Yong-Guan Zhu"
-      ],
-      "journal": "Nature Communications",
-      "publication_date": "2026-03-18",
-      "abstract": "Biological nitrogen fixation is a cornerstone of terrestrial nitrogen cycling, traditionally attributed to bacterial nitrogenase activity. However, the potential contribution of rhizospheric viruses remains largely unexplored. Here, we reveal the global distribution of nitrogen-fixing genes, with widespread detection of nifA, nifL, nifU, and nifH in both bacteria and viruses, and identify nifU as a viral auxiliary metabolic gene (AMG). Analysis of viral communities in rhizosphere and bulk soils cultivated with cowpea showed that viral nifU expression was significantly upregulated in rhizosphere soils. Using 15N₂ stable-isotope tracing and virus transplantation experiments, we demonstrate that virus-encoded nitrogen-fixing AMGs, horizontally transferred from bacteria such as Azospirillum thermophilum (70–99% homology), increased nitrogenase activity from 1.79 to 3.14 nmol C2H4 g-1 dry soil h-1. This enhancement was accompanied by shifts in bacterial community composition, with the relative abundance of the nitrogen-fixing genus Azotobacter reaching 90.8%. These results uncover a previously hidden role of rhizospheric viruses in promoting bacterial nitrogen fixation, suggesting that viral-mediated gene transfer could be leveraged to enhance nitrogen cycling in soils and inform sustainable soil management strategies.",
-      "url": "https://www.semanticscholar.org/paper/bee209bdce6c3017abc3fd01a584c647589daeda",
-      "semantic_scholar_url": "https://www.semanticscholar.org/paper/bee209bdce6c3017abc3fd01a584c647589daeda",
-      "pdf_url": "https://doi.org/10.1038/s41467-026-70744-1",
-      "citation_count": 3,
-      "influential_citation_count": 0,
-      "reference_count": 98,
-      "references": [
-        {
-          "title": "DNA viral community enhances microbial carbon fixation capacity via auxiliary metabolic genes in contaminated soils",
-          "year": 2025,
-          "url": "https://www.semanticscholar.org/paper/d4eac4dd19f28e9075ad1959ce668e1b399eed59",
-          "doi": "10.1038/s41467-025-64938-2"
-        },
-        {
-          "title": "Copper contamination determined the impact of phages on microbially-driven nitrogen cycling in coastal wetland sediments.",
-          "year": 2025,
-          "url": "https://www.semanticscholar.org/paper/a5821505595e6a27076b8fea056f715e5fbcec7a",
-          "doi": "10.1016/j.jhazmat.2025.137870"
-        },
-        {
-          "title": "The biogeography of soil microbiome potential growth rates",
-          "year": 2024,
-          "url": "https://www.semanticscholar.org/paper/3bd20a3d205e12a00c3cefe67187b5eab1141405",
-          "doi": "10.1038/s41467-024-53753-w"
-        },
-        {
-          "title": "Host-virus coevolution drives soil microbial function succession along a millennium land reclamation chronosequence",
-          "year": 2024,
-          "url": "https://www.semanticscholar.org/paper/52d9e838a753a4ee371bcf032b42abbf38fdaefc",
-          "doi": "10.1016/j.jare.2024.06.022"
-        },
-        {
-          "title": "Interactive dynamics between rhizosphere bacterial and viral communities facilitate soybean fitness to cadmium stress revealed by time-series metagenomics",
-          "year": 2024,
-          "url": "https://www.semanticscholar.org/paper/eb4bf78e48a16d6ddc1346dba7b441c2710e7deb",
-          "doi": "10.1016/j.soilbio.2024.109313"
-        },
-        {
-          "title": "Soil nutrient conditions alter viral lifestyle strategy and potential function in phosphorous and nitrogen metabolisms",
-          "year": 2023,
-          "url": "https://www.semanticscholar.org/paper/c11ac6a72f70e0c09c7a90598c034a1e6ede286a",
-          "doi": "10.1016/j.soilbio.2023.109279"
-        },
-        {
-          "title": "The role of the soil microbiome in the colonisation of glacier forefields by Antarctic pearlwort Colobanthus quitensis under current and future climate change scenarios",
-          "year": 2023,
-          "url": "https://www.semanticscholar.org/paper/032d5f4628857a2cd412e509cccf81d96c51f6d6",
-          "doi": "10.1016/j.soilbio.2023.109249"
-        },
-        {
-          "title": "Mixed Enterobacter and Klebsiella bacteria enhance soybean biological nitrogen fixation ability when combined with rhizobia inoculation",
-          "year": 2023,
-          "url": "https://www.semanticscholar.org/paper/2edc20e68119c64d3fd21fb2a11ea558abf03780",
-          "doi": "10.1016/j.soilbio.2023.109100"
-        }
-      ],
-      "similar_papers": [
-        {
-          "id": "fb70c28e70ee7e3c5cd512f5416cda4cdfd6e338",
-          "title": "High diversity but limited expression of biosynthetic gene clusters in a peatland microbial community",
-          "year": 2026,
-          "journal": "Nature Communications",
-          "authors": [
-            "Z. Human",
-            "Rene L. Hoover",
-            "Clara S. Chan"
-          ],
-          "doi": "10.1038/s41467-026-78121-8",
-          "url": "https://www.semanticscholar.org/paper/fb70c28e70ee7e3c5cd512f5416cda4cdfd6e338",
-          "citation_count": 0
-        },
-        {
-          "id": "ab4352bb5d0b353384b13b8527b2a0910510ade7",
-          "title": "Soil proteogenomics uncover microbial strategies for soil depth-specific carbon cycling under whole-soil warming conditions",
-          "year": 2026,
-          "journal": "Nature Communications",
-          "authors": [
-            "U. Karaoz",
-            "R. Eloy Alves",
-            "N. Toliċ"
-          ],
-          "doi": "10.1038/s41467-026-78137-0",
-          "url": "https://www.semanticscholar.org/paper/ab4352bb5d0b353384b13b8527b2a0910510ade7",
-          "citation_count": 0
-        },
-        {
-          "id": "09ee07cf8de620015cc1b929af891cd71df8a475",
-          "title": "Rhizophagus clarus and phosphorus co-regulate oat rhizosphere metabolome–microbiome under drought: a candidate hub metabolite perspective",
-          "year": 2026,
-          "journal": "Frontiers in Plant Science",
-          "authors": [
-            "Bin Zhang",
-            "Jie Bao",
-            "Ze Zhang"
-          ],
-          "doi": "10.3389/fpls.2026.1984943",
-          "url": "https://www.semanticscholar.org/paper/09ee07cf8de620015cc1b929af891cd71df8a475",
-          "citation_count": 0
-        },
-        {
-          "id": "84019fd5b4c234cc2c63108b46b7a5447093bb21",
-          "title": "Nitrogen Supply and Host Genotype Shape Root-Zone Soil and Endosphere Bacterial Communities in Maize",
-          "year": 2026,
-          "journal": "Phyton",
-          "authors": [
-            "Yuan Ren",
-            "Qi-Jia Tian",
-            "Jin Zhang"
-          ],
-          "doi": "10.32604/phyton.2026.090808",
-          "url": "https://www.semanticscholar.org/paper/84019fd5b4c234cc2c63108b46b7a5447093bb21",
-          "citation_count": 0
-        },
-        {
-          "id": "3c96f24b9979bbfd6296803992a072f4c0fa4b92",
-          "title": "Variation in rhizosphere microbial communities and nitrogen- and phosphorus-cycling functional genes among rubber plantations in Yunnan, China",
-          "year": 2026,
-          "journal": "Frontiers in Microbiology",
-          "authors": [
-            "Shun-Jun Geng",
-            "Ji-Fen Yang",
-            "Xiao-Ling Shi"
-          ],
-          "doi": "10.3389/fmicb.2026.1977925",
-          "url": "https://www.semanticscholar.org/paper/3c96f24b9979bbfd6296803992a072f4c0fa4b92",
-          "citation_count": 0
-        }
-      ],
-      "fields_of_study": [
-        "Medicine"
-      ],
-      "publication_types": [
-        "JournalArticle"
-      ],
-      "tldr": "The global distribution of nitrogen-fixing genes is revealed, with widespread detection of nifA, nifL, nifU, and nifH in both bacteria and viruses, and nifU as a viral auxiliary metabolic gene (AMG) is identified.",
-      "metrics_source": "Semantic Scholar",
-      "tags": [
-        "amg",
-        "nitrogen",
-        "soil",
-        "virus"
-      ],
-      "detail_enriched_at": "2026-12-02T16:53:28.882292+00:00",
-      "edges_enriched_at": "2026-12-02T16:53:55.716460+00:00"
-    },
-    {
       "id": "8b49edd97db5d3feb2076dcd61ef877e75550545",
       "semantic_scholar_id": "8b49edd97db5d3feb2076dcd61ef877e75550545",
       "source": "Semantic Scholar",
@@ -8332,6 +8167,171 @@
       ],
       "detail_enriched_at": "2026-12-14T09:33:00.099439+00:00",
       "edges_enriched_at": "2026-12-13T09:09:35.584913+00:00"
+    },
+    {
+      "id": "bee209bdce6c3017abc3fd01a584c647589daeda",
+      "semantic_scholar_id": "bee209bdce6c3017abc3fd01a584c647589daeda",
+      "source": "Semantic Scholar",
+      "pmid": "41851125",
+      "doi": "10.1038/s41467-026-70744-1",
+      "title": "The hidden role of rhizospheric viruses in promoting nitrogen fixation in soils",
+      "authors": [
+        "Dong Zhu",
+        "Wen Zhang",
+        "J. Balcázar",
+        "Dan-Rui Wang",
+        "Ming-Ming Sun",
+        "Feng Hu",
+        "J. Peňuelas",
+        "Yong-Guan Zhu"
+      ],
+      "journal": "Nature Communications",
+      "publication_date": "2026-03-18",
+      "abstract": "Biological nitrogen fixation is a cornerstone of terrestrial nitrogen cycling, traditionally attributed to bacterial nitrogenase activity. However, the potential contribution of rhizospheric viruses remains largely unexplored. Here, we reveal the global distribution of nitrogen-fixing genes, with widespread detection of nifA, nifL, nifU, and nifH in both bacteria and viruses, and identify nifU as a viral auxiliary metabolic gene (AMG). Analysis of viral communities in rhizosphere and bulk soils cultivated with cowpea showed that viral nifU expression was significantly upregulated in rhizosphere soils. Using 15N₂ stable-isotope tracing and virus transplantation experiments, we demonstrate that virus-encoded nitrogen-fixing AMGs, horizontally transferred from bacteria such as Azospirillum thermophilum (70–99% homology), increased nitrogenase activity from 1.79 to 3.14 nmol C2H4 g-1 dry soil h-1. This enhancement was accompanied by shifts in bacterial community composition, with the relative abundance of the nitrogen-fixing genus Azotobacter reaching 90.8%. These results uncover a previously hidden role of rhizospheric viruses in promoting bacterial nitrogen fixation, suggesting that viral-mediated gene transfer could be leveraged to enhance nitrogen cycling in soils and inform sustainable soil management strategies.",
+      "url": "https://www.semanticscholar.org/paper/bee209bdce6c3017abc3fd01a584c647589daeda",
+      "semantic_scholar_url": "https://www.semanticscholar.org/paper/bee209bdce6c3017abc3fd01a584c647589daeda",
+      "pdf_url": "https://doi.org/10.1038/s41467-026-70744-1",
+      "citation_count": 3,
+      "influential_citation_count": 0,
+      "reference_count": 98,
+      "references": [
+        {
+          "title": "DNA viral community enhances microbial carbon fixation capacity via auxiliary metabolic genes in contaminated soils",
+          "year": 2025,
+          "url": "https://www.semanticscholar.org/paper/d4eac4dd19f28e9075ad1959ce668e1b399eed59",
+          "doi": "10.1038/s41467-025-64938-2"
+        },
+        {
+          "title": "Copper contamination determined the impact of phages on microbially-driven nitrogen cycling in coastal wetland sediments.",
+          "year": 2025,
+          "url": "https://www.semanticscholar.org/paper/a5821505595e6a27076b8fea056f715e5fbcec7a",
+          "doi": "10.1016/j.jhazmat.2025.137870"
+        },
+        {
+          "title": "The biogeography of soil microbiome potential growth rates",
+          "year": 2024,
+          "url": "https://www.semanticscholar.org/paper/3bd20a3d205e12a00c3cefe67187b5eab1141405",
+          "doi": "10.1038/s41467-024-53753-w"
+        },
+        {
+          "title": "Host-virus coevolution drives soil microbial function succession along a millennium land reclamation chronosequence",
+          "year": 2024,
+          "url": "https://www.semanticscholar.org/paper/52d9e838a753a4ee371bcf032b42abbf38fdaefc",
+          "doi": "10.1016/j.jare.2024.06.022"
+        },
+        {
+          "title": "Interactive dynamics between rhizosphere bacterial and viral communities facilitate soybean fitness to cadmium stress revealed by time-series metagenomics",
+          "year": 2024,
+          "url": "https://www.semanticscholar.org/paper/eb4bf78e48a16d6ddc1346dba7b441c2710e7deb",
+          "doi": "10.1016/j.soilbio.2024.109313"
+        },
+        {
+          "title": "Soil nutrient conditions alter viral lifestyle strategy and potential function in phosphorous and nitrogen metabolisms",
+          "year": 2023,
+          "url": "https://www.semanticscholar.org/paper/c11ac6a72f70e0c09c7a90598c034a1e6ede286a",
+          "doi": "10.1016/j.soilbio.2023.109279"
+        },
+        {
+          "title": "The role of the soil microbiome in the colonisation of glacier forefields by Antarctic pearlwort Colobanthus quitensis under current and future climate change scenarios",
+          "year": 2023,
+          "url": "https://www.semanticscholar.org/paper/032d5f4628857a2cd412e509cccf81d96c51f6d6",
+          "doi": "10.1016/j.soilbio.2023.109249"
+        },
+        {
+          "title": "Mixed Enterobacter and Klebsiella bacteria enhance soybean biological nitrogen fixation ability when combined with rhizobia inoculation",
+          "year": 2023,
+          "url": "https://www.semanticscholar.org/paper/2edc20e68119c64d3fd21fb2a11ea558abf03780",
+          "doi": "10.1016/j.soilbio.2023.109100"
+        }
+      ],
+      "similar_papers": [
+        {
+          "id": "fb70c28e70ee7e3c5cd512f5416cda4cdfd6e338",
+          "title": "High diversity but limited expression of biosynthetic gene clusters in a peatland microbial community",
+          "year": 2026,
+          "journal": "Nature Communications",
+          "authors": [
+            "Z. Human",
+            "Rene L. Hoover",
+            "Clara S. Chan"
+          ],
+          "doi": "10.1038/s41467-026-78121-8",
+          "url": "https://www.semanticscholar.org/paper/fb70c28e70ee7e3c5cd512f5416cda4cdfd6e338",
+          "citation_count": 0
+        },
+        {
+          "id": "ab4352bb5d0b353384b13b8527b2a0910510ade7",
+          "title": "Soil proteogenomics uncover microbial strategies for soil depth-specific carbon cycling under whole-soil warming conditions",
+          "year": 2026,
+          "journal": "Nature Communications",
+          "authors": [
+            "U. Karaoz",
+            "R. Eloy Alves",
+            "N. Toliċ"
+          ],
+          "doi": "10.1038/s41467-026-78137-0",
+          "url": "https://www.semanticscholar.org/paper/ab4352bb5d0b353384b13b8527b2a0910510ade7",
+          "citation_count": 0
+        },
+        {
+          "id": "09ee07cf8de620015cc1b929af891cd71df8a475",
+          "title": "Rhizophagus clarus and phosphorus co-regulate oat rhizosphere metabolome–microbiome under drought: a candidate hub metabolite perspective",
+          "year": 2026,
+          "journal": "Frontiers in Plant Science",
+          "authors": [
+            "Bin Zhang",
+            "Jie Bao",
+            "Ze Zhang"
+          ],
+          "doi": "10.3389/fpls.2026.1984943",
+          "url": "https://www.semanticscholar.org/paper/09ee07cf8de620015cc1b929af891cd71df8a475",
+          "citation_count": 0
+        },
+        {
+          "id": "84019fd5b4c234cc2c63108b46b7a5447093bb21",
+          "title": "Nitrogen Supply and Host Genotype Shape Root-Zone Soil and Endosphere Bacterial Communities in Maize",
+          "year": 2026,
+          "journal": "Phyton",
+          "authors": [
+            "Yuan Ren",
+            "Qi-Jia Tian",
+            "Jin Zhang"
+          ],
+          "doi": "10.32604/phyton.2026.090808",
+          "url": "https://www.semanticscholar.org/paper/84019fd5b4c234cc2c63108b46b7a5447093bb21",
+          "citation_count": 0
+        },
+        {
+          "id": "3c96f24b9979bbfd6296803992a072f4c0fa4b92",
+          "title": "Variation in rhizosphere microbial communities and nitrogen- and phosphorus-cycling functional genes among rubber plantations in Yunnan, China",
+          "year": 2026,
+          "journal": "Frontiers in Microbiology",
+          "authors": [
+            "Shun-Jun Geng",
+            "Ji-Fen Yang",
+            "Xiao-Ling Shi"
+          ],
+          "doi": "10.3389/fmicb.2026.1977925",
+          "url": "https://www.semanticscholar.org/paper/3c96f24b9979bbfd6296803992a072f4c0fa4b92",
+          "citation_count": 0
+        }
+      ],
+      "fields_of_study": [
+        "Medicine"
+      ],
+      "publication_types": [
+        "JournalArticle"
+      ],
+      "tldr": "The global distribution of nitrogen-fixing genes is revealed, with widespread detection of nifA, nifL, nifU, and nifH in both bacteria and viruses, and nifU as a viral auxiliary metabolic gene (AMG) is identified.",
+      "metrics_source": "Semantic Scholar",
+      "tags": [
+        "amg",
+        "nitrogen",
+        "soil",
+        "virus"
+      ],
+      "detail_enriched_at": "2026-12-02T16:53:28.882292+00:00",
+      "edges_enriched_at": "2026-12-02T16:53:55.716460+00:00"
     },
     {
       "id": "2c372b9c4ed597360cfc15360554c6b6fd150880",
@@ -9721,148 +9721,157 @@
       "edges_enriched_at": "2026-12-02T16:53:55.716460+00:00"
     },
     {
-      "id": "4ef2648a40944d1d55c63173ab889229941e52e9",
-      "semantic_scholar_id": "4ef2648a40944d1d55c63173ab889229941e52e9",
+      "id": "fe24db77ce65f5de27a52903ed1d685c389809fe",
+      "semantic_scholar_id": "fe24db77ce65f5de27a52903ed1d685c389809fe",
       "source": "Semantic Scholar",
       "pmid": "",
-      "doi": "10.21203/rs.3.rs-9143901/v1",
-      "title": "Biochar aging destabilizes viral-host mutualism and compromises the paddy methane sink",
+      "doi": "10.21203/rs.3.rs-8682536/v1",
+      "title": "Depth-governed ecological and evolutionary partitioning of ocean trench viromes",
       "authors": [
-        "Wei-Xiang Wu",
-        "Qiong Nan",
-        "De-Chen Lu",
-        "Xiao-Lin Wang",
-        "Qi-Lin Wang",
-        "Ping-Feng Yu"
+        "Karthik Anantharaman",
+        "Yuan-Guo Xie",
+        "Jian-Xing Sun",
+        "Yao Qi",
+        "Li-Bo Yu",
+        "Hong-Bo Zhou",
+        "Zhu Chen",
+        "Zhen-Hao Luo",
+        "Yan-Ni Qu",
+        "Li Shen",
+        "Xin-Hua Chen",
+        "Zhi-Chao Zhou",
+        "Meng Li",
+        "Yu-Guang Wang",
+        "Zheng-Shuang Hua"
       ],
       "journal": "Research Square",
       "publication_date": "2026-01-01",
-      "abstract": "Biochar amendment is a promising strategy to mitigate methane emissions from rice paddies. However, the persistence of its beneﬁt is often compromised by ﬁeld aging, and the underlying microbial, particularly viral, mechanisms remain unclear. Using a decadal ﬁeld experiment integrated with multi-omics, we show that biochar aging triggers a decisive shift in viral-host interactions within the methane-consuming microbiome. In fresh biochar-amended soil, temperate phages engage in a mutualism with keystone methanotrophs ( Methylomonas ), expressing auxiliary metabolic genes ( isc A, erp A) for iron-sulfur cluster assembly that potentiate methane oxidation—a classic Piggyback-the-Winner dynamic. In aged biochar, however, abiotic stressors drive a switch in viral life strategy from lysogeny to lytic replication, instigating a Kill-the-Stressed-Winner predation that dismantles the methanotroph population. Our study reveals that viral ecology governs the functional longevity of biochar, introducing a biological determinant to its climate eﬃcacy. This underscores the critical need to incorporate viral dynamics into the design and assessment of agricultural carbon management strategies.",
-      "url": "https://www.semanticscholar.org/paper/4ef2648a40944d1d55c63173ab889229941e52e9",
-      "semantic_scholar_url": "https://www.semanticscholar.org/paper/4ef2648a40944d1d55c63173ab889229941e52e9",
-      "pdf_url": "https://www.researchsquare.com/article/rs-9143901/latest.pdf",
+      "abstract": "Viruses in�uence microbial mortality and carbon �ux in the ocean, yet how water-column depth shapes their ecology and evolution from surface waters to the hadal zone remains unexplored. To address this gap, we pro�led a continuous 2–6,000 m transect in the Yap Trench in the Paci�c Ocean, amongst the world’s deepest ocean trenches using depth-resolved metagenomics. We reconstructed a total of 8,520 viral operational taxonomic units and observed the viral communities to be strongly strati�ed, with diversity peaking in the mesopelagic. Virulent Kyanoviridae dominated upper layers, while temperate Peduoviridae increased and stabilized with depth, indicating a shift from \"kill the winner\" to \"piggyback the winner\" dynamics. Auxiliary metabolic genes mirrored this partitioning but were less de�ning than lifestyle transitions. Viruses infecting Gammaproteobacteria and Firmicutes encoded cell motility and stress-response genes, suggesting adaptation to energy limitation. Evolutionary dynamics were depth-dependent: mutation rates declined with depth, while positive selection intensi�ed in key viral genes. Overall, our results identify ocean depth as a central axis shaping viral community dynamics and evolutionary trajectories in marine ecosystems.",
+      "url": "https://www.semanticscholar.org/paper/fe24db77ce65f5de27a52903ed1d685c389809fe",
+      "semantic_scholar_url": "https://www.semanticscholar.org/paper/fe24db77ce65f5de27a52903ed1d685c389809fe",
+      "pdf_url": "https://www.researchsquare.com/article/rs-8682536/latest.pdf",
       "citation_count": 0,
       "influential_citation_count": 0,
-      "reference_count": 47,
+      "reference_count": 96,
       "references": [
         {
-          "title": "Phages drive the dissemination of antibiotic resistance genes by facilitating host adaptation to heavy metal stress",
-          "year": 2026,
-          "url": "https://www.semanticscholar.org/paper/0a6dccff8d673bf8fddf8ac5371308a27c760433",
-          "doi": "10.1073/pnas.2535653123"
-        },
-        {
-          "title": "Nano-biochar regulates phage–host interactions, reducing antibiotic resistance genes in vermicomposting systems",
+          "title": "The hidden genetic reservoir: structural variants as drivers of marine microbial and viral microdiversity",
           "year": 2025,
-          "url": "https://www.semanticscholar.org/paper/415df0a24bdeecd9ba7a7b257ddd9346d6b6fa41",
-          "doi": "10.1073/pnas.2511986122"
+          "url": "https://www.semanticscholar.org/paper/c8eedd2f662bf601cba07707d1596c2385738a73",
+          "doi": "10.1186/s40793-025-00773-8"
         },
         {
-          "title": "Biochar application using recycled annual self straw reduces long-term greenhouse gas emissions from paddy fields with economic benefits",
+          "title": "Rhizosphere-triggered viral lysogeny mediates microbial metabolic reprogramming to enhance arsenic oxidation",
           "year": 2025,
-          "url": "https://www.semanticscholar.org/paper/52b41b5f8c0247b8fce90c6fef2d05480d16fbd6",
-          "doi": "10.1038/s43016-025-01124-z"
+          "url": "https://www.semanticscholar.org/paper/f2c3142765a80befa3047c6ff2ecd0d0bc717e47",
+          "doi": "10.1038/s41467-025-58695-5"
         },
         {
-          "title": "Dissimilatory nitrate reduction to ammonium has a competitive advantage over denitrification under nitrate-limited conditions",
+          "title": "Microbial ecosystems and ecological driving forces in the deepest ocean sediments.",
           "year": 2025,
-          "url": "https://www.semanticscholar.org/paper/fa9acb1afd32c01b0f8686f33be88e237576fb87",
-          "doi": "10.1007/s11157-025-09719-5"
+          "url": "https://www.semanticscholar.org/paper/994b5779ea075483d8cf7cb0880cc76995dfa3d2",
+          "doi": "10.1016/j.cell.2024.12.036"
         },
         {
-          "title": "Increased but not pristine soil organic carbon stocks in restored ecosystems",
+          "title": "CoverM: read alignment statistics for metagenomics",
           "year": 2025,
-          "url": "https://www.semanticscholar.org/paper/eb4db5eec739e9b6352fbde0839c62d5e3198369",
-          "doi": "10.1038/s41467-025-55980-1"
+          "url": "https://www.semanticscholar.org/paper/c6f79fd8ddf662dfbef36d8d9341eea25674ec4c",
+          "doi": "10.1093/bioinformatics/btaf147"
         },
         {
-          "title": "Coevolution and cross-infection patterns between viruses and their host methanogens in paddy soils",
-          "year": 2025,
-          "url": "https://www.semanticscholar.org/paper/27669afd05dca92929cdf57502671ada498956a0",
-          "doi": "10.1093/ismeco/ycaf088"
-        },
-        {
-          "title": "Adaptive strategies and ecological roles of phages in habitats under physicochemical stress.",
+          "title": "Prophage-DB: A comprehensive database to explore diversity, distribution, and ecology of prophages",
           "year": 2024,
-          "url": "https://www.semanticscholar.org/paper/de1e20198749511d4e11cb468cb69379c12d1bb5",
-          "doi": "10.1016/j.tim.2024.02.002"
+          "url": "https://www.semanticscholar.org/paper/17cb8979354b245a11d75b75020e71efbff89088",
+          "doi": "10.1101/2024.07.11.603044"
         },
         {
-          "title": "Viral potential to modulate microbial methane metabolism varies by habitat",
+          "title": "Distinct microbial nitrogen cycling processes in the deepest part of the ocean",
           "year": 2024,
-          "url": "https://www.semanticscholar.org/paper/0a8f7d88bae36d63e51a1260f9ecffd3462aa2ad",
-          "doi": "10.1038/s41467-024-46109-x"
+          "url": "https://www.semanticscholar.org/paper/2f7133fd26042f9f299df8fc1be97d8eca00c21e",
+          "doi": "10.1128/msystems.00243-24"
+        },
+        {
+          "title": "Analysis of nearly 3000 archaeal genomes from terrestrial geothermal springs sheds light on interconnected biogeochemical processes",
+          "year": 2024,
+          "url": "https://www.semanticscholar.org/paper/bc48d7f0570d2dc110c18e4010b51cbf7b6ab0fb",
+          "doi": "10.1038/s41467-024-48498-5"
+        },
+        {
+          "title": "Phytoplankton-derived polysaccharides and microbial peptidoglycans are key nutrients for deep-sea microbes in the Mariana Trench",
+          "year": 2024,
+          "url": "https://www.semanticscholar.org/paper/f971a29401fd4df84056367e419c3fb516a72842",
+          "doi": "10.1186/s40168-024-01789-x"
         }
       ],
       "similar_papers": [
         {
-          "id": "3dba7f7211bb20a5618c896156ae1188d30678a0",
-          "title": "Microplastic-driven carbon availability differentiates phage-host interactions in shaping soil resistome",
+          "id": "17e8932971748fc6fdf425927651ca287e234b0f",
+          "title": "Virus-Host Interactions and Adaptive Strategies of small dsDNA Viruses in Phototrophic Microbial Mats of El Tatio Geothermal Field",
           "year": 2026,
-          "journal": "The ISME Journal",
+          "journal": "Research Square",
           "authors": [
-            "Li-Hong Xie",
-            "Lu Wang",
-            "Li-Juan Ma"
+            "Felipe Loyola-Ahumada",
+            "Sergio Guajardo-Leiva",
+            "J. Alcorta"
           ],
-          "doi": "10.1093/ismejo/wrag258",
-          "url": "https://www.semanticscholar.org/paper/3dba7f7211bb20a5618c896156ae1188d30678a0",
+          "doi": "10.21203/rs.3.rs-9505361/v1",
+          "url": "https://www.semanticscholar.org/paper/17e8932971748fc6fdf425927651ca287e234b0f",
           "citation_count": 0
         },
         {
-          "id": "b0018f963b45330c63045719a0244f4384608bcb",
-          "title": "Silicate fertilizer mitigates methane emissions from rice paddies by enriching Burkholderia to modulate microbial interactions",
+          "id": "99248020bc2ce2d953e594f021c365a551b7f8d4",
+          "title": "Depth constrains carbohydrate turnover in mangrove sediments through microbial assembly and functional loss",
           "year": 2026,
-          "journal": "The ISME Journal",
+          "journal": "Research Square",
           "authors": [
-            "Seonghan Jang",
-            "Hyeonu Yang",
-            "Su-Ye-On Lee"
+            "Qi Yan",
+            "Ming-Sheng Ng",
+            "Mindia A. S. Haryono"
           ],
-          "doi": "10.1093/ismejo/wrag255",
-          "url": "https://www.semanticscholar.org/paper/b0018f963b45330c63045719a0244f4384608bcb",
+          "doi": "10.21203/rs.3.rs-7957522/v1",
+          "url": "https://www.semanticscholar.org/paper/99248020bc2ce2d953e594f021c365a551b7f8d4",
           "citation_count": 0
         },
         {
-          "id": "9998824d8bb85044f5150565a7a28708224c9531",
-          "title": "Metagenomic Tools as Predictive Approaches to Decipher Soil and Rhizosphere Microbial Communities and Their Functions for Sustainable Agriculture",
+          "id": "a3d3cb0b957c3865bac4576dcd7f502c2c47e262",
+          "title": "Depth structures metabolic potential and warming responses in marine microbial eukaryotes",
           "year": 2026,
-          "journal": "International Journal of Genomics",
+          "journal": "bioRxiv",
           "authors": [
-            "Oluwaseun Emmanuel Shittu",
-            "Jing Ge",
-            "O. Babalola"
+            "M. Greco",
+            "Lidia Montiel",
+            "F. Latorre"
           ],
-          "doi": "10.1155/ijog/3098615",
-          "url": "https://www.semanticscholar.org/paper/9998824d8bb85044f5150565a7a28708224c9531",
+          "doi": "10.64898/2026.11.10.765571",
+          "url": "https://www.semanticscholar.org/paper/a3d3cb0b957c3865bac4576dcd7f502c2c47e262",
           "citation_count": 0
         },
         {
-          "id": "5798fa95b20a7ad8eb23e1f64fe15ed25e1fafad",
-          "title": "Periphyton-associated combined restoration promotes microbial restructuring and phosphorus cycling in gleyed paddy soil",
+          "id": "ed92d3a93411931a629e07186af086de35fa7c4f",
+          "title": "Exploring viral diversity and functions in the deep-sea sediments of the Bay of Bengal: A first viromic account",
           "year": 2026,
-          "journal": "ISME Communications",
+          "journal": "iScience",
           "authors": [
-            "Ying Qin",
-            "Jun-Zhuo Liu",
-            "Qiu-Yue Wang"
+            "M. Athira",
+            "K. A. Aneesa",
+            "N. Anup"
           ],
-          "doi": "10.1093/ismeco/ycag325",
-          "url": "https://www.semanticscholar.org/paper/5798fa95b20a7ad8eb23e1f64fe15ed25e1fafad",
+          "doi": "10.1016/j.isci.2026.118068",
+          "url": "https://www.semanticscholar.org/paper/ed92d3a93411931a629e07186af086de35fa7c4f",
           "citation_count": 0
         },
         {
-          "id": "74c148065493da6c9ae64088a72a3dde9d69537e",
-          "title": "Algal symbiosis adaptively restructures the cnidarian microbiome to enhance holobiont metabolism",
+          "id": "5762f66334e8db002416d2b850a5403ec1a4a870",
+          "title": "Long-read metagenomics reveals unexplored viral diversity and genomic novelty in the mesopelagic Andaman Sea",
           "year": 2026,
-          "journal": "Nature Communications",
+          "journal": "bioRxiv",
           "authors": [
-            "Guo-Xin Cui",
-            "D. Ngugi",
-            "Migle K. Konciute"
+            "Manisha Ray",
+            "M. S. Ram",
+            "Himanshu Kothari"
           ],
-          "doi": "10.1038/s41467-026-79238-6",
-          "url": "https://www.semanticscholar.org/paper/74c148065493da6c9ae64088a72a3dde9d69537e",
+          "doi": "10.64898/2026.11.18.764573",
+          "url": "https://www.semanticscholar.org/paper/5762f66334e8db002416d2b850a5403ec1a4a870",
           "citation_count": 0
         }
       ],
@@ -9870,17 +9879,16 @@
       "publication_types": [
         "Study"
       ],
-      "tldr": "This study reveals that viral ecology governs the functional longevity of biochar, introducing a biological determinant to its climate eﬃcacy, highlighting the critical need to incorporate viral dynamics into the design and assessment of agricultural carbon management strategies.",
+      "tldr": "Ocean depth is identified as a central axis shaping viral community dynamics and evolutionary trajectories in marine ecosystems, suggesting adaptation to energy limitation in marine ecosystems.",
       "metrics_source": "Semantic Scholar",
       "tags": [
         "amg",
         "carbon",
-        "soil",
-        "sulfur",
-        "virus"
+        "virus",
+        "water"
       ],
-      "detail_enriched_at": "2026-12-14T09:33:00.099439+00:00",
-      "edges_enriched_at": "2026-12-13T09:09:35.584913+00:00"
+      "detail_enriched_at": "2026-12-28T01:18:07.525236+00:00",
+      "edges_enriched_at": "2026-12-28T01:18:16.805976+00:00"
     },
     {
       "id": "9aca8bab323d6f2815dee47bb60d9a9b9d29f728",
@@ -10361,6 +10369,168 @@
       ],
       "detail_enriched_at": "2026-12-21T00:26:19.057605+00:00",
       "edges_enriched_at": "2026-12-21T00:26:20.194536+00:00"
+    },
+    {
+      "id": "4ef2648a40944d1d55c63173ab889229941e52e9",
+      "semantic_scholar_id": "4ef2648a40944d1d55c63173ab889229941e52e9",
+      "source": "Semantic Scholar",
+      "pmid": "",
+      "doi": "10.21203/rs.3.rs-9143901/v1",
+      "title": "Biochar aging destabilizes viral-host mutualism and compromises the paddy methane sink",
+      "authors": [
+        "Wei-Xiang Wu",
+        "Qiong Nan",
+        "De-Chen Lu",
+        "Xiao-Lin Wang",
+        "Qi-Lin Wang",
+        "Ping-Feng Yu"
+      ],
+      "journal": "Research Square",
+      "publication_date": "2026-01-01",
+      "abstract": "Biochar amendment is a promising strategy to mitigate methane emissions from rice paddies. However, the persistence of its beneﬁt is often compromised by ﬁeld aging, and the underlying microbial, particularly viral, mechanisms remain unclear. Using a decadal ﬁeld experiment integrated with multi-omics, we show that biochar aging triggers a decisive shift in viral-host interactions within the methane-consuming microbiome. In fresh biochar-amended soil, temperate phages engage in a mutualism with keystone methanotrophs ( Methylomonas ), expressing auxiliary metabolic genes ( isc A, erp A) for iron-sulfur cluster assembly that potentiate methane oxidation—a classic Piggyback-the-Winner dynamic. In aged biochar, however, abiotic stressors drive a switch in viral life strategy from lysogeny to lytic replication, instigating a Kill-the-Stressed-Winner predation that dismantles the methanotroph population. Our study reveals that viral ecology governs the functional longevity of biochar, introducing a biological determinant to its climate eﬃcacy. This underscores the critical need to incorporate viral dynamics into the design and assessment of agricultural carbon management strategies.",
+      "url": "https://www.semanticscholar.org/paper/4ef2648a40944d1d55c63173ab889229941e52e9",
+      "semantic_scholar_url": "https://www.semanticscholar.org/paper/4ef2648a40944d1d55c63173ab889229941e52e9",
+      "pdf_url": "https://www.researchsquare.com/article/rs-9143901/latest.pdf",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "reference_count": 47,
+      "references": [
+        {
+          "title": "Phages drive the dissemination of antibiotic resistance genes by facilitating host adaptation to heavy metal stress",
+          "year": 2026,
+          "url": "https://www.semanticscholar.org/paper/0a6dccff8d673bf8fddf8ac5371308a27c760433",
+          "doi": "10.1073/pnas.2535653123"
+        },
+        {
+          "title": "Nano-biochar regulates phage–host interactions, reducing antibiotic resistance genes in vermicomposting systems",
+          "year": 2025,
+          "url": "https://www.semanticscholar.org/paper/415df0a24bdeecd9ba7a7b257ddd9346d6b6fa41",
+          "doi": "10.1073/pnas.2511986122"
+        },
+        {
+          "title": "Biochar application using recycled annual self straw reduces long-term greenhouse gas emissions from paddy fields with economic benefits",
+          "year": 2025,
+          "url": "https://www.semanticscholar.org/paper/52b41b5f8c0247b8fce90c6fef2d05480d16fbd6",
+          "doi": "10.1038/s43016-025-01124-z"
+        },
+        {
+          "title": "Dissimilatory nitrate reduction to ammonium has a competitive advantage over denitrification under nitrate-limited conditions",
+          "year": 2025,
+          "url": "https://www.semanticscholar.org/paper/fa9acb1afd32c01b0f8686f33be88e237576fb87",
+          "doi": "10.1007/s11157-025-09719-5"
+        },
+        {
+          "title": "Increased but not pristine soil organic carbon stocks in restored ecosystems",
+          "year": 2025,
+          "url": "https://www.semanticscholar.org/paper/eb4db5eec739e9b6352fbde0839c62d5e3198369",
+          "doi": "10.1038/s41467-025-55980-1"
+        },
+        {
+          "title": "Coevolution and cross-infection patterns between viruses and their host methanogens in paddy soils",
+          "year": 2025,
+          "url": "https://www.semanticscholar.org/paper/27669afd05dca92929cdf57502671ada498956a0",
+          "doi": "10.1093/ismeco/ycaf088"
+        },
+        {
+          "title": "Adaptive strategies and ecological roles of phages in habitats under physicochemical stress.",
+          "year": 2024,
+          "url": "https://www.semanticscholar.org/paper/de1e20198749511d4e11cb468cb69379c12d1bb5",
+          "doi": "10.1016/j.tim.2024.02.002"
+        },
+        {
+          "title": "Viral potential to modulate microbial methane metabolism varies by habitat",
+          "year": 2024,
+          "url": "https://www.semanticscholar.org/paper/0a8f7d88bae36d63e51a1260f9ecffd3462aa2ad",
+          "doi": "10.1038/s41467-024-46109-x"
+        }
+      ],
+      "similar_papers": [
+        {
+          "id": "3dba7f7211bb20a5618c896156ae1188d30678a0",
+          "title": "Microplastic-driven carbon availability differentiates phage-host interactions in shaping soil resistome",
+          "year": 2026,
+          "journal": "The ISME Journal",
+          "authors": [
+            "Li-Hong Xie",
+            "Lu Wang",
+            "Li-Juan Ma"
+          ],
+          "doi": "10.1093/ismejo/wrag258",
+          "url": "https://www.semanticscholar.org/paper/3dba7f7211bb20a5618c896156ae1188d30678a0",
+          "citation_count": 0
+        },
+        {
+          "id": "b0018f963b45330c63045719a0244f4384608bcb",
+          "title": "Silicate fertilizer mitigates methane emissions from rice paddies by enriching Burkholderia to modulate microbial interactions",
+          "year": 2026,
+          "journal": "The ISME Journal",
+          "authors": [
+            "Seonghan Jang",
+            "Hyeonu Yang",
+            "Su-Ye-On Lee"
+          ],
+          "doi": "10.1093/ismejo/wrag255",
+          "url": "https://www.semanticscholar.org/paper/b0018f963b45330c63045719a0244f4384608bcb",
+          "citation_count": 0
+        },
+        {
+          "id": "9998824d8bb85044f5150565a7a28708224c9531",
+          "title": "Metagenomic Tools as Predictive Approaches to Decipher Soil and Rhizosphere Microbial Communities and Their Functions for Sustainable Agriculture",
+          "year": 2026,
+          "journal": "International Journal of Genomics",
+          "authors": [
+            "Oluwaseun Emmanuel Shittu",
+            "Jing Ge",
+            "O. Babalola"
+          ],
+          "doi": "10.1155/ijog/3098615",
+          "url": "https://www.semanticscholar.org/paper/9998824d8bb85044f5150565a7a28708224c9531",
+          "citation_count": 0
+        },
+        {
+          "id": "5798fa95b20a7ad8eb23e1f64fe15ed25e1fafad",
+          "title": "Periphyton-associated combined restoration promotes microbial restructuring and phosphorus cycling in gleyed paddy soil",
+          "year": 2026,
+          "journal": "ISME Communications",
+          "authors": [
+            "Ying Qin",
+            "Jun-Zhuo Liu",
+            "Qiu-Yue Wang"
+          ],
+          "doi": "10.1093/ismeco/ycag325",
+          "url": "https://www.semanticscholar.org/paper/5798fa95b20a7ad8eb23e1f64fe15ed25e1fafad",
+          "citation_count": 0
+        },
+        {
+          "id": "74c148065493da6c9ae64088a72a3dde9d69537e",
+          "title": "Algal symbiosis adaptively restructures the cnidarian microbiome to enhance holobiont metabolism",
+          "year": 2026,
+          "journal": "Nature Communications",
+          "authors": [
+            "Guo-Xin Cui",
+            "D. Ngugi",
+            "Migle K. Konciute"
+          ],
+          "doi": "10.1038/s41467-026-79238-6",
+          "url": "https://www.semanticscholar.org/paper/74c148065493da6c9ae64088a72a3dde9d69537e",
+          "citation_count": 0
+        }
+      ],
+      "fields_of_study": [],
+      "publication_types": [
+        "Study"
+      ],
+      "tldr": "This study reveals that viral ecology governs the functional longevity of biochar, introducing a biological determinant to its climate eﬃcacy, highlighting the critical need to incorporate viral dynamics into the design and assessment of agricultural carbon management strategies.",
+      "metrics_source": "Semantic Scholar",
+      "tags": [
+        "amg",
+        "carbon",
+        "soil",
+        "sulfur",
+        "virus"
+      ],
+      "detail_enriched_at": "2026-12-14T09:33:00.099439+00:00",
+      "edges_enriched_at": "2026-12-13T09:09:35.584913+00:00"
     },
     {
       "id": "8568985862885cf16c8bf6199caf67ada3df3857",
@@ -15879,7 +16049,7 @@
       "url": "https://www.semanticscholar.org/paper/f2c3142765a80befa3047c6ff2ecd0d0bc717e47",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/f2c3142765a80befa3047c6ff2ecd0d0bc717e47",
       "pdf_url": "https://www.nature.com/articles/s41467-025-58695-5.pdf",
-      "citation_count": 34,
+      "citation_count": 35,
       "influential_citation_count": 3,
       "reference_count": 126,
       "references": [
@@ -17971,124 +18141,6 @@
       "edges_enriched_at": "2026-12-09T05:53:51.997777+00:00"
     },
     {
-      "id": "14c65b4abb15d30a020d53bf0077744de8630754",
-      "semantic_scholar_id": "14c65b4abb15d30a020d53bf0077744de8630754",
-      "source": "Semantic Scholar",
-      "pmid": "41114005",
-      "doi": "10.1093/ismeco/ycaf164",
-      "title": "Environmental gradients shape viral-host dynamics in the Pearl River estuary",
-      "authors": [
-        "Ruixian Sun",
-        "Wenqian Xu",
-        "Yangbing Xu",
-        "Zhimeng Xu",
-        "Ye-Hui Tan",
-        "Ji-Ying Li",
-        "Hongbin Liu",
-        "C. Yung"
-      ],
-      "journal": "ISME Communications",
-      "publication_date": "2025-01-01",
-      "abstract": "Abstract Marine viruses play critical roles in shaping microbial communities and driving biogeochemical cycles, yet their dynamics in estuarine systems are not well characterized. Here, we conducted a comprehensive metagenomic analysis of viral communities and virus-host interactions across the Pearl River estuary, a dynamic subtropical estuary in southern China. Using 24 metagenomic libraries from eight sampling sites, we identified 29,952 viral populations, with Uroviricota and potential Uroviricota accounted for 80.48% of taxa, underscoring their ecological importance. A key finding of our integrated analysis is the unexpectedly high abundance of nucleocytoplasmic large DNA viruses in offshore waters, which suggests a more significant role for eukaryotic viruses in coastal ecosystems than previously acknowledged and correlates with elevated levels of their eukaryotic hosts. Environmental variables, particularly salinity and nutrient availability, emerged as key drivers of viral and host distribution patterns. By linking environmental gradients to distinct community “envirotypes” and their underlying genomic features, we revealed novel virus-host interactions and highlighted the impact of environmental gradients on microbial ecology. Additionally, viral auxiliary metabolic genes linked to phosphorus and nitrogen metabolism suggest critical roles in modulating host metabolic pathways and influencing nutrient cycling. Our findings demonstrate how spatial heterogeneity and environmental gradients shape viral and microbial ecology in estuarine ecosystems. Our findings provide a holistic, multi-domain view of microbial and viral ecology, demonstrating how integrating prokaryotic, eukaryotic, and viral community analyses offers a more complete understanding of ecosystem function in these critical transition zones.",
-      "url": "https://www.semanticscholar.org/paper/14c65b4abb15d30a020d53bf0077744de8630754",
-      "semantic_scholar_url": "https://www.semanticscholar.org/paper/14c65b4abb15d30a020d53bf0077744de8630754",
-      "pdf_url": "https://doi.org/10.1093/ismeco/ycaf164",
-      "citation_count": 5,
-      "influential_citation_count": 0,
-      "reference_count": 0,
-      "references": [],
-      "similar_papers": [
-        {
-          "id": "d20ef15afefa7c8da8850e375bcbb65e1b5ff363",
-          "title": "Seasonal dynamics of plastic-degradation-associated microbiomes in an anthropogenically impacted Pearl River Estuary: A genome-resolved metagenomic study.",
-          "year": 2026,
-          "journal": "Marine Pollution Bulletin",
-          "authors": [
-            "Yong-Jing Wen",
-            "Xiao-Ling Huang",
-            "Long-Jie Zhang"
-          ],
-          "doi": "10.1016/j.marpolbul.2026.120421",
-          "url": "https://www.semanticscholar.org/paper/d20ef15afefa7c8da8850e375bcbb65e1b5ff363",
-          "citation_count": 0
-        },
-        {
-          "id": "e836f5242dd256748d8155224ea70574634935fd",
-          "title": "Unexplored Viral Diversity and Ecological Potentials in Baiyangdian Lake Sediments Under Anthropogenic Stress",
-          "year": 2026,
-          "journal": "Viruses",
-          "authors": [
-            "Xiao-Yue Guo",
-            "Jin-Kai Sui",
-            "Xiao-Yuan Cheng"
-          ],
-          "doi": "10.3390/v18121318",
-          "url": "https://www.semanticscholar.org/paper/e836f5242dd256748d8155224ea70574634935fd",
-          "citation_count": 0
-        },
-        {
-          "id": "40db6fb23c36ed3c655408bea0bb62c85ca0d02a",
-          "title": "Novel RNA viruses and differences in viral composition between summer and winter collections of a Portuguese Drosophila suzukii population.",
-          "year": 2026,
-          "journal": "Virology",
-          "authors": [
-            "M. Costa-Santos",
-            "C. Santos",
-            "S. Herrero"
-          ],
-          "doi": "10.1016/j.virol.2026.111138",
-          "url": "https://www.semanticscholar.org/paper/40db6fb23c36ed3c655408bea0bb62c85ca0d02a",
-          "citation_count": 0
-        },
-        {
-          "id": "0b37cbd88b2adc301781ec805abb0f887047abf7",
-          "title": "Near real-time long-read eDNA sequencing reveals harmful algal bloom dynamics in the Indian River Lagoon",
-          "year": 2026,
-          "journal": "PLOS Water",
-          "authors": [
-            "J. Gibbons",
-            "Heidi J. T. Pagán",
-            "T. Ferrer"
-          ],
-          "doi": "10.1371/journal.pwat.0000557",
-          "url": "https://www.semanticscholar.org/paper/0b37cbd88b2adc301781ec805abb0f887047abf7",
-          "citation_count": 0
-        },
-        {
-          "id": "85991c827bff1baf87fe6a434befb7f05f76f2bc",
-          "title": "Ecological and metabolic signatures of biofilm viromes across a national river surveillance network",
-          "year": 2026,
-          "journal": "bioRxiv",
-          "authors": [
-            "S. Busi",
-            "A. Thorpe",
-            "Jonathan Warren"
-          ],
-          "doi": "10.64898/2026.10.26.761785",
-          "url": "https://www.semanticscholar.org/paper/85991c827bff1baf87fe6a434befb7f05f76f2bc",
-          "citation_count": 0
-        }
-      ],
-      "fields_of_study": [
-        "Medicine"
-      ],
-      "publication_types": [
-        "JournalArticle"
-      ],
-      "tldr": "",
-      "metrics_source": "Semantic Scholar",
-      "tags": [
-        "amg",
-        "biogeochemistry",
-        "nitrogen",
-        "phosphorus",
-        "virus",
-        "water"
-      ],
-      "detail_enriched_at": "2026-12-02T16:53:28.882292+00:00",
-      "edges_enriched_at": "2026-12-02T16:53:55.716460+00:00"
-    },
-    {
       "id": "35797bf7b2d90e7b057dcf70a22e1e13f7a8c6b1",
       "semantic_scholar_id": "35797bf7b2d90e7b057dcf70a22e1e13f7a8c6b1",
       "source": "Semantic Scholar",
@@ -18363,6 +18415,124 @@
       ],
       "detail_enriched_at": "2026-12-21T00:26:19.057605+00:00",
       "edges_enriched_at": "2026-12-21T00:26:20.194536+00:00"
+    },
+    {
+      "id": "14c65b4abb15d30a020d53bf0077744de8630754",
+      "semantic_scholar_id": "14c65b4abb15d30a020d53bf0077744de8630754",
+      "source": "Semantic Scholar",
+      "pmid": "41114005",
+      "doi": "10.1093/ismeco/ycaf164",
+      "title": "Environmental gradients shape viral-host dynamics in the Pearl River estuary",
+      "authors": [
+        "Ruixian Sun",
+        "Wenqian Xu",
+        "Yangbing Xu",
+        "Zhimeng Xu",
+        "Ye-Hui Tan",
+        "Ji-Ying Li",
+        "Hongbin Liu",
+        "C. Yung"
+      ],
+      "journal": "ISME Communications",
+      "publication_date": "2025-01-01",
+      "abstract": "Abstract Marine viruses play critical roles in shaping microbial communities and driving biogeochemical cycles, yet their dynamics in estuarine systems are not well characterized. Here, we conducted a comprehensive metagenomic analysis of viral communities and virus-host interactions across the Pearl River estuary, a dynamic subtropical estuary in southern China. Using 24 metagenomic libraries from eight sampling sites, we identified 29,952 viral populations, with Uroviricota and potential Uroviricota accounted for 80.48% of taxa, underscoring their ecological importance. A key finding of our integrated analysis is the unexpectedly high abundance of nucleocytoplasmic large DNA viruses in offshore waters, which suggests a more significant role for eukaryotic viruses in coastal ecosystems than previously acknowledged and correlates with elevated levels of their eukaryotic hosts. Environmental variables, particularly salinity and nutrient availability, emerged as key drivers of viral and host distribution patterns. By linking environmental gradients to distinct community “envirotypes” and their underlying genomic features, we revealed novel virus-host interactions and highlighted the impact of environmental gradients on microbial ecology. Additionally, viral auxiliary metabolic genes linked to phosphorus and nitrogen metabolism suggest critical roles in modulating host metabolic pathways and influencing nutrient cycling. Our findings demonstrate how spatial heterogeneity and environmental gradients shape viral and microbial ecology in estuarine ecosystems. Our findings provide a holistic, multi-domain view of microbial and viral ecology, demonstrating how integrating prokaryotic, eukaryotic, and viral community analyses offers a more complete understanding of ecosystem function in these critical transition zones.",
+      "url": "https://www.semanticscholar.org/paper/14c65b4abb15d30a020d53bf0077744de8630754",
+      "semantic_scholar_url": "https://www.semanticscholar.org/paper/14c65b4abb15d30a020d53bf0077744de8630754",
+      "pdf_url": "https://doi.org/10.1093/ismeco/ycaf164",
+      "citation_count": 5,
+      "influential_citation_count": 0,
+      "reference_count": 0,
+      "references": [],
+      "similar_papers": [
+        {
+          "id": "d20ef15afefa7c8da8850e375bcbb65e1b5ff363",
+          "title": "Seasonal dynamics of plastic-degradation-associated microbiomes in an anthropogenically impacted Pearl River Estuary: A genome-resolved metagenomic study.",
+          "year": 2026,
+          "journal": "Marine Pollution Bulletin",
+          "authors": [
+            "Yong-Jing Wen",
+            "Xiao-Ling Huang",
+            "Long-Jie Zhang"
+          ],
+          "doi": "10.1016/j.marpolbul.2026.120421",
+          "url": "https://www.semanticscholar.org/paper/d20ef15afefa7c8da8850e375bcbb65e1b5ff363",
+          "citation_count": 0
+        },
+        {
+          "id": "e836f5242dd256748d8155224ea70574634935fd",
+          "title": "Unexplored Viral Diversity and Ecological Potentials in Baiyangdian Lake Sediments Under Anthropogenic Stress",
+          "year": 2026,
+          "journal": "Viruses",
+          "authors": [
+            "Xiao-Yue Guo",
+            "Jin-Kai Sui",
+            "Xiao-Yuan Cheng"
+          ],
+          "doi": "10.3390/v18121318",
+          "url": "https://www.semanticscholar.org/paper/e836f5242dd256748d8155224ea70574634935fd",
+          "citation_count": 0
+        },
+        {
+          "id": "40db6fb23c36ed3c655408bea0bb62c85ca0d02a",
+          "title": "Novel RNA viruses and differences in viral composition between summer and winter collections of a Portuguese Drosophila suzukii population.",
+          "year": 2026,
+          "journal": "Virology",
+          "authors": [
+            "M. Costa-Santos",
+            "C. Santos",
+            "S. Herrero"
+          ],
+          "doi": "10.1016/j.virol.2026.111138",
+          "url": "https://www.semanticscholar.org/paper/40db6fb23c36ed3c655408bea0bb62c85ca0d02a",
+          "citation_count": 0
+        },
+        {
+          "id": "0b37cbd88b2adc301781ec805abb0f887047abf7",
+          "title": "Near real-time long-read eDNA sequencing reveals harmful algal bloom dynamics in the Indian River Lagoon",
+          "year": 2026,
+          "journal": "PLOS Water",
+          "authors": [
+            "J. Gibbons",
+            "Heidi J. T. Pagán",
+            "T. Ferrer"
+          ],
+          "doi": "10.1371/journal.pwat.0000557",
+          "url": "https://www.semanticscholar.org/paper/0b37cbd88b2adc301781ec805abb0f887047abf7",
+          "citation_count": 0
+        },
+        {
+          "id": "85991c827bff1baf87fe6a434befb7f05f76f2bc",
+          "title": "Ecological and metabolic signatures of biofilm viromes across a national river surveillance network",
+          "year": 2026,
+          "journal": "bioRxiv",
+          "authors": [
+            "S. Busi",
+            "A. Thorpe",
+            "Jonathan Warren"
+          ],
+          "doi": "10.64898/2026.10.26.761785",
+          "url": "https://www.semanticscholar.org/paper/85991c827bff1baf87fe6a434befb7f05f76f2bc",
+          "citation_count": 0
+        }
+      ],
+      "fields_of_study": [
+        "Medicine"
+      ],
+      "publication_types": [
+        "JournalArticle"
+      ],
+      "tldr": "",
+      "metrics_source": "Semantic Scholar",
+      "tags": [
+        "amg",
+        "biogeochemistry",
+        "nitrogen",
+        "phosphorus",
+        "virus",
+        "water"
+      ],
+      "detail_enriched_at": "2026-12-02T16:53:28.882292+00:00",
+      "edges_enriched_at": "2026-12-02T16:53:55.716460+00:00"
     },
     {
       "id": "1c3d6b53f883a6c6382b8060141734b7ad7f1999",
@@ -31074,7 +31244,7 @@
       "url": "https://www.semanticscholar.org/paper/c7c8cb99d4ccebad93236486038803ece5a2279b",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/c7c8cb99d4ccebad93236486038803ece5a2279b",
       "pdf_url": "https://www.preprints.org/manuscript/202212.0258/v2/download",
-      "citation_count": 0,
+      "citation_count": 1,
       "influential_citation_count": 0,
       "reference_count": 245,
       "references": [
@@ -32286,7 +32456,7 @@
       "url": "https://www.semanticscholar.org/paper/dc9a570ba64f4de7fa1914d08f61b04d4254b7f6",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/dc9a570ba64f4de7fa1914d08f61b04d4254b7f6",
       "pdf_url": "https://www.nature.com/articles/s42003-022-04027-y.pdf",
-      "citation_count": 27,
+      "citation_count": 28,
       "influential_citation_count": 2,
       "reference_count": 127,
       "references": [
@@ -36020,7 +36190,7 @@
       "url": "https://www.semanticscholar.org/paper/fd137c563fe0374538fc36678baee48ae0627a7e",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/fd137c563fe0374538fc36678baee48ae0627a7e",
       "pdf_url": "https://doi.org/10.1128/msystems.01358-21",
-      "citation_count": 54,
+      "citation_count": 55,
       "influential_citation_count": 1,
       "reference_count": 116,
       "references": [
@@ -36250,48 +36420,49 @@
       ],
       "similar_papers": [
         {
-          "id": "769fb934ebf5bc8c4f05dc24bbba9fd4fa2e7bc6",
-          "title": "Viral diversity and ecological functions in the world’s largest deep-sea mineral exploration region",
-          "year": 2026,
-          "journal": "Nature Communications",
-          "authors": [
-            "Bo-Wen Hou",
-            "Li-Lan Zhang",
-            "Dong Sun"
-          ],
-          "doi": "10.1038/s41467-026-78161-0",
-          "url": "https://www.semanticscholar.org/paper/769fb934ebf5bc8c4f05dc24bbba9fd4fa2e7bc6",
-          "citation_count": 0
-        },
-        {
-          "id": "a26b81bda97c818ae99656e4c0ab4659a6a102fa",
-          "title": "Spatial heterogeneity of viral communities across the gastrointestinal tracts of ruminants",
-          "year": 2024,
+          "id": "ca6a37684367c6e34d7b0eb57c80d3ed44fe8df1",
+          "title": "Diverse, abundant and stable coastal RNA viruses identified by spatiotemporal metatranscriptomics",
+          "year": 2022,
           "journal": "Research Square",
           "authors": [
-            "Min Wang"
+            "Jian-Hua Sun",
+            "Kai-Yang Zheng",
+            "Yan-Tao Liang"
           ],
-          "doi": "10.21203/rs.3.rs-4244627/v1",
-          "url": "https://www.semanticscholar.org/paper/a26b81bda97c818ae99656e4c0ab4659a6a102fa",
+          "doi": "10.21203/rs.3.rs-2282285/v1",
+          "url": "https://www.semanticscholar.org/paper/ca6a37684367c6e34d7b0eb57c80d3ed44fe8df1",
+          "citation_count": 2
+        },
+        {
+          "id": "39bf33c43dc92754454dc72889f5da62ad9b2a0b",
+          "title": "Warming and melt-driven freshening reorganize DNA and RNA viromes in Antarctic sea ice",
+          "year": 2026,
+          "journal": "bioRxiv",
+          "authors": [
+            "Chuan Zhai",
+            "F. Kennedy",
+            "Hao Yu"
+          ],
+          "doi": "10.64898/2026.12.01.770418",
+          "url": "https://www.semanticscholar.org/paper/39bf33c43dc92754454dc72889f5da62ad9b2a0b",
           "citation_count": 0
         },
         {
-          "id": "177f02f12a793574ce12cb7c7bd2e7acc2ed4f96",
-          "title": "Shifts in vegetation impact estuary microbiomes",
-          "year": 2026,
-          "journal": "mSystems",
+          "id": "e5261c6819e8bb17608f27687c17a0b095794c59",
+          "title": "Metagenomics reveals diversity and predation of DNA viruses in activated sludge and anaerobic digester",
+          "year": 2023,
+          "journal": "Research Square",
           "authors": [
-            "Georgina L. Aitolo",
-            "I. Rambo",
-            "R. Weisend"
+            "Tzu-Yu Lin",
+            "Wen-Tso Liu"
           ],
-          "doi": "10.1128/msystems.01071-26",
-          "url": "https://www.semanticscholar.org/paper/177f02f12a793574ce12cb7c7bd2e7acc2ed4f96",
+          "doi": "10.21203/rs.3.rs-3770235/v1",
+          "url": "https://www.semanticscholar.org/paper/e5261c6819e8bb17608f27687c17a0b095794c59",
           "citation_count": 0
         },
         {
           "id": "bd673a8dbf6deb2b85329b46f85896b6be649a22",
-          "title": "Metatranscriptomic Profiling of Viral Diversity in Aquatic Environments with a Focus on Microalgal Viruses",
+          "title": "Metatranscriptomic profiling of viral diversity in aquatic environments with a focus on microalgal viruses",
           "year": 2026,
           "journal": "bioRxiv",
           "authors": [
@@ -36299,22 +36470,22 @@
             "Tatiana A. Demina",
             "Chiara Beltrani"
           ],
-          "doi": "10.64898/2026.11.05.764614",
+          "doi": "10.1128/aem.02149-26",
           "url": "https://www.semanticscholar.org/paper/bd673a8dbf6deb2b85329b46f85896b6be649a22",
           "citation_count": 0
         },
         {
-          "id": "966c3491c7c33ccda94757a5696354b1a5c2c9eb",
-          "title": "Deep-sea Microbial Dataset of the Antarctic Ocean (dsMDAO): A high-resolution deep-sea microbial dataset of the Antarctic Ocean reveals potential for taxonomic and functional diversity",
+          "id": "ed92d3a93411931a629e07186af086de35fa7c4f",
+          "title": "Exploring viral diversity and functions in the deep-sea sediments of the Bay of Bengal: A first viromic account",
           "year": 2026,
-          "journal": "Microbial Genomics",
+          "journal": "iScience",
           "authors": [
-            "Xin-Gang Song",
-            "Shu-Lei Jia",
-            "Ling-Ling Chen"
+            "M. Athira",
+            "K. A. Aneesa",
+            "N. Anup"
           ],
-          "doi": "10.1099/mgen.0.001847",
-          "url": "https://www.semanticscholar.org/paper/966c3491c7c33ccda94757a5696354b1a5c2c9eb",
+          "doi": "10.1016/j.isci.2026.118068",
+          "url": "https://www.semanticscholar.org/paper/ed92d3a93411931a629e07186af086de35fa7c4f",
           "citation_count": 0
         }
       ],
@@ -36333,8 +36504,8 @@
         "virus",
         "water"
       ],
-      "detail_enriched_at": "2026-11-27T03:42:50.101467+00:00",
-      "edges_enriched_at": "2026-11-27T03:42:51.102334+00:00"
+      "detail_enriched_at": "2026-12-28T01:18:07.525236+00:00",
+      "edges_enriched_at": "2026-12-28T01:18:16.805976+00:00"
     },
     {
       "id": "2643fedc0d67003afdea7ec635f73f698d919668",
@@ -37487,6 +37658,123 @@
       "edges_enriched_at": "2026-12-04T10:43:51.038095+00:00"
     },
     {
+      "id": "4728b31cdbd2f1d1777f8b80594f71511afeb21f",
+      "semantic_scholar_id": "4728b31cdbd2f1d1777f8b80594f71511afeb21f",
+      "source": "Semantic Scholar",
+      "pmid": "34748834",
+      "doi": "10.1016/j.scitotenv.2021.151430",
+      "title": "Wheat yellow mosaic enhances bacterial deterministic processes in a plant-soil system.",
+      "authors": [
+        "Hao-Qing Zhang",
+        "Chuan-Fa Wu",
+        "Fang-Yan Wang",
+        "Haiting Wang",
+        "Guixian Chen",
+        "Ye Cheng",
+        "J. Chen",
+        "Jian Yang",
+        "T. Ge"
+      ],
+      "journal": "Science of the Total Environment",
+      "publication_date": "2021-11-01",
+      "abstract": "Understanding the mechanisms that govern microbial community assembly across soil-plant continuum is crucial for predicting the response of ecosystems to environmental changes. However, the impact of the health status of plant on microbial assembly across this continuum still remain poorly understood. Here, we investigated how wheat yellow mosaic (WYM), caused by the wheat mosaic virus transmitted by Polymyxa graminis, affected microbial assembly across soil (bulk soil, rhizosphere soil), and plant (roots and leaves) continuum in a winter wheat (Triticum aestivum L.) system in northern China, using null model and co-occurrence network analysis. The results showed that deterministic processes dominated the bacterial community assembly, whereas stochastic processes were primarily responsible for the assembly of the fungal communities. With increasing levels of WYM, deterministic processes were greatly enhanced for bacterial community assembly, accompanied by a decrease in community niche breadth. Intensified competition between bacteria and fungi and increased soil total nitrogen (TN) and soil organic carbon (SOC) contents were mainly responsible for the enhanced deterministic processes for bacterial community assembly. Random forest modeling indicated a strong potential of rhizosphere bacterial community assembly for predicting the pathological conditions of wheat. Structural equation modeling showed that disease level was positively correlated with SOC and TN contents, competitions between bacteria and fungi, and the contribution of variable selection processes to the bacterial community assembly in the wheat rhizosphere. Our study revealed the ecological mechanisms underlying the associations between microbial communities and soil-borne disease, and highlighted the significance of microbial community assembly for maintaining soil and plant health.",
+      "url": "https://www.semanticscholar.org/paper/4728b31cdbd2f1d1777f8b80594f71511afeb21f",
+      "semantic_scholar_url": "https://www.semanticscholar.org/paper/4728b31cdbd2f1d1777f8b80594f71511afeb21f",
+      "pdf_url": "",
+      "citation_count": 40,
+      "influential_citation_count": 1,
+      "reference_count": 0,
+      "references": [],
+      "similar_papers": [
+        {
+          "id": "11ce3067b0631a9db9e43f384220a86026423d96",
+          "title": "Neighbor effects of companion cropping on microbial assembly and potential functions in phthalate-contaminated soils.",
+          "year": 2026,
+          "journal": "Journal of Environmental Management",
+          "authors": [
+            "Ming-Long Sun",
+            "Bing-Yu Li",
+            "Tie Li"
+          ],
+          "doi": "10.1016/j.jenvman.2026.131306",
+          "url": "https://www.semanticscholar.org/paper/11ce3067b0631a9db9e43f384220a86026423d96",
+          "citation_count": 0
+        },
+        {
+          "id": "47c3be8f946f3687adcb694529bb3a4cecad1db3",
+          "title": "Microbial community variation in rhizosphere and bulk soil of\n Hippophae rhamnoides\n across plantation ages",
+          "year": 2026,
+          "journal": "Journal of Plant Ecology",
+          "authors": [
+            "Ming-Wang Zhou",
+            "Zhen'an Yang",
+            "Meng-Wen Peng"
+          ],
+          "doi": "10.1093/jpe/rtag257",
+          "url": "https://www.semanticscholar.org/paper/47c3be8f946f3687adcb694529bb3a4cecad1db3",
+          "citation_count": 0
+        },
+        {
+          "id": "7e38c0884cd6e0ce52f399149c97349280859e37",
+          "title": "[Response of Soil Bacterial Community Assembly to Depth in Grassland Ecosystems of Arid and Semi-arid Regions].",
+          "year": 2026,
+          "journal": "Huan jing ke xue= Huanjing kexue",
+          "authors": [
+            "Sheng-Gang Chen",
+            "Ming-Yue Bai",
+            "Jun Ma"
+          ],
+          "doi": "10.13227/j.hjkx.202507188",
+          "url": "https://www.semanticscholar.org/paper/7e38c0884cd6e0ce52f399149c97349280859e37",
+          "citation_count": 0
+        },
+        {
+          "id": "c4872638bc8cfc34c7f43973a2792ab07e8ae23b",
+          "title": "Contrasting mycorrhizal types shape soil organic carbon patterns through distinct microbial pathways in coastal saline-alkali plantations.",
+          "year": 2026,
+          "journal": "Environmental Research",
+          "authors": [
+            "Kai-Wen Huang",
+            "Man Han",
+            "Cheng-Yue Cui"
+          ],
+          "doi": "10.1016/j.envres.2026.126273",
+          "url": "https://www.semanticscholar.org/paper/c4872638bc8cfc34c7f43973a2792ab07e8ae23b",
+          "citation_count": 0
+        },
+        {
+          "id": "01ab5b59ebd425b76c46c5f2f794155dcf75bcc7",
+          "title": "Effects of long-term nitrogen addition on microbial communities across different soil and plant compartments in a temperate forest",
+          "year": 2026,
+          "journal": "European Journal of Forest Research",
+          "authors": [
+            "Gao-Qiang Zhu",
+            "G. Yan",
+            "Guan-Cheng Liu"
+          ],
+          "doi": "10.1007/s10342-026-01972-9",
+          "url": "https://www.semanticscholar.org/paper/01ab5b59ebd425b76c46c5f2f794155dcf75bcc7",
+          "citation_count": 0
+        }
+      ],
+      "fields_of_study": [
+        "Medicine"
+      ],
+      "publication_types": [
+        "JournalArticle"
+      ],
+      "tldr": "The ecological mechanisms underlying the associations between microbial communities and soil-borne disease are revealed, and the significance of microbial community assembly for maintaining soil and plant health is highlighted.",
+      "metrics_source": "Semantic Scholar",
+      "tags": [
+        "carbon",
+        "nitrogen",
+        "soil",
+        "virus"
+      ],
+      "detail_enriched_at": "2026-12-02T16:53:28.882292+00:00",
+      "edges_enriched_at": "2026-12-05T02:56:44.821014+00:00"
+    },
+    {
       "id": "ae58b7ebeeec84b1313d1c1d640868916b1cebd9",
       "semantic_scholar_id": "ae58b7ebeeec84b1313d1c1d640868916b1cebd9",
       "source": "Semantic Scholar",
@@ -37647,123 +37935,6 @@
       ],
       "detail_enriched_at": "2026-12-02T16:53:28.882292+00:00",
       "edges_enriched_at": "2026-12-03T21:03:48.211587+00:00"
-    },
-    {
-      "id": "4728b31cdbd2f1d1777f8b80594f71511afeb21f",
-      "semantic_scholar_id": "4728b31cdbd2f1d1777f8b80594f71511afeb21f",
-      "source": "Semantic Scholar",
-      "pmid": "34748834",
-      "doi": "10.1016/j.scitotenv.2021.151430",
-      "title": "Wheat yellow mosaic enhances bacterial deterministic processes in a plant-soil system.",
-      "authors": [
-        "Hao-Qing Zhang",
-        "Chuan-Fa Wu",
-        "Fang-Yan Wang",
-        "Haiting Wang",
-        "Guixian Chen",
-        "Ye Cheng",
-        "J. Chen",
-        "Jian Yang",
-        "T. Ge"
-      ],
-      "journal": "Science of the Total Environment",
-      "publication_date": "2021-11-01",
-      "abstract": "Understanding the mechanisms that govern microbial community assembly across soil-plant continuum is crucial for predicting the response of ecosystems to environmental changes. However, the impact of the health status of plant on microbial assembly across this continuum still remain poorly understood. Here, we investigated how wheat yellow mosaic (WYM), caused by the wheat mosaic virus transmitted by Polymyxa graminis, affected microbial assembly across soil (bulk soil, rhizosphere soil), and plant (roots and leaves) continuum in a winter wheat (Triticum aestivum L.) system in northern China, using null model and co-occurrence network analysis. The results showed that deterministic processes dominated the bacterial community assembly, whereas stochastic processes were primarily responsible for the assembly of the fungal communities. With increasing levels of WYM, deterministic processes were greatly enhanced for bacterial community assembly, accompanied by a decrease in community niche breadth. Intensified competition between bacteria and fungi and increased soil total nitrogen (TN) and soil organic carbon (SOC) contents were mainly responsible for the enhanced deterministic processes for bacterial community assembly. Random forest modeling indicated a strong potential of rhizosphere bacterial community assembly for predicting the pathological conditions of wheat. Structural equation modeling showed that disease level was positively correlated with SOC and TN contents, competitions between bacteria and fungi, and the contribution of variable selection processes to the bacterial community assembly in the wheat rhizosphere. Our study revealed the ecological mechanisms underlying the associations between microbial communities and soil-borne disease, and highlighted the significance of microbial community assembly for maintaining soil and plant health.",
-      "url": "https://www.semanticscholar.org/paper/4728b31cdbd2f1d1777f8b80594f71511afeb21f",
-      "semantic_scholar_url": "https://www.semanticscholar.org/paper/4728b31cdbd2f1d1777f8b80594f71511afeb21f",
-      "pdf_url": "",
-      "citation_count": 40,
-      "influential_citation_count": 1,
-      "reference_count": 0,
-      "references": [],
-      "similar_papers": [
-        {
-          "id": "11ce3067b0631a9db9e43f384220a86026423d96",
-          "title": "Neighbor effects of companion cropping on microbial assembly and potential functions in phthalate-contaminated soils.",
-          "year": 2026,
-          "journal": "Journal of Environmental Management",
-          "authors": [
-            "Ming-Long Sun",
-            "Bing-Yu Li",
-            "Tie Li"
-          ],
-          "doi": "10.1016/j.jenvman.2026.131306",
-          "url": "https://www.semanticscholar.org/paper/11ce3067b0631a9db9e43f384220a86026423d96",
-          "citation_count": 0
-        },
-        {
-          "id": "47c3be8f946f3687adcb694529bb3a4cecad1db3",
-          "title": "Microbial community variation in rhizosphere and bulk soil of\n Hippophae rhamnoides\n across plantation ages",
-          "year": 2026,
-          "journal": "Journal of Plant Ecology",
-          "authors": [
-            "Ming-Wang Zhou",
-            "Zhen'an Yang",
-            "Meng-Wen Peng"
-          ],
-          "doi": "10.1093/jpe/rtag257",
-          "url": "https://www.semanticscholar.org/paper/47c3be8f946f3687adcb694529bb3a4cecad1db3",
-          "citation_count": 0
-        },
-        {
-          "id": "7e38c0884cd6e0ce52f399149c97349280859e37",
-          "title": "[Response of Soil Bacterial Community Assembly to Depth in Grassland Ecosystems of Arid and Semi-arid Regions].",
-          "year": 2026,
-          "journal": "Huan jing ke xue= Huanjing kexue",
-          "authors": [
-            "Sheng-Gang Chen",
-            "Ming-Yue Bai",
-            "Jun Ma"
-          ],
-          "doi": "10.13227/j.hjkx.202507188",
-          "url": "https://www.semanticscholar.org/paper/7e38c0884cd6e0ce52f399149c97349280859e37",
-          "citation_count": 0
-        },
-        {
-          "id": "c4872638bc8cfc34c7f43973a2792ab07e8ae23b",
-          "title": "Contrasting mycorrhizal types shape soil organic carbon patterns through distinct microbial pathways in coastal saline-alkali plantations.",
-          "year": 2026,
-          "journal": "Environmental Research",
-          "authors": [
-            "Kai-Wen Huang",
-            "Man Han",
-            "Cheng-Yue Cui"
-          ],
-          "doi": "10.1016/j.envres.2026.126273",
-          "url": "https://www.semanticscholar.org/paper/c4872638bc8cfc34c7f43973a2792ab07e8ae23b",
-          "citation_count": 0
-        },
-        {
-          "id": "01ab5b59ebd425b76c46c5f2f794155dcf75bcc7",
-          "title": "Effects of long-term nitrogen addition on microbial communities across different soil and plant compartments in a temperate forest",
-          "year": 2026,
-          "journal": "European Journal of Forest Research",
-          "authors": [
-            "Gao-Qiang Zhu",
-            "G. Yan",
-            "Guan-Cheng Liu"
-          ],
-          "doi": "10.1007/s10342-026-01972-9",
-          "url": "https://www.semanticscholar.org/paper/01ab5b59ebd425b76c46c5f2f794155dcf75bcc7",
-          "citation_count": 0
-        }
-      ],
-      "fields_of_study": [
-        "Medicine"
-      ],
-      "publication_types": [
-        "JournalArticle"
-      ],
-      "tldr": "The ecological mechanisms underlying the associations between microbial communities and soil-borne disease are revealed, and the significance of microbial community assembly for maintaining soil and plant health is highlighted.",
-      "metrics_source": "Semantic Scholar",
-      "tags": [
-        "carbon",
-        "nitrogen",
-        "soil",
-        "virus"
-      ],
-      "detail_enriched_at": "2026-12-02T16:53:28.882292+00:00",
-      "edges_enriched_at": "2026-12-05T02:56:44.821014+00:00"
     },
     {
       "id": "285290e27834be50bba4f84ff43e14e2621409e1",
@@ -41533,7 +41704,7 @@
       "url": "https://www.semanticscholar.org/paper/85bf314f0eda34d28a2f9fcab43d9244f3e49938",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/85bf314f0eda34d28a2f9fcab43d9244f3e49938",
       "pdf_url": "https://www.nature.com/articles/s41396-020-00825-6.pdf",
-      "citation_count": 130,
+      "citation_count": 131,
       "influential_citation_count": 6,
       "reference_count": 139,
       "references": [
@@ -42304,7 +42475,7 @@
       "url": "https://www.semanticscholar.org/paper/ef7c564ca3205b130c4bc8158f68293daddd9f25",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/ef7c564ca3205b130c4bc8158f68293daddd9f25",
       "pdf_url": "https://www.nature.com/articles/s41467-021-23698-5.pdf",
-      "citation_count": 229,
+      "citation_count": 230,
       "influential_citation_count": 8,
       "reference_count": 91,
       "references": [
@@ -44241,6 +44412,115 @@
       "edges_enriched_at": "2026-12-06T02:25:31.230096+00:00"
     },
     {
+      "id": "1029d7078471e24e31cf8b629de584051a8f96b8",
+      "semantic_scholar_id": "1029d7078471e24e31cf8b629de584051a8f96b8",
+      "source": "Semantic Scholar",
+      "pmid": "",
+      "doi": "10.46427/gold2020.1931",
+      "title": "Virus-Host Dynamics in a Suboxic, High-Temperature Vent in Yellowstone Lake",
+      "authors": [
+        "O. Nigro",
+        "L. McKay",
+        "K. Luttrell",
+        "W. Inskeep"
+      ],
+      "journal": "Goldschmidt Abstracts",
+      "publication_date": "2020-01-01",
+      "abstract": "Viruses exist at the fringes of the spectrum of life, characteristically unable to independently reproduce, or metabolize. However, numerous studies have shown that viruses play significant roles in microbial evolution, ecology and biogeochemical cycling. Our understanding of virus-host dynamics in early Earth analog environments is limited, and advancing our knowledge is critical to understanding early evolved metabolisms such as sulfur and methane-based processes. In this study, we focus on the steam-dominated hydrothermal vents in the bottom of Yellowstone Lake (YLAKE). Vents eject fluids of up to 150°C and are characterized by some of the highest concentrations of methane and sulfide yet measured in Yellowstone National Park. Microbial communities that colonize sediments and streamers at YLAKE vents exist across steep gradients in temperature, hydrogen sulfide, and oxygen. Microbial streamer communities were collected for metagenomic analyses from high-temperature (~120-140°C) vents in the 120-meter ‘deep hole’ east of Stevenson Island. Streamer DNA was sequenced by the Census of Deep Life. Microbial communities in the streamers are low diversity and dominated by Sulfurihydrogenibium populations, with genomic sequence coverage values 10- to 100-fold higher than other populations. Viral scaffolds were mined, and microbial hosts were identified using an in-house tetranucleotide frequency analysis pipeline and CRISPR spacer analysis. This revealed a total of 192 viral scaffolds that infect the dominant microbial populations in streamer communities. Forty-two of the viral scaffolds were linked to Sulfurihydrogenibium spp., which have highly variable genomes that may be indicative of",
+      "url": "https://www.semanticscholar.org/paper/1029d7078471e24e31cf8b629de584051a8f96b8",
+      "semantic_scholar_url": "https://www.semanticscholar.org/paper/1029d7078471e24e31cf8b629de584051a8f96b8",
+      "pdf_url": "https://doi.org/10.46427/gold2020.1931",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "reference_count": 0,
+      "references": [],
+      "similar_papers": [
+        {
+          "id": "e836f5242dd256748d8155224ea70574634935fd",
+          "title": "Unexplored Viral Diversity and Ecological Potentials in Baiyangdian Lake Sediments Under Anthropogenic Stress",
+          "year": 2026,
+          "journal": "Viruses",
+          "authors": [
+            "Xiao-Yue Guo",
+            "Jin-Kai Sui",
+            "Xiao-Yuan Cheng"
+          ],
+          "doi": "10.3390/v18121318",
+          "url": "https://www.semanticscholar.org/paper/e836f5242dd256748d8155224ea70574634935fd",
+          "citation_count": 0
+        },
+        {
+          "id": "753f2aae69a276be93e728983eef7a7741afe26b",
+          "title": "Cave ecosystems as drivers of viral diversity, endemism, and ecological function at a global scale",
+          "year": 2026,
+          "journal": "bioRxiv",
+          "authors": [
+            "B. Barosa",
+            "A. Firrincieli",
+            "L. Gabrielli"
+          ],
+          "doi": "10.64898/2026.11.13.766150",
+          "url": "https://www.semanticscholar.org/paper/753f2aae69a276be93e728983eef7a7741afe26b",
+          "citation_count": 0
+        },
+        {
+          "id": "4951293041b028ff7d17143a96518baf83129e30",
+          "title": "Metagenome-based analysis of metal resistance potential in microbial communities from Southern Mid-Atlantic Ridge surface sediments.",
+          "year": 2026,
+          "journal": "Marine Genomics",
+          "authors": [
+            "Cong-Hui Huang",
+            "Ai-Fang Deng",
+            "Wei-Feng Liu"
+          ],
+          "doi": "10.1016/j.margen.2026.101283",
+          "url": "https://www.semanticscholar.org/paper/4951293041b028ff7d17143a96518baf83129e30",
+          "citation_count": 0
+        },
+        {
+          "id": "65f65ca0005d20bd9d57ba3442d6ef3f1f739e6c",
+          "title": "Deep microbial biosphere.",
+          "year": 2026,
+          "journal": "Current Biology",
+          "authors": [
+            "Rachel C. Beaver",
+            "J. Neufeld"
+          ],
+          "doi": "10.1016/j.cub.2026.03.074",
+          "url": "https://www.semanticscholar.org/paper/65f65ca0005d20bd9d57ba3442d6ef3f1f739e6c",
+          "citation_count": 0
+        },
+        {
+          "id": "3542b5cee2d8b918d274092a3f10ed8a4450e14f",
+          "title": "Genomic Insights into Estuarine Dimethylsulfide Production via the Hydrogen Sulfide and Methanethiol\n S\n -Methylation",
+          "year": 2026,
+          "journal": "ISME Communications",
+          "authors": [
+            "Da-Yu Zou",
+            "Yan-Ling Qi",
+            "Li Liu"
+          ],
+          "doi": "10.1093/ismeco/ycag343",
+          "url": "https://www.semanticscholar.org/paper/3542b5cee2d8b918d274092a3f10ed8a4450e14f",
+          "citation_count": 0
+        }
+      ],
+      "fields_of_study": [],
+      "publication_types": [],
+      "tldr": "This study focuses on the steam-dominated hydrothermal vents in the bottom of Yellowstone Lake, which are characterized by some of the highest concentrations of methane and sulfide yet measured in Yellowstone National Park.",
+      "metrics_source": "Semantic Scholar",
+      "tags": [
+        "biogeochemistry",
+        "carbon",
+        "sediment",
+        "sulfur",
+        "virus",
+        "water"
+      ],
+      "detail_enriched_at": "2026-12-02T16:53:28.882292+00:00",
+      "edges_enriched_at": "2026-12-04T10:43:51.038095+00:00"
+    },
+    {
       "id": "e0b2f12c47f900ac3174e79d7881a7f84defe9a0",
       "semantic_scholar_id": "e0b2f12c47f900ac3174e79d7881a7f84defe9a0",
       "source": "Semantic Scholar",
@@ -44351,115 +44631,6 @@
       ],
       "detail_enriched_at": "2026-12-02T16:53:28.882292+00:00",
       "edges_enriched_at": "2026-12-05T02:56:44.821014+00:00"
-    },
-    {
-      "id": "1029d7078471e24e31cf8b629de584051a8f96b8",
-      "semantic_scholar_id": "1029d7078471e24e31cf8b629de584051a8f96b8",
-      "source": "Semantic Scholar",
-      "pmid": "",
-      "doi": "10.46427/gold2020.1931",
-      "title": "Virus-Host Dynamics in a Suboxic, High-Temperature Vent in Yellowstone Lake",
-      "authors": [
-        "O. Nigro",
-        "L. McKay",
-        "K. Luttrell",
-        "W. Inskeep"
-      ],
-      "journal": "Goldschmidt Abstracts",
-      "publication_date": "2020-01-01",
-      "abstract": "Viruses exist at the fringes of the spectrum of life, characteristically unable to independently reproduce, or metabolize. However, numerous studies have shown that viruses play significant roles in microbial evolution, ecology and biogeochemical cycling. Our understanding of virus-host dynamics in early Earth analog environments is limited, and advancing our knowledge is critical to understanding early evolved metabolisms such as sulfur and methane-based processes. In this study, we focus on the steam-dominated hydrothermal vents in the bottom of Yellowstone Lake (YLAKE). Vents eject fluids of up to 150°C and are characterized by some of the highest concentrations of methane and sulfide yet measured in Yellowstone National Park. Microbial communities that colonize sediments and streamers at YLAKE vents exist across steep gradients in temperature, hydrogen sulfide, and oxygen. Microbial streamer communities were collected for metagenomic analyses from high-temperature (~120-140°C) vents in the 120-meter ‘deep hole’ east of Stevenson Island. Streamer DNA was sequenced by the Census of Deep Life. Microbial communities in the streamers are low diversity and dominated by Sulfurihydrogenibium populations, with genomic sequence coverage values 10- to 100-fold higher than other populations. Viral scaffolds were mined, and microbial hosts were identified using an in-house tetranucleotide frequency analysis pipeline and CRISPR spacer analysis. This revealed a total of 192 viral scaffolds that infect the dominant microbial populations in streamer communities. Forty-two of the viral scaffolds were linked to Sulfurihydrogenibium spp., which have highly variable genomes that may be indicative of",
-      "url": "https://www.semanticscholar.org/paper/1029d7078471e24e31cf8b629de584051a8f96b8",
-      "semantic_scholar_url": "https://www.semanticscholar.org/paper/1029d7078471e24e31cf8b629de584051a8f96b8",
-      "pdf_url": "https://doi.org/10.46427/gold2020.1931",
-      "citation_count": 0,
-      "influential_citation_count": 0,
-      "reference_count": 0,
-      "references": [],
-      "similar_papers": [
-        {
-          "id": "e836f5242dd256748d8155224ea70574634935fd",
-          "title": "Unexplored Viral Diversity and Ecological Potentials in Baiyangdian Lake Sediments Under Anthropogenic Stress",
-          "year": 2026,
-          "journal": "Viruses",
-          "authors": [
-            "Xiao-Yue Guo",
-            "Jin-Kai Sui",
-            "Xiao-Yuan Cheng"
-          ],
-          "doi": "10.3390/v18121318",
-          "url": "https://www.semanticscholar.org/paper/e836f5242dd256748d8155224ea70574634935fd",
-          "citation_count": 0
-        },
-        {
-          "id": "753f2aae69a276be93e728983eef7a7741afe26b",
-          "title": "Cave ecosystems as drivers of viral diversity, endemism, and ecological function at a global scale",
-          "year": 2026,
-          "journal": "bioRxiv",
-          "authors": [
-            "B. Barosa",
-            "A. Firrincieli",
-            "L. Gabrielli"
-          ],
-          "doi": "10.64898/2026.11.13.766150",
-          "url": "https://www.semanticscholar.org/paper/753f2aae69a276be93e728983eef7a7741afe26b",
-          "citation_count": 0
-        },
-        {
-          "id": "4951293041b028ff7d17143a96518baf83129e30",
-          "title": "Metagenome-based analysis of metal resistance potential in microbial communities from Southern Mid-Atlantic Ridge surface sediments.",
-          "year": 2026,
-          "journal": "Marine Genomics",
-          "authors": [
-            "Cong-Hui Huang",
-            "Ai-Fang Deng",
-            "Wei-Feng Liu"
-          ],
-          "doi": "10.1016/j.margen.2026.101283",
-          "url": "https://www.semanticscholar.org/paper/4951293041b028ff7d17143a96518baf83129e30",
-          "citation_count": 0
-        },
-        {
-          "id": "65f65ca0005d20bd9d57ba3442d6ef3f1f739e6c",
-          "title": "Deep microbial biosphere.",
-          "year": 2026,
-          "journal": "Current Biology",
-          "authors": [
-            "Rachel C. Beaver",
-            "J. Neufeld"
-          ],
-          "doi": "10.1016/j.cub.2026.03.074",
-          "url": "https://www.semanticscholar.org/paper/65f65ca0005d20bd9d57ba3442d6ef3f1f739e6c",
-          "citation_count": 0
-        },
-        {
-          "id": "3542b5cee2d8b918d274092a3f10ed8a4450e14f",
-          "title": "Genomic Insights into Estuarine Dimethylsulfide Production via the Hydrogen Sulfide and Methanethiol\n S\n -Methylation",
-          "year": 2026,
-          "journal": "ISME Communications",
-          "authors": [
-            "Da-Yu Zou",
-            "Yan-Ling Qi",
-            "Li Liu"
-          ],
-          "doi": "10.1093/ismeco/ycag343",
-          "url": "https://www.semanticscholar.org/paper/3542b5cee2d8b918d274092a3f10ed8a4450e14f",
-          "citation_count": 0
-        }
-      ],
-      "fields_of_study": [],
-      "publication_types": [],
-      "tldr": "This study focuses on the steam-dominated hydrothermal vents in the bottom of Yellowstone Lake, which are characterized by some of the highest concentrations of methane and sulfide yet measured in Yellowstone National Park.",
-      "metrics_source": "Semantic Scholar",
-      "tags": [
-        "biogeochemistry",
-        "carbon",
-        "sediment",
-        "sulfur",
-        "virus",
-        "water"
-      ],
-      "detail_enriched_at": "2026-12-02T16:53:28.882292+00:00",
-      "edges_enriched_at": "2026-12-04T10:43:51.038095+00:00"
     },
     {
       "id": "4404bfe941f5f32748ff3489057936ac8c709d07",
@@ -46513,7 +46684,7 @@
       "url": "https://www.semanticscholar.org/paper/27f3b4089a78cfe0ffb23a296dba5b1bca6d9934",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/27f3b4089a78cfe0ffb23a296dba5b1bca6d9934",
       "pdf_url": "https://doi.org/10.1128/msystems.00076-18",
-      "citation_count": 294,
+      "citation_count": 295,
       "influential_citation_count": 4,
       "reference_count": 179,
       "references": [
@@ -51402,7 +51573,7 @@
       "url": "https://www.semanticscholar.org/paper/421bda7c80fb3fae55fb7df096f2ba3ea1b83f63",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/421bda7c80fb3fae55fb7df096f2ba3ea1b83f63",
       "pdf_url": "https://journals.aai.org/jimmunol/article-pdf/66/1/9/1471461/ji0660010009.pdf",
-      "citation_count": 25,
+      "citation_count": 26,
       "influential_citation_count": 2,
       "reference_count": 0,
       "references": [],
